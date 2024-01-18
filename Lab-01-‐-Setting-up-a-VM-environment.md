@@ -13,6 +13,6 @@ A brief explanation of the lab, and its components. What would I like to gain fr
 
 ***
 
-## Further Research
+# Further Research
 ### Example 01
 ### Example 02
