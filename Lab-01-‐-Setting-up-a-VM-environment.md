@@ -1,6 +1,6 @@
 # Main Lab
 ## Overview
-**Objectives**
+## Objectives
 * Item 1
 * Item 2
 
