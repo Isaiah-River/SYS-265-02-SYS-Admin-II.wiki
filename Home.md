@@ -3,4 +3,4 @@
 ### Topic Coverage
 ### Learning Outcomes
 # Course Progression
-### * [Lab 01 - Setting up a VM environment](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/wiki/Lab-01-%E2%80%90-Setting-up-a-VM-environment)
+### [• Lab 01 - Setting up a VM environment](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/wiki/Lab-01-%E2%80%90-Setting-up-a-VM-environment)
