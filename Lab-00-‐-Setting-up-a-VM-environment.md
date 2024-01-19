@@ -63,18 +63,25 @@ I began by opening up a web browser on `WKS01-isaiah`, and navigating to `10.0.5
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/ccf7a17c-6f26-4082-9409-e352df25744c)
 
-I then ensured that WKS01-isaiah had connectivity by going into command prompt and using the commands `ping -n 1 10.0.5.2` to ping the default gateway, and then `ping -n 1 champlain.edu` to ping champlain.edu and ensure that it is able to resolve the name.
+I then ensured that W`KS01-isaiah` had connectivity by going into command prompt and using the commands `ping -n 1 10.0.5.2` to ping the default gateway, and then `ping -n 1 champlain.edu` to ping champlain.edu and ensure that it is able to resolve the name.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b87ed991-a8be-4c15-aa3c-13c43fe45dbf)
 
-I was now ready to configure AD01-isaiah.
+I was now ready to configure `AD01-isaiah`.
 
 ### Part 04 - Configuring `AD01-isaiah`
 
-I began by cabling AD01-isaiah to the SYS-265-02 LAN. I then booted up AD01-isaiah and logged in. I then changed the password for `Administrator` using the command `net user Administrator [my new password]`. I then needed to configure various things, I ran the command `sconfig` to pull up the server configuration. I began by selecting option `8` to configure my network settings. I then selected `1` to edit my only adapter, and `s` to configure a static IP address, which I set to `10.0.5.5`. I gave it a subnet mask of `255.255.255.0`, and a default gateway of `10.0.5.2`.
+I began by cabling `AD01-isaiah` to the SYS-265-02 LAN. I then booted up AD01-isaiah and logged in. I then changed the password for `Administrator` using the command `net user Administrator [my new password]`. I then needed to configure various things, I ran the command `sconfig` to pull up the server configuration. I began by selecting option `8` to configure my network settings. I then selected `1` to edit my only adapter, and `s` to configure a static IP address, which I set to `10.0.5.5`. I gave it a subnet mask of `255.255.255.0`, and a default gateway of `10.0.5.2`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/3ce1749b-bdc0-446a-ae7c-69e798b14445)
 
+I then selected option `2` to set the DNS server, which I set to `10.0.5.2`, and left the alternative DNS server blank.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/d58a1104-1de2-4dfb-b4a1-3813b0853d59)
+
+I then returned to the main menu by selecting `4`, and then selected `2` to change the computer name which I set to `AD01-isaiah`, and then I restarted `AD01-isaiah` when prompted.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/9441079e-e8f8-40b5-897f-69781212204f)
 
 ### Part 05 - Setting up Active Directory
 
