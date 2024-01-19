@@ -43,6 +43,14 @@ This concluded the configuration I needed to do on `FW01-isaiah`.
 
 ### Part 02 - `WKS01-isaiah` Configuration
 
+IAt this point I was ready to configure and set up `WKS01-isaiah`. I began by changing the password for the champuser account and renaming the computer appropriately.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/3e2c8835-e0cb-425c-b8e1-7c5ee24f83d5)
+
+After this I created two new local accounts on the computer: `isaiah` and `isaiah-adm`. I did this by navigating to lusrmgr.msc and adding the two accounts. I then added `isaiah-adm` to the object name `Administrators`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/e909762b-b028-47d8-a5bc-dae5ed8e788d)
+
 ### Part 03 - Configuring PFsense
 
 ### Part 04 - Configuring `AD01-isaiah`
