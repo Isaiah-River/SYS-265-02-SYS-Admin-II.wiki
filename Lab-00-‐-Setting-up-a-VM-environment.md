@@ -103,10 +103,9 @@ With `AD01-isaiah` properly configured, it was time to move onto configuring `MG
 
 ### Part 06 - Configuring `MGMT01-isaiah`
 
-As per usual, I started by cabling MGMT01-isaiah to the SYS-265-02 LAN. I then changed the hostname to `MGMT01-isaiah` and restarted the VM. I then opened command prompt and used the command `sconfig`, and ensured that updates were manual. I then adjusted my IPv4 settings to use an IP address of `10.0.5.10`, a subnet mask of `255.255.255.0`, and a default gateway and preferred DNS server of `10.0.5.2`.
+As per usual, I started by cabling MGMT01-isaiah to the SYS-265-02 LAN. I then changed the hostname to `MGMT01-isaiah` and restarted the VM. I then opened command prompt and used the command `sconfig`, and ensured that updates were manual. I then adjusted my IPv4 settings to use an IP address of `10.0.5.10`, a subnet mask of `255.255.255.0`, a default gateway of `10.0.5.2`, and a preferred DNS server of `10.0.5.5`.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/e7cdab50-3747-46aa-84f8-ccffc2aab578)
-
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/a0d656c7-d899-4308-bbc6-9fc4da952552)
 
 ### Part 07 - Joining `WKS01-isaiah` to the domain.
 
