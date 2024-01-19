@@ -111,6 +111,10 @@ I now needed to join `MGMT01-isaiah` to my `isaiah.local` domain. I went to my s
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/cdcd45cc-79fc-4c9b-8bab-e625e1bbf477)
 
+After this I navigated to add other servers to manage, and added AD01-isaiah to the managed servers.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/4b29a498-3743-4b57-a46a-beedd7d54f50)
+
 
 ### Part 07 - Joining `WKS01-isaiah` to the domain. 
 ***
