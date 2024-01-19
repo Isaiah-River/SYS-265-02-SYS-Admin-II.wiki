@@ -15,7 +15,13 @@ This lab essentially involves setting up a very similar environment to the one I
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b7c04773-21b7-452d-a139-b5509cdc77a3)
 
-After this I booted up FW01-isaiah, and after a brief start up I had to configure my PFsense firewall.
+After this I booted up FW01-isaiah, and after a brief start up I had to configure my PFsense firewall. I began by selecting option `1` to assign the network interfaces.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/18f2d1da-e9a1-4aa7-8fc5-571e6da88b96)
+
+After this I was prompted if I would like to set up VLANs now, which I opted out of. I then set the WAN interface name to em0, and the LAN interface name to em1. I then proceeded when prompted.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/ced6dffe-e08c-4c18-aac1-5d2d4c1cde7c)
 
 ### Part 02 -
 ### Part 03 -
