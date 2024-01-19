@@ -95,6 +95,7 @@ I then created a new Forest with the Domain Name isaiah.local by running the com
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b7802c5e-8144-4938-8208-e5a8c304d87e)
 
+After a restart I was able to use the command `whoami` to show that I was now in the administrative account for isaiah.local, instead of 
 ### Part 06 - Configuring `MGMT01-isaiah`
 
 ### Part 07 - Joining `WKS01-isaiah` to the domain.
