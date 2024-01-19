@@ -133,7 +133,17 @@ I started by booting up DNS manager. Underneath reverse lookup zones, I created 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/ee5e1b98-c630-44d3-97e4-75d702d5de59)
 
-I then went to my Forward lookup zones, and created a new A record for `WKS01-isaiah`.
+I then went to my Forward lookup zones, and created a new A record for `WKS01-isaiah`, giving it the appropriate IP and name, and ensuring to create an associated pointer (PTR) record.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/bd6b778d-818c-4a86-8d4f-1c1421d0bf66)
+
+I then ensured that MGMT01-isaiah, and AD01-isaiah had update associated PTR record checked.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/c3e20bff-9795-4cef-99be-4ab45b395534)
+
+After refreshing my reverse lookup zone, I now saw my newly created PTR records.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/0be34314-3730-4031-9547-d1119016f762)
 
 ### Part 08 - Joining `WKS01-isaiah` to the domain. 
 ***
