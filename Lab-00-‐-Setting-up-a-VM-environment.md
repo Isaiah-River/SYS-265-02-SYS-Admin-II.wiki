@@ -43,13 +43,18 @@ This concluded the configuration I needed to do on `FW01-isaiah`.
 
 ### Part 02 - `WKS01-isaiah` Configuration
 
-IAt this point I was ready to configure and set up `WKS01-isaiah`. I began by changing the password for the champuser account and renaming the computer appropriately.
+At this point I was ready to configure and set up `WKS01-isaiah`. I began by first wiring the VM and then changing the password for the champuser account and renaming the computer appropriately.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/3e2c8835-e0cb-425c-b8e1-7c5ee24f83d5)
 
 After this I created two new local accounts on the computer: `isaiah` and `isaiah-adm`. I did this by navigating to lusrmgr.msc and adding the two accounts. I then added `isaiah-adm` to the object name `Administrators`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/e909762b-b028-47d8-a5bc-dae5ed8e788d)
+
+I then logged into my newly created `isaiah-adm` account. I then went to my network and internet settings, and then to change adapter options, and edited my properties for my `Ethernet0` connection, and then edited my IPv4 settings. Here I gave an IP address of `10.0.5.24`, a subnet mask of `255.255.255.0`, and finally a default gateway and preferred DNS server of `10.0.5.2`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/2e925f51-daee-453a-8b6e-dad1ec17c4d2)
+
 
 ### Part 03 - Configuring PFsense
 
