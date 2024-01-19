@@ -95,8 +95,18 @@ I then created a new Forest with the Domain Name isaiah.local by running the com
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b7802c5e-8144-4938-8208-e5a8c304d87e)
 
-After a restart I was able to use the command `whoami` to show that I was now in the administrative account for isaiah.local, instead of 
+After a lengthy restart, I was able to use the command `whoami` to show that I was now in the administrative account for `isaiah.local` domain, instead of the local administrative account. 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/7587ea2a-eb42-48ab-a121-ce70baf7240d)
+
+With `AD01-isaiah` properly configured, it was time to move onto configuring `MGMT01-isaiah`.
+
 ### Part 06 - Configuring `MGMT01-isaiah`
+
+As per usual, I started by cabling MGMT01-isaiah to the SYS-265-02 LAN. I then changed the hostname to `MGMT01-isaiah` and restarted the VM. I then opened command prompt and used the command `sconfig`, and ensured that updates were manual. I then adjusted my IPv4 settings to use an IP address of `10.0.5.10`, a subnet mask of `255.255.255.0`, and a default gateway and preferred DNS server of `10.0.5.2`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/e7cdab50-3747-46aa-84f8-ccffc2aab578)
+
 
 ### Part 07 - Joining `WKS01-isaiah` to the domain.
 
