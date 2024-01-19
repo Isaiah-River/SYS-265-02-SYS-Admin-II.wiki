@@ -67,8 +67,14 @@ I then ensured that WKS01-isaiah had connectivity by going into command prompt a
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b87ed991-a8be-4c15-aa3c-13c43fe45dbf)
 
+I was now ready to configure AD01-isaiah.
 
 ### Part 04 - Configuring `AD01-isaiah`
+
+I began by cabling AD01-isaiah to the SYS-265-02 LAN. I then booted up AD01-isaiah and logged in. I then changed the password for `Administrator` using the command `net user Administrator [my new password]`. I then needed to configure various things, I ran the command `sconfig` to pull up the server configuration. I began by selecting option `8` to configure my network settings. I then selected `1` to edit my only adapter, and `s` to configure a static IP address, which I set to `10.0.5.5`. I gave it a subnet mask of `255.255.255.0`, and a default gateway of `10.0.5.2`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/3ce1749b-bdc0-446a-ae7c-69e798b14445)
+
 
 ### Part 05 - Setting up Active Directory
 
