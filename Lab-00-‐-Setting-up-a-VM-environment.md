@@ -9,7 +9,7 @@ My goal for this lab is to build a realistic server environment consisting of a 
 ***
 
 ## Completing the Lab
-### Part 01 - Configuring FW01-isaiah
+### Part 01 - Configuring `FW01-isaiah`
 
 This lab essentially involves setting up a very similar environment to the one I built in SYS Admin I. I began setting up this environment by adding a new network cable to `FW01-isaiah`, and wiring it to the SYS-265-02 LAN. 
 
@@ -39,8 +39,19 @@ I then skipped past setting a upstream gateway address, and also skipped past se
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/291bc326-eb30-4acd-b625-d16e4dbb4849)
 
-### Part 02 -
-### Part 03 -
+This concluded the configuration I needed to do on `FW01-isaiah`.
+
+### Part 02 - `WKS01-isaiah` Configuration
+
+### Part 03 - Configuring PFsense
+
+### Part 04 - Configuring `AD01-isaiah`
+
+### Part 05 - Setting up Active Directory
+
+### Part 06 - Configuring `MGMT01-isaiah`
+
+### Part 07 - Joining `WKS01-isaiah` to the domain.
 
 ***
 
