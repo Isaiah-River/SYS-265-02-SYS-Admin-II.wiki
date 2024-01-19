@@ -107,8 +107,9 @@ As per usual, I started by cabling MGMT01-isaiah to the SYS-265-02 LAN. I then c
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/a0d656c7-d899-4308-bbc6-9fc4da952552)
 
-### Part 07 - Joining `WKS01-isaiah` to the domain.
+I now needed to join `MGMT01-isaiah` to my `isaiah.local` domain. I went to my system properties and set myself as a member of the isaiah.local domain, providing the credentials for my `administrator` account, and then restarted the VM. I then logged into `administrator@isaiah.local`, with my appropriate credentials. After this I booted up server manager, and went to add roles and features.
 
+### Part 07 - Joining `WKS01-isaiah` to the domain. 
 ***
 
 # Further Research
