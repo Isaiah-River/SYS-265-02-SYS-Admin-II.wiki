@@ -85,7 +85,15 @@ I then returned to the main menu by selecting `4`, and then selected `2` to chan
 
 At this point I was ready to install Active Directory on `AD01-isaiah`.
 
-### Part 05 - Setting up Active Directory
+### Part 05 - Setting up and configuring Active Directory
+
+Now I've configured `AD01-isaiah`, I went on to install Active Directory. I began by invoking PowerShell with the command `powershell`. After this I ran the command `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` to Install AD with management tools.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/a848c316-8e0e-4a1f-9df2-001be94503d7)
+
+I then created a new Forest with the Domain Name isaiah.local by running the command `Install-ADDSForest`. I supplied a password, and said yes to continuing with the operation.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b7802c5e-8144-4938-8208-e5a8c304d87e)
 
 ### Part 06 - Configuring `MGMT01-isaiah`
 
