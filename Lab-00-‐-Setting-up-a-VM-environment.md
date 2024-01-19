@@ -146,6 +146,7 @@ After refreshing my reverse lookup zone, I now saw my newly created PTR records.
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/0be34314-3730-4031-9547-d1119016f762)
 
 ### Part 08 - Joining `WKS01-isaiah` to the domain. 
+
 ***
 
 # Further Research
