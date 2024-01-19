@@ -111,6 +111,8 @@ I now needed to join `MGMT01-isaiah` to my `isaiah.local` domain. I went to my s
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/cdcd45cc-79fc-4c9b-8bab-e625e1bbf477)
 
+### Part 07 - Setting up domain user and administrator accounts
+
 After this I navigated to add other servers to manage, and added `AD01-isaiah` to the managed servers.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/4b29a498-3743-4b57-a46a-beedd7d54f50)
@@ -123,7 +125,17 @@ After this I navigated to Active Directory Users and Computers, and under isaiah
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/387e81d6-46cc-4af2-86e6-51c1f6ca7e0c)
 
-### Part 07 - Joining `WKS01-isaiah` to the domain. 
+Now I was ready to move onto setting up the DNS.
+
+### Part 08 - Setting up DNS
+
+I started by booting up DNS manager. Underneath reverse lookup zones, I created a new zone, and followed through the wizard. I set the network ID to `10.0.5`, and finished through the wizard.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/ee5e1b98-c630-44d3-97e4-75d702d5de59)
+
+I then went to my Forward lookup zones, and created a new A record for `WKS01-isaiah`.
+
+### Part 08 - Joining `WKS01-isaiah` to the domain. 
 ***
 
 # Further Research
