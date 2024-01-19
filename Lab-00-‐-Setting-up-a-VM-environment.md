@@ -111,10 +111,17 @@ I now needed to join `MGMT01-isaiah` to my `isaiah.local` domain. I went to my s
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/cdcd45cc-79fc-4c9b-8bab-e625e1bbf477)
 
-After this I navigated to add other servers to manage, and added AD01-isaiah to the managed servers.
+After this I navigated to add other servers to manage, and added `AD01-isaiah` to the managed servers.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/4b29a498-3743-4b57-a46a-beedd7d54f50)
 
+I then installed Active Directory Lightweight Directory Services on `MGMT01-isaiah`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/dcdfd1f6-eb38-4cec-81c1-d31612e70add)
+
+After this I navigated to Active Directory Users and Computers, and under isaiah.local and in the Users folder, I created a standard user named `isaiah.river` and an administrator user named `isaiah.river-adm`. I set `isaiah.river-adm` as an administrator by right clicking the user, and under the Member Of tab I set the user as part of the `Administrators` group.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b90c7136-aa7e-4dce-87b4-7d854f1082c7)
 
 ### Part 07 - Joining `WKS01-isaiah` to the domain. 
 ***
