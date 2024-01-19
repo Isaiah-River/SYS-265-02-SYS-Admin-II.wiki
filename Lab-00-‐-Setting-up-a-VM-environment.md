@@ -15,7 +15,7 @@ This lab essentially involves setting up a very similar environment to the one I
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b7c04773-21b7-452d-a139-b5509cdc77a3)
 
-After this I booted up `FW01-isaiah`, and after a brief start up I had to configure my PFsense firewall. I began by selecting option `1` to assign the network interfaces.
+After this I booted up `FW01-isaiah`, and after a brief start up I had to configure my firewall. I began by selecting option `1` to assign the network interfaces.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/18f2d1da-e9a1-4aa7-8fc5-571e6da88b96)
 
@@ -55,8 +55,18 @@ I then logged into my newly created `isaiah-adm` account. I then went to my netw
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/2e925f51-daee-453a-8b6e-dad1ec17c4d2)
 
+At this point I had internet on `WKS01-isaiah`, and I could move onto configuring pfSense.
 
-### Part 03 - Configuring PFsense
+### Part 03 - Configuring pfSense
+
+I began by opening up a web browser on `WKS01-isaiah`, and navigating to `10.0.5.2`. Here I logged in with the default credentials of a username of `admin` and a password of `pfsense`. I then navigated through the setup wizard. Under general information, I set the hostname to `fw01-isaiah`, the domain to `isaiah.local`, and the primary DNS server to `8.8.8.8`. I continued with the default settings until under step four, in the RFC1918 Networks area, I ensured to uncheck block private networks from entering via WAN. I once again continued with the default settings until step 6 where I supplied an admin password. I then continued and finished with the pfSense configuration.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/ccf7a17c-6f26-4082-9409-e352df25744c)
+
+I then ensured that WKS01-isaiah had connectivity by going into command prompt and using the commands `ping -n 1 10.0.5.2` to ping the default gateway, and then `ping -n 1 champlain.edu` to ping champlain.edu and ensure that it is able to resolve the name.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b87ed991-a8be-4c15-aa3c-13c43fe45dbf)
+
 
 ### Part 04 - Configuring `AD01-isaiah`
 
