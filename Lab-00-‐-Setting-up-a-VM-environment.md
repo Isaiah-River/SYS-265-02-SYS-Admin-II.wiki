@@ -83,6 +83,8 @@ I then returned to the main menu by selecting `4`, and then selected `2` to chan
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/9441079e-e8f8-40b5-897f-69781212204f)
 
+At this point I was ready to install Active Directory on `AD01-isaiah`.
+
 ### Part 05 - Setting up Active Directory
 
 ### Part 06 - Configuring `MGMT01-isaiah`
