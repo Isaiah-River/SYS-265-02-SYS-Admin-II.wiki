@@ -12,10 +12,4 @@
 > * Setting up active directory
 > * Creating a domain
 > * Configuring a domain name server
-> * Joining the domain with a workstation VM.
-### • Lab 01 - Etc.
-> In this lab, I did blah blah blah.
-### • Lab 02 - Etc.
-> In this lab, I did blah blah blah.
-### • Lab 03 - Etc.
-> In this lab, I did blah blah blah.
+> * Joining the domain with a workstation VM
