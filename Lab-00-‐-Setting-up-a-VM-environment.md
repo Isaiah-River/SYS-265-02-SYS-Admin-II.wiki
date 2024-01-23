@@ -179,6 +179,10 @@ At this point I was ready to start capturing screenshots for my deliverables.
 
 **Deliverable 2 - Enumerate the two named Domain Users.**
 
+> This deliverable wanted me to enumerate my two domain user accounts that I created. I did this by running the command `Get-ADUser -filter 'Name -like "isaiah*"' -Properties MemberOf`. This essentially searches through the AD for members with a name that includes "isaiah" within it.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/fc53ef4a-122e-4e8c-bca4-d6265c2ff076)
+
 **Deliverable 3 - Print your DNS Server address and DNS A Records.**
 
 **Deliverable 4 - Check the first 3 hops of your route.**
