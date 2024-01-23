@@ -167,7 +167,11 @@ I restarted my computer to finalize the changes to `WKS01-isaiah`. At this point
 
 At this point I was ready to start capturing screenshots for my deliverables.
 
-**Deliverable 1 - Invoke PowerShell on `mgmt01-isaiah` and query the active directory for your three Windows computers.**
+**Deliverable 1 - Invoke PowerShell on `MGMT01-isaiah` and query the active directory for your three Windows computers.**
+
+> For this deliverable, I started by making sure that I was logged into `isaiah.river-adm` on `MGMT01-isaiah`. After this I booted up PowerShell. Here I ran the command `Get-ADComputer -Filter *`. This spat out my three computers connected to the `isaiah.river` domain.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/89dc5d7c-2e79-4784-a534-db92f4565e9d)
 
 **Deliverable 2 - Enumerate the two named Domain Users.**
 
