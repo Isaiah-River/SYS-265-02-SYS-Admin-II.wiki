@@ -161,6 +161,21 @@ After a brief moment, I successfully joined the domain.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/ad4421ef-728e-4e38-af6f-d26488e2c82d)
 
+I restarted my computer to finalize the changes to `WKS01-isaiah`. At this point, I was ready to move on to my deliverables.
+
+### Part 09 - Capturing deliverables
+
+At this point I was ready to start capturing screenshots for my deliverables.
+
+**Deliverable 1 - Invoke PowerShell on `mgmt01-isaiah` and query the active directory for your three Windows computers.**
+
+**Deliverable 2 - Enumerate the two named Domain Users.**
+
+**Deliverable 3 - Print your DNS Server address and DNS A Records.**
+
+**Deliverable 4 - Check the first 3 hops of your route.**
+
+**Deliverable 5 - Enumerate all the PTR records. Provide the command and output PTR records.**
 
 ***
 
