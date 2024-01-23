@@ -149,9 +149,18 @@ At this point, I should be ready to join the domain with WKS01-isaiah.
 
 ### Part 08 - Joining `WKS01-isaiah` to the domain. 
 
-Before I was able to join the `isaiah.local` domain, I had to set my DNS server in my IPv4 settings on WKS01-isaiah to the IP address of `AD01-isaiah`. 
+Before I was able to join the `isaiah.local` domain, I had to set my DNS server in my IPv4 settings on WKS01-isaiah to `10.0.5.5`, which is the IP address of `AD01-isaiah`, which is hosting my DNS. 
 
-I set the network to `isaiah`, and signed in with my `isaiah.river-adm` account.
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/f3ee2f8c-b8df-4185-87c1-84b0bfde2cc0)
+
+After this I navigated to my system properties, and I set the domain to `isaiah.local`, and signed in with my `isaiah.river-adm` account.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/4f56e6ed-7a34-4ad7-b12b-833da96c5fe3)
+
+After a brief moment, I successfully joined the domain.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/ad4421ef-728e-4e38-af6f-d26488e2c82d)
+
 
 ***
 
