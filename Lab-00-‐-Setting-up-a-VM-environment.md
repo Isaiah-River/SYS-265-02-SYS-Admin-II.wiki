@@ -167,9 +167,9 @@ After a brief moment, I successfully joined the domain.
 
 I restarted my computer to finalize the changes to `WKS01-isaiah`. At this point, I was ready to move on to my deliverables.
 
-### Part 09 - Capturing deliverables
+### Part 09 - Capturing deliverables for submission
 
-At this point I was ready to start capturing screenshots for my deliverables.
+At this point I was ready to start capturing screenshots for my deliverables. [My submission can be viewed at this link.](https://docs.google.com/document/d/1qmCWCx7_ngqPbevN0_ZNgc8DXYk-_cPtz3GKtr4S0V0/edit?usp=sharing)
 
 **Deliverable 1 - Invoke PowerShell on `MGMT01-isaiah` and query the active directory for your three Windows computers.**
 
