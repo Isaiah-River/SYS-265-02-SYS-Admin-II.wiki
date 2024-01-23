@@ -185,6 +185,10 @@ At this point I was ready to start capturing screenshots for my deliverables.
 
 **Deliverable 3 - Print your DNS Server address and DNS A Records.**
 
+> For this deliverable I had to execute commands to print out the address for the domain name server, and it's A records. I did this by first running the command `Get-DnsClientServerAddress` which returns the IPv4 address for the DNS server. After this I had to print out the A records from the DNS by running the command `Get-DnsServerResourceRecord -ZoneName isaiah.local -ComputerName AD01-isaiah -RRType A`. This essentially grabs the A records from the `isaiah.local` domain, located on `AD01-isaiah` which is running the DNS server.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/db596114-e1ad-44ae-b430-ec4d61a4b4e3)
+
 **Deliverable 4 - Check the first 3 hops of your route.**
 
 **Deliverable 5 - Enumerate all the PTR records. Provide the command and output PTR records.**
