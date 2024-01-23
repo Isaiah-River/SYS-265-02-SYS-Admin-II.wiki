@@ -15,7 +15,7 @@ My goal for this lab is to build a realistic server environment consisting of a 
 ## Completing the Lab
 ### Part 01 - Configuring `FW01-isaiah`
 
-This lab essentially involves setting up a very similar environment to the one I built in SYS Admin I. I began setting up this environment by first accessing `https://vcenter02.cyber.local/`, navigating to my VMs for SYS-265-02, and adding a new network cable to `FW01-isaiah`, and wiring it to the SYS-265-02 LAN. 
+This lab essentially involves setting up a very similar environment to the one I built in SYS Admin I. I began setting up this environment by first accessing `https://vcenter02.cyber.local/`, navigating to my VMs for SYS-265-02. I then took snapshots of each of my computers so I had a point I could revert back to. I then added a new network cable to `FW01-isaiah`, and wired it to the SYS-265-02 LAN. 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b7c04773-21b7-452d-a139-b5509cdc77a3)
 
@@ -200,6 +200,8 @@ At this point I was ready to start capturing screenshots for my deliverables. [M
 > This deliverable was similar to what I did in deliverable 3, but instead of looking for A records, I was looking for PTR records. I retrieved these by running the command `Get-DnsServerResourceRecord -ZoneName 5.0.10.in-addr.arpa -ComputerName AD01-isaiah -RRType PTR`, this looks in the `5.0.10.in-addr.arpa` zone in the `isaiah.local` domain for PTR records.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8b455100-7a5c-4615-a0fc-3b64635e3c59)
+
+After successfully finishing capturing my deliverables, I ensured to capture snapshots on each of my computers that I configured.
 
 ***
 
