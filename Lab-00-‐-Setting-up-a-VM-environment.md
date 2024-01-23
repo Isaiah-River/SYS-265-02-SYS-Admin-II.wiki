@@ -3,8 +3,12 @@
 My goal for this lab is to build a realistic server environment consisting of a routed network (LAN and WAN) as well as introduce Server 2019 Desktop and Core and the systems required to manage them.
 
 ## Objectives
-* Item 1
-* Item 2
+* Implement pfSense firewall
+* Configure VMs similarly to SYS-Admin I
+* Set up and configure active directory on `AD01-isaiah` with `MGMT01-isaiah` for managing the active directory
+* Create isaiah.local domain
+* Set up DNS with appropriate A and PTR records
+* Join `WKS01-isaiah ` to the 
 
 ***
 
