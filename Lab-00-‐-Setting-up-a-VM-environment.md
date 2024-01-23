@@ -191,7 +191,7 @@ At this point I was ready to start capturing screenshots for my deliverables.
 
 **Deliverable 4 - Check the first 3 hops of your route.**
 
-> In this deliverable I had to trace the route to `champlain.edu`, if I have configured my network correctly, the first hop should go through `FW01-isaiah`'s LAN interface(`10.0.5.2`) to the WAN default gateway `10.0.17.2`, and then out through the CYBER.LOCAL default gateway on the `192.168.4.0/24` Network. I accomplished this in two separate ways.
+> In this deliverable I had to trace the route to `champlain.edu`, if I have configured my network correctly, the first hop should go through `FW01-isaiah`'s LAN interface(`10.0.5.2`) to the WAN default gateway `10.0.17.2`, and then out through the CYBER.LOCAL default gateway on the `192.168.4.0/24` Network. I accomplished this in two separate ways. I first ran the command `Test-NetConnection champlain.edu -TraceRoute -Hops 3`. The `Test-NetConnection` cmdlet displays diagnostic information for a connection, in my case I am tracing the route to `champlain.edu` over the  course of three hops. The second way I accomplished this was running the command `tracert -h 3 champlain.edu`,  to essentially complete the same thing.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0b0e7655-44b8-405b-ac84-91cb5d772e3e)
 
