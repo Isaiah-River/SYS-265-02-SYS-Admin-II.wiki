@@ -117,11 +117,11 @@ I now needed to join `MGMT01-isaiah` to my `isaiah.local` domain. I went to my s
 
 ### Part 07 - Setting up domain user and administrator accounts
 
-After this I navigated to add other servers to manage, and added `AD01-isaiah` to the managed servers.
+After this I navigated to Server Manager, and went to "add other servers to manage", and added `AD01-isaiah` to the managed servers.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/4b29a498-3743-4b57-a46a-beedd7d54f50)
 
-I then installed Active Directory Lightweight Directory Services on `MGMT01-isaiah`.
+I then navigated to "Add roles and features" and installed Active Directory Lightweight Directory Services on `MGMT01-isaiah`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/dcdfd1f6-eb38-4cec-81c1-d31612e70add)
 
