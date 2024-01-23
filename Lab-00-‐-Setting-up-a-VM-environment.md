@@ -6,9 +6,9 @@ My goal for this lab is to build a realistic server environment consisting of a 
 * Implement pfSense firewall
 * Configure VMs similarly to SYS-Admin I
 * Set up and configure active directory on `AD01-isaiah` with `MGMT01-isaiah` for managing the active directory
-* Create isaiah.local domain
+* Create `isaiah.local` domain
 * Set up DNS with appropriate A and PTR records
-* Join `WKS01-isaiah ` to the 
+* Join `WKS01-isaiah` to the newly created `isaiah.local` domain
 
 ***
 
