@@ -197,6 +197,10 @@ At this point I was ready to start capturing screenshots for my deliverables.
 
 **Deliverable 5 - Enumerate all the PTR records. Provide the command and output PTR records.**
 
+> This deliverable was similar to what I did in deliverable 3, but instead of looking for A records, I was looking for PTR records. I retrieved these by running the command `Get-DnsServerResourceRecord -ZoneName 5.0.10.in-addr.arpa -ComputerName AD01-isaiah -RRType PTR`, this looks in the `5.0.10.in-addr.arpa` zone in the `isaiah.local` domain for PTR records.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8b455100-7a5c-4615-a0fc-3b64635e3c59)
+
 ***
 
 # Further Research
