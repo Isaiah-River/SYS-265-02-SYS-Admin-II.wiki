@@ -15,7 +15,7 @@ My goal for this lab is to build a realistic server environment consisting of a 
 ## Completing the Lab
 ### Part 01 - Configuring `FW01-isaiah`
 
-This lab essentially involves setting up a very similar environment to the one I built in SYS Admin I. I began setting up this environment by adding a new network cable to `FW01-isaiah`, and wiring it to the SYS-265-02 LAN. 
+This lab essentially involves setting up a very similar environment to the one I built in SYS Admin I. I began setting up this environment by first accessing `https://vcenter02.cyber.local/`, navigating to my VMs for SYS-265-02, and adding a new network cable to `FW01-isaiah`, and wiring it to the SYS-265-02 LAN. 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/assets/122812369/b7c04773-21b7-452d-a139-b5509cdc77a3)
 
