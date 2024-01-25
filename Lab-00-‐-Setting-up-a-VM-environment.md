@@ -221,5 +221,5 @@ After successfully finishing capturing my deliverables, I ensured to capture sna
 ### Agile Operations 
 
 > Agile operations, or AgileOps, is a DevOps model of operation that revolves on agility and flexibility.  The goal of AgileOps is to allow for operations teams to focus on the deployment, and operations of services that exist in environments that rely on continuous delivery. Similarly to continuous delivery environments AgileOps look to efficiently and effectively plan, develop, and deploy changes, rather than developing time-consuming, larger-scale models.
-
-Source - ["What is Agile Operations?"](https://www.techtarget.com/searchitoperations/definition/Agile-operations-AgileOps)
+> 
+> Source - ["What is Agile Operations?"](https://www.techtarget.com/searchitoperations/definition/Agile-operations-AgileOps)
