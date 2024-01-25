@@ -31,7 +31,7 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Configuring a domain name server
 > * Joining the domain with a workstation VM
 
-### [• Lab 01 - [Network Management](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-01-%E2%80%90-Network-Management)](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-01-%E2%80%90-Network-Management)
+### [• Lab 01 - Network Management](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-01-%E2%80%90-Network-Management)
 > In this lab, I (Insert description)
 > 
 > Objectives included in this lab:
