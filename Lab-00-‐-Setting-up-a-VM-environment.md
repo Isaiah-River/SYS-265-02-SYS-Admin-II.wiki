@@ -209,6 +209,7 @@ After successfully finishing capturing my deliverables, I ensured to capture sna
 ### Containerization
 
 > The process of containerization entails encapsulating or bundling software/code along with its dependencies into a container. These containers have the various configurations and libraries, allowing for developers to deploy containerized packages reliably and efficiently in various environments. In this sense, the code is "abstracted" from its operating system, leaving a portable and scalable version of itself.
+> 
 > Source - "[What is Containerization?](https://www.checkpoint.com/cyber-hub/cloud-security/what-is-container-security/what-is-containerization/)"
 
 ### 
