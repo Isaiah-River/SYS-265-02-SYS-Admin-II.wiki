@@ -35,6 +35,10 @@ I then ran the command `nmtui` to configure the hostname and network settings. I
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/dfd5cab2-f4c0-4d3e-b3a6-8550fe014222)
 
+After this I needed to create appropriate A and PTR records for `NMON01-isaiah`. I did this by logging into `MGMT01-isaiah`, and navigating to DNS manager. Here I navigated to `AD01-isaiah`, "Forward Lookup Zones", and then to `isaiah.local`, and created a new A record. Here I gave it the name `NMON01-isaiah`, an IP address of `10.0.5.11`, and made sure to check "Create associated pointer (PTR) record".
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/445dd718-ad65-42fb-9be5-be8ecfc1b37d)
+
 
 ### Part 03 - Installing SNMP Client on `NMON01-isaiah`
 
