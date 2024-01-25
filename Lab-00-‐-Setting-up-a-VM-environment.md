@@ -217,3 +217,9 @@ After successfully finishing capturing my deliverables, I ensured to capture sna
 > Distributed computing is a model in which a network of interconnected computers are working collaboratively to complete a task. In a traditional centralized computing, one single computer is responsible for completing all tasks. Distributed computing allows many computers take on all the parts involved in a task, also distributing the processing power that might be required to complete that task among all the computers. This distribution allows for these networks of computers to complete complex tasks within a timely manner.
 > 
 > Source - ["What is Distributed Computing?"](https://aws.amazon.com/what-is/distributed-computing/)
+
+### Agile Operations 
+
+> Agile operations, or AgileOps, is a DevOps model of operation that revolves on agility and flexibility.  The goal of AgileOps is to allow for operations teams to focus on the deployment, and operations of services that exist in environments that rely on continuous delivery. Similarly to continuous delivery environments AgileOps look to efficiently and effectively plan, develop, and deploy changes, rather than developing time-consuming, larger-scale models.
+
+Source - ["What is Agile Operations?"](https://www.techtarget.com/searchitoperations/definition/Agile-operations-AgileOps)
