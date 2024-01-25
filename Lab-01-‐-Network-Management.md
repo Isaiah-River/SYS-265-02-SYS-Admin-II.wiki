@@ -55,9 +55,10 @@ I began in an SSH session into NMON0-isaiah from my MGMT01-isaiah VM. Here I ran
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/76e9ef3c-1ec9-4c60-ab6a-b5458de970dc)
 
-After my install, it was time to configure SNMPD. I started by backing up the configuration files with the command `sudo cp /etc/snmp/snmpd.conf /etc/snmp/snmpd.conf.backup` to make a copy of `snmpd.conf` named `snmpd.conf.backup` located in the `/snmp/` directory.
+After my install, it was time to configure SNMPD. I started by backing up the configuration files by navigating to the `/etc/snmp/` with the command `cd /etc/snmp/`. After this I ran the command `sudo mv snmpd.conf snmpd.conf.backup` to rename the file `snmpd.conf` to `snmpd.conf.backup`. I then ran the command `sudo vi snmpd.conf` to create and edit a new configuration file.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d98c176b-a6fc-4d0c-ac4b-b9868a03f7ec)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/61f62758-24ce-494d-9666-97bb89a58022)
+
 
 ### Part 04 - Install SNMPD on `WEB01-isaiah`
 
