@@ -19,8 +19,23 @@ After saving my configuration, I had to restart SNMP services. I did this by acc
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0cf31b40-b3e1-42d5-81dd-dc00f5a14bc4)
 
+Now I was ready to move onto configuring `NMON01-isaiah`.
+
 ### Part 02 - Configuring `NMON01-isaiah`
  
+I started by wiring `NMON01-isaiah` to the SYS265-02 LAN, and booted it up, and logged in with the default credentials. I started first by changing the `root` account password with the command `passwd root`. I then added a new local account named `isaiah-adm` with the command `useradd isaiah-adm`, I then changed its password with the command `passwd isaiah-adm`. 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/90c58962-1a7a-47c2-88ae-5642f15de3cd)
+
+I then had to give my newly created isaiah-adm account administrative privileges. I did this by running the command `usermod -aG wheel isaiah-adm`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0d1f4866-e982-47a7-9459-1c3d1297d9be)
+
+I then ran the command `nmtui` to configure the hostname and network settings. I started by setting the hostname to `NMON01-isaiah`. I then went to "Edit a connection" and chose to edit the ethernet connection `ens192`. Here I changed the IPv4 configuration to manual, and gave it an address of `10.0.5.11/24`, a default gateway of `10.0.5.2`, a DNS server of `10.0.5.5`, and a domain of `isaiah.local`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/dfd5cab2-f4c0-4d3e-b3a6-8550fe014222)
+
+
 ### Part 03 - Installing SNMP Client on `NMON01-isaiah`
 
 ### Part 04 - Install SNMPD on `WEB01-isaiah`
