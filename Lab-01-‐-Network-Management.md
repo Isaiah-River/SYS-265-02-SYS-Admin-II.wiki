@@ -51,11 +51,11 @@ At this point I went on to install a SNMP client on `NMON01-isaiah`.
  
 ### Part 03 - Installing SNMP Client on `NMON01-isaiah`
 
-I began in an SSH session into NMON0-isaiah from my MGMT01-isaiah VM. Here I ran the command `sudo yum install net-snmp-utils` to install SNMPD.
+I began in an SSH session into NMON0-isaiah from my MGMT01-isaiah VM. Here I ran the command `sudo yum install net-snmp-utils` to install SNMP Client.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/76e9ef3c-1ec9-4c60-ab6a-b5458de970dc)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/29321857-296d-4ade-8487-75492cb3d6bc)
 
-
+After the install I 
 ### Part 04 - Install SNMPD on `WEB01-isaiah`
 
 
