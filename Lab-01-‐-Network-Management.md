@@ -39,9 +39,11 @@ After this I needed to create appropriate A and PTR records for `NMON01-isaiah`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/445dd718-ad65-42fb-9be5-be8ecfc1b37d)
 
-At this point I went to disable SSH into the `root` account. I did this by going onto `NMON01-isaiah`, and running the command `vi /etc/ssh/sshd_config` to pull up the SSH configuration. Here I went underneath the Authentication section, and replaced `#PermitRootLogin yes` with `#PermitRootLogin no`.
+At this point I went to disable SSH into the `root` account. I did this by going onto `NMON01-isaiah`, and running the command `vi /etc/ssh/sshd_config` to pull up the SSH configuration. Here I went underneath the Authentication section, and replaced `#PermitRootLogin yes` with `PermitRootLogin no`.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d910809d-8d17-40fc-934a-6a7126908ab5)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f8191c92-4281-41c8-bb73-522e9b31a11a)
+
+I then saved and quit out of vi, and ran the command `systemctl restart sshd` to restart the SSH service.
 
 ### Part 03 - Installing SNMP Client on `NMON01-isaiah`
 
