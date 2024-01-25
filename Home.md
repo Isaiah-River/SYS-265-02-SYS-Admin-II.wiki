@@ -23,7 +23,7 @@ This course focuses on the tasks and issues involved in the administration of di
 ### [• Lab 00 - Setting up a VM environment](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/wiki/Lab-01-%E2%80%90-Setting-up-a-VM-environment)
 > In this lab, I rebuilt a similar VM environment to what I completed in SYS-Admin I. 
 > 
-> Things included in this lab:
+> Objectives included in this lab:
 > * Setting up a pfSense firewall
 > * Configuring several VMs appropriately
 > * Setting up active directory
