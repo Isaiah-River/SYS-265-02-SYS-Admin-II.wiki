@@ -214,6 +214,6 @@ After successfully finishing capturing my deliverables, I ensured to capture sna
 
 ### Distributed Computing
 
-Distributed computing is a model in which a network of interconnected computers are working collaboratively to complete a task. In a traditional centralized computing, one single computer is responsible for completing all tasks. Distributed computing allows many computers take on all the parts involved in a task, also distributing the processing power that might be required to complete that task among all the computers. This distribution allows for these networks of computers to complete complex tasks within a timely manner.
-
-Source - ["What is Distributed Computing?"](https://aws.amazon.com/what-is/distributed-computing/)
+> Distributed computing is a model in which a network of interconnected computers are working collaboratively to complete a task. In a traditional centralized computing, one single computer is responsible for completing all tasks. Distributed computing allows many computers take on all the parts involved in a task, also distributing the processing power that might be required to complete that task among all the computers. This distribution allows for these networks of computers to complete complex tasks within a timely manner.
+> 
+> Source - ["What is Distributed Computing?"](https://aws.amazon.com/what-is/distributed-computing/)
