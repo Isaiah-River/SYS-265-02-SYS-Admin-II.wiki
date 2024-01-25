@@ -9,7 +9,12 @@ Description
 ***
 
 ## Completing the Lab
+
 ### Part 01 - Configuring `FW01-isaiah`'s SNMP Service
+To begin this lab, I had to configure SNMP services on pfSense. I did this by navigating to `10.0.5.2` in a web browser, and signing into pfSense. After this I navigated to "Services" and then to "SNMP". Here I enabled SNMP Daemon, and ensured the polling port was set to 161. I then set the System Location to `Lakeside`, the System Contact to `Isaiah River`, and Read Community String to `SYS265`. Finally I set the Interface Binding to LAN, and saved my configuration.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0fd0d0e1-9cc1-43ad-ba38-ce8ef5907dad)
+
 
 ### Part 02 - Configuring `NMON01-isaiah`
  
