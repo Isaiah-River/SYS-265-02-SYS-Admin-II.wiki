@@ -59,10 +59,14 @@ After my install, it was time to configure SNMPD. I started by backing up the co
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/61f62758-24ce-494d-9666-97bb89a58022)
 
+Here I put the following code into the configuration.
+
     com2sec myNetwork 10.0.5.0/24 SYS265
     group myROGroup v2c myNetwork
     view all included .1 80
     access myROGroup "" any noauth exact all none none
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/09edf165-1510-4f74-aeb6-192f7571cc74)
 
 ### Part 04 - Install SNMPD on `WEB01-isaiah`
 
