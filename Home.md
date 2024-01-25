@@ -30,3 +30,9 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Creating a domain
 > * Configuring a domain name server
 > * Joining the domain with a workstation VM
+
+### [• Lab 01 - XXX](Link)
+> In this lab, I (Insert description)
+> 
+> Objectives included in this lab:
+> * Objective 1
