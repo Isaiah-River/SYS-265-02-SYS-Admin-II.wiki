@@ -15,6 +15,9 @@ To begin this lab, I had to configure SNMP services on pfSense. I did this by na
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0fd0d0e1-9cc1-43ad-ba38-ce8ef5907dad)
 
+After saving my configuration, I had to restart SNMP services. I did this by accessing the shell on `FW01-isaiah`, and running the command `/usr/local/sbin/pfSsh.php playback svc restart SNMP`
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0cf31b40-b3e1-42d5-81dd-dc00f5a14bc4)
 
 ### Part 02 - Configuring `NMON01-isaiah`
  
