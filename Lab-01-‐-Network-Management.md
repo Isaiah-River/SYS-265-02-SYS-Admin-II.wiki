@@ -47,6 +47,8 @@ I then saved and quit out of vi, and ran the command `systemctl restart sshd` to
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/80dbb923-24c2-4761-beb9-7386d4ecdd22)
 
+At this point I went on to install a SNMP client on `NMON01-isaiah`. 
+ 
 ### Part 03 - Installing SNMP Client on `NMON01-isaiah`
 
 ### Part 04 - Install SNMPD on `WEB01-isaiah`
@@ -61,8 +63,10 @@ I then saved and quit out of vi, and ran the command `systemctl restart sshd` to
 
 
 ### Part 0X - Deliverables
-**Deliverable 1 - Description**
-
+**Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
+**Deliverable 2 - **
+**Deliverable 3 - **
+**Deliverable 4 - **
 ***
 
 # Further Research
