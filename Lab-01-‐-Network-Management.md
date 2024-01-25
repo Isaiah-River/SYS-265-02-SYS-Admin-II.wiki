@@ -43,7 +43,7 @@ At this point I went to disable SSH into the `root` account. I did this by going
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f8191c92-4281-41c8-bb73-522e9b31a11a)
 
-I then saved and quit out of vi, and ran the command `systemctl restart sshd` to restart the SSH service. At this point the ability to SSH into the `root` account is disabled. I returned to `MGMT01-isaiah`, and used the command `ssh isaiah-adm@NMON01-isaiah` to remote connect to `NMON01-isaiah` with my recently created administrative account `isaiah-adm`.
+I then saved and quit out of vi, and ran the command `systemctl restart sshd` to restart the SSH service. At this point the ability to SSH into the `root` account is disabled. I returned to `MGMT01-isaiah`, booted up PowerShell and used the command `ssh isaiah-adm@NMON01-isaiah` to remote connect to `NMON01-isaiah` with my recently created administrative account `isaiah-adm`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/80dbb923-24c2-4761-beb9-7386d4ecdd22)
 
