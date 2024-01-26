@@ -55,7 +55,10 @@ I began in an SSH session into NMON0-isaiah from my MGMT01-isaiah VM. Here I ran
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/29321857-296d-4ade-8487-75492cb3d6bc)
 
-After the install I 
+After the install I installed the SNMP client, I ran the command `snmpwalk -Os -c SYS265 -v2c FW01-isaiah system` to print out some of the SNMP values from `FW01-isaiah`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a5f101fe-9b48-4bfb-951d-042056db92f3)
+
 ### Part 04 - Install SNMPD on `WEB01-isaiah`
 
 
@@ -84,6 +87,9 @@ Here I put the following code into the configuration.
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/88755092-af2b-419c-8464-ff8adea81aab)
+
 **Deliverable 2 - **
 **Deliverable 3 - **
 **Deliverable 4 - **
