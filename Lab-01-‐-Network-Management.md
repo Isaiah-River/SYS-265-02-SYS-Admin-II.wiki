@@ -44,9 +44,6 @@ At this point I went to disable SSH into the `root` account. I did this by going
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4b9b9227-8580-4d76-a40d-5f3efba45dde)
 
-
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f8191c92-4281-41c8-bb73-522e9b31a11a)
-
 I then saved and quit out of vi, and ran the command `systemctl restart sshd` to restart the SSH service. At this point the ability to SSH into the `root` account is disabled. I returned to `MGMT01-isaiah`, booted up PowerShell and used the command `ssh isaiah-adm@NMON01-isaiah` to remote connect to `NMON01-isaiah` with my recently created administrative account `isaiah-adm`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/80dbb923-24c2-4761-beb9-7386d4ecdd22)
@@ -81,13 +78,23 @@ After this I needed to create appropriate A and PTR records for `NMON01-isaiah`.
 
 At this point I had to once again go and disable the ability to SSH into the `root` account. I did this by going onto `WEB01-isaiah`, and running the command `sudo vi /etc/ssh/sshd_config` to pull up the SSH configuration. Here I went underneath the Authentication section, and replaced `#PermitRootLogin yes` with `PermitRootLogin no`.
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/645cbd45-e298-460e-baf3-611bbfcef1a3)
+
+I then saved and quit out of vi, and ran the command `systemctl restart sshd` to restart the SSH service. At this point the ability to SSH into the `root` account is disabled. I returned to `MGMT01-isaiah`, booted up PowerShell and used the command `ssh isaiah-adm@WEB01-isaiah` to remote connect to `WEB01-isaiah` with my recently created administrative account `isaiah-adm`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e70be9b1-92b3-4187-8f9b-f9daceb76f64)
+
+I was now ready to move onto setting up SNMPD.
+
 ### Part 05 - Install SNMPD on `WEB01-isaiah`
 
+I started by installing SNMPD with the command `sudo yum install net-snmp-utils net-snmp`.
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2c4424b1-bfc3-4f8a-b327-124f53c7387b)
 
 After my install, it was time to configure SNMPD. I started by backing up the configuration files by navigating to the `/etc/snmp/` with the command `cd /etc/snmp/`. After this I ran the command `sudo mv snmpd.conf snmpd.conf.backup` to rename the file `snmpd.conf` to `snmpd.conf.backup`. I then ran the command `sudo vi snmpd.conf` to create and edit a new configuration file.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/61f62758-24ce-494d-9666-97bb89a58022)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/3861701e-c988-4cf9-b5cd-896617b2fcdd)
 
 Here I put the following code into the configuration.
 
@@ -96,7 +103,11 @@ Here I put the following code into the configuration.
     view all included .1 80
     access myROGroup "" any noauth exact all none none
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/09edf165-1510-4f74-aeb6-192f7571cc74)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/be831f95-96fa-40ae-b7f4-b8000fdd8f7a)
+
+I then saved and quit out of vi editor, and enabled and started the SNMPD service. I did this by first running the command `systemctl enable snmpd` and then the command `systemctl start snmpd`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5f4d2eac-2f9a-4936-913c-d2b2ce2daade)
 
 ### Part 06 - Installing SNMP Service on `AD01-isaiah`
 
