@@ -11,6 +11,7 @@ Description
 ## Completing the Lab
 
 ### Part 01 - Configuring `FW01-isaiah`'s SNMP Service
+
 To begin this lab, I had to configure SNMP services on pfSense. I did this by navigating to `10.0.5.2` in a web browser, and signing into pfSense. After this I navigated to "Services" and then to "SNMP". Here I enabled SNMP Daemon, and ensured the polling port was set to 161. I then set the System Location to `Lakeside`, the System Contact to `Isaiah River`, and Read Community String to `SYS265`. Finally I set the Interface Binding to LAN, and saved my configuration.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0fd0d0e1-9cc1-43ad-ba38-ce8ef5907dad)
@@ -39,7 +40,10 @@ After this I needed to create appropriate A and PTR records for `NMON01-isaiah`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/445dd718-ad65-42fb-9be5-be8ecfc1b37d)
 
-At this point I went to disable SSH into the `root` account. I did this by going onto `NMON01-isaiah`, and running the command `vi /etc/ssh/sshd_config` to pull up the SSH configuration. Here I went underneath the Authentication section, and replaced `#PermitRootLogin yes` with `PermitRootLogin no`.
+At this point I went to disable SSH into the `root` account. I did this by going onto `NMON01-isaiah`, and running the command `sudo vi /etc/ssh/sshd_config` to pull up the SSH configuration. Here I went underneath the Authentication section, and replaced `#PermitRootLogin yes` with `PermitRootLogin no`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4b9b9227-8580-4d76-a40d-5f3efba45dde)
+
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f8191c92-4281-41c8-bb73-522e9b31a11a)
 
@@ -75,7 +79,7 @@ After this I needed to create appropriate A and PTR records for `NMON01-isaiah`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2525f86c-78b1-46c6-9c62-80dde683bd97)
 
-At this point I had to once again go and disable the ability to SSH into the `root` account.
+At this point I had to once again go and disable the ability to SSH into the `root` account. I did this by going onto `WEB01-isaiah`, and running the command `sudo vi /etc/ssh/sshd_config` to pull up the SSH configuration. Here I went underneath the Authentication section, and replaced `#PermitRootLogin yes` with `PermitRootLogin no`.
 
 ### Part 05 - Install SNMPD on `WEB01-isaiah`
 
