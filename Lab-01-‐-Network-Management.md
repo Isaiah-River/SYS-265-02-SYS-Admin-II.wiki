@@ -27,7 +27,7 @@ I started by wiring `NMON01-isaiah` to the SYS265-02 LAN, and booted it up, and 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/90c58962-1a7a-47c2-88ae-5642f15de3cd)
 
-I then had to give my newly created isaiah-adm account administrative privileges. I did this by running the command `usermod -aG wheel isaiah-adm`.
+I then had to give my newly created `isaiah-adm` account administrative privileges. I did this by running the command `usermod -aG wheel isaiah-adm`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0d1f4866-e982-47a7-9459-1c3d1297d9be)
 
@@ -59,7 +59,25 @@ After the install I installed the SNMP client, I ran the command `snmpwalk -Os -
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a5f101fe-9b48-4bfb-951d-042056db92f3)
 
-### Part 04 - Install SNMPD on `WEB01-isaiah`
+After this I was ready to go and configure `WEB01-isaiah`. 
+
+### Part 04 - Configuring `WEB01-isaiah`
+
+I started configuring `WEB01-isaiah` by logging in with the default `root` credentials. From here I configured the computer similarly to how I configured `NMON01-isaiah`. I started by changing the root password with the command `passwd root`. I then used the command `useradd isaiah-adm` to create a new user, the command `passwd isaiah-adm` to change its password, and the command `usermod -aG wheel isaiah-adm` to give the user administrative privileges.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/07430058-4246-4fbe-8fd9-b76dbef95222)
+
+I then needed to configure the hostname, IPv4 settings, and join the domain. I did this by once again using the command `nmtui` to open Network Manager TUI. Here I set the hostname to `WEB01-isaiah`. After this I navigated to "Edit a connection" and then edited the "ens192" ethernet connection. Here I changed the IPv4 configuration to manual, gave it an address of `10.0.5.200/24`, a default gateway of `10.0.5.2`, a DNS server of `10.0.5.5` and a domain of `isaiah.local`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/de129e3b-a63b-422a-abd3-06e479bf36fc)
+
+After this I needed to create appropriate A and PTR records for `NMON01-isaiah`. I did this by logging into `MGMT01-isaiah`, and navigating to DNS manager. Here I navigated to `AD01-isaiah`, "Forward Lookup Zones", and then to `isaiah.local`, and created a new A record. Here I gave it the name `WEB01-isaiah`, an IP address of `10.0.5.200`, and made sure to check "Create associated pointer (PTR) record".
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2525f86c-78b1-46c6-9c62-80dde683bd97)
+
+At this point I had to once again go and disable the ability to SSH into the `root` account.
+
+### Part 05 - Install SNMPD on `WEB01-isaiah`
 
 
 
@@ -76,16 +94,16 @@ Here I put the following code into the configuration.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/09edf165-1510-4f74-aeb6-192f7571cc74)
 
-### Part 05 - Installing SNMP Service on `AD01-isaiah`
+### Part 06 - Installing SNMP Service on `AD01-isaiah`
 
-### Part 06 - Install SNMP Tools on `MGMT01-isaiah`
+### Part 07 - Install SNMP Tools on `MGMT01-isaiah`
 
-### Part 07 - Install Remote Management on `AD01-isaiah`
+### Part 08 - Install Remote Management on `AD01-isaiah`
 
-### Part 08 - SNMP Service Security Properties on `AD01-isaiah`
+### Part 09 - SNMP Service Security Properties on `AD01-isaiah`
 
 
-### Part 0X - Deliverables
+### Part 10 - Deliverables
 **Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/88755092-af2b-419c-8464-ff8adea81aab)
