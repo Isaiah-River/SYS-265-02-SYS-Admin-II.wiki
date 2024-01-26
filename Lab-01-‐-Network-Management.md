@@ -109,6 +109,10 @@ I then saved and quit out of vi editor, and enabled and started the SNMPD servic
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5f4d2eac-2f9a-4936-913c-d2b2ce2daade)
 
+After this, I used the command `systemctl status snmpd` to ensure that SNMPD was up and running correctly. I then added port 161/udp to the firewall using the command `sudo firewall-cmd --zone=public --add-port=161/udp --permanent`, and restarted the firewall with the command `sudo firewall-cmd --reload`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/889dc4bf-ccd9-49a9-a596-4133e6399cdc)
+
 ### Part 06 - Installing SNMP Service on `AD01-isaiah`
 
 ### Part 07 - Install SNMP Tools on `MGMT01-isaiah`
