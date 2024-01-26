@@ -113,6 +113,10 @@ After this, I used the command `systemctl status snmpd` to ensure that SNMPD was
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/889dc4bf-ccd9-49a9-a596-4133e6399cdc)
 
+After this I exited out of WEB01-isaiah, and remote connected to NMON01-isaiah. Here I ran the command `nslookup 10.0.5.200`, after this I ran the command `snmpwalk -Os -c SYS265 -v2c web01-isaiah system`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7bb47858-ac8c-464d-aa19-58f945fec084)
+
 ### Part 06 - Installing SNMP Service on `AD01-isaiah`
 
 ### Part 07 - Install SNMP Tools on `MGMT01-isaiah`
