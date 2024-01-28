@@ -117,7 +117,10 @@ After this I exited out of WEB01-isaiah, and remote connected to NMON01-isaiah. 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7bb47858-ac8c-464d-aa19-58f945fec084)
 
+
+
 ### Part 06 - Installing SNMP Service on `AD01-isaiah`
+
 
 ### Part 07 - Install SNMP Tools on `MGMT01-isaiah`
 
@@ -131,7 +134,10 @@ After this I exited out of WEB01-isaiah, and remote connected to NMON01-isaiah. 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/88755092-af2b-419c-8464-ff8adea81aab)
 
-**Deliverable 2 - **
+**Deliverable 2 -  Provide the output from the commands `nslookup 10.0.5.200` and `snmpwalk -Os -c SYS265 -v2c WEB01-isaiah system` run on nmon01**
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e9a215c4-86be-42d6-88bf-da240662c12d)
+
 **Deliverable 3 - **
 **Deliverable 4 - **
 ***
