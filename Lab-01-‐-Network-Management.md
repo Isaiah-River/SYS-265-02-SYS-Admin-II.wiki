@@ -151,6 +151,8 @@ In order to resolve this I needed to adjust the Firewall properties on `AD01-isa
 
 After this I needed to configure SSH for my initial use, I did this by running the command `Start-Service sshd` to start the SSH service, and then the command `Set-Service -Name sshd -StartupType 'Automatic'` to set the startup type to automatic.
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/297cf57c-bd07-4323-8737-93b787e4ebf2)
+
 ### Part 09 - SNMP Service Security Properties on `AD01-isaiah`
 
 
