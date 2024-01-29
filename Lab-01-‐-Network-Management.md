@@ -169,7 +169,15 @@ After starting Computer Management for `AD01-isaiah`, I expanded "Services and A
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cb50c600-6384-4391-ace7-68fde022e6ba)
 
-### Part 10 - Deliverables
+I applied and saved my adjustments and restarted SNMP services by expanding "SNMP Services" in the right bar of "Computer Management". Here I selected "More Actions" and selected "Restart".
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2c7fe2df-88dd-4693-992a-9a54a496bd84)
+
+### Part 10 - Querying `AD01-isaiah` from `NMON01-isaiah`
+
+### Part 11 - Capturing SNMP packets from `NMON01-isaiah` to `WEB01-isaiah`
+
+### Part 12 - Deliverables
 **Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/88755092-af2b-419c-8464-ff8adea81aab)
