@@ -154,7 +154,17 @@ I now needed to actually enable remote management on `AD01-isaiah`.
 ***
 
 # Further Research
-### Item 1
+### Community String
+> Description
+> 
+> Source -
+
+### SNMP Traps
+> Description
+> 
+> Source -
+
+### Object Identifiers (OID)
 > Description
 > 
 > Source -
