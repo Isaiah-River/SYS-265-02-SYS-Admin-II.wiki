@@ -161,8 +161,13 @@ Now I was remote connected into `AD01-isaiah`, I ran the command `Powershell` to
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7d4e237d-2af2-45d3-ba11-9854ddd6dbd7)
 
+I once again attempted to remote manage `AD01-isaiah`, this time with success. I was then ready to move on to adjust my SNMP properties.
+
 ### Part 09 - SNMP Service Security Properties on `AD01-isaiah`
 
+After starting Computer Management for `AD01-isaiah`, I expanded "Services and Applications", and navigated to "Services" and then "SNMP Services". I right clicked "SNMP Services" and selected properties. Underneath the "Security" tab, I added a new accepted community string named `SYS265`, and underneath "Accept SNMP packets from these hosts" edited `localhost` to `NMON01-isaiah`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cb50c600-6384-4391-ace7-68fde022e6ba)
 
 ### Part 10 - Deliverables
 **Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
