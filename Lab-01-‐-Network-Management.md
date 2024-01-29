@@ -145,13 +145,21 @@ After an attempt at connecting, I recieved an error message.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0ceb783f-5ab9-4aba-9ba2-5d38242f8d3e)
 
-In order to resolve this I needed to adjust the Firewall properties on `AD01-isaiah`. In order to accomplish this I first launched PowerShell on `MGMT01-isaiah`. I then used the command `ssh isaiah-adm@isaiah.local@AD01-isaiah` to log into the domain account `isaiah-adm` on `AD01-isaiah`. However, this did not work. In order to resolve this I needed to allow the ability to SSH into `AD01-isaiah`. I did this by booting up `AD01-isaiah`, here I ran the command `Powershell` to initiate a PowerShell. I then ran the commands `Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0` and `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0` to install SSH capabilities.
+In order to resolve this I needed to adjust the Firewall properties on `AD01-isaiah`. In order to accomplish this I first launched PowerShell on `MGMT01-isaiah`. I then used the command `ssh isaiah.river-adm@isaiah.local@AD01-isaiah` to log into the domain account `isaiah-adm` on `AD01-isaiah`. However, this did not work. In order to resolve this I needed to allow the ability to SSH into `AD01-isaiah`. I did this by booting up `AD01-isaiah`, here I ran the command `Powershell` to initiate a PowerShell. I then ran the commands `Add-WindowsCapability -Online -Name OpenSSH.Client~~~~0.0.1.0` and `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0` to install SSH capabilities.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d3ba5878-50e5-4ccd-a3ca-58dd5599ab47)
 
 After this I needed to configure SSH for my initial use, I did this by running the command `Start-Service sshd` to start the SSH service, and then the command `Set-Service -Name sshd -StartupType 'Automatic'` to set the startup type to automatic.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/297cf57c-bd07-4323-8737-93b787e4ebf2)
+
+At this point I should be able to SSH into `AD01-isaah`. I went back to `MGMT01-isaiah`, and ran the command `ssh isaiah.river-adm@isaiah.local@AD01-isaiah` to log into the domain account `isaiah-adm` on `AD01-isaiah`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a59dd075-16d0-4510-b95f-92f74f210245)
+
+Now I was remote connected into `AD01-isaiah`, I ran the command `Powershell` to start a PowerShell session. I then ran the command `NetFirewallRule -DisplayGroup "Remote Event Log Management" -Enabled True` to enable remote event log management, and resolving the issue when trying to remote manage `AD01-isaiah` from the server manager.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7d4e237d-2af2-45d3-ba11-9854ddd6dbd7)
 
 ### Part 09 - SNMP Service Security Properties on `AD01-isaiah`
 
