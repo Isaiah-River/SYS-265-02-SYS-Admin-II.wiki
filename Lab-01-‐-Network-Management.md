@@ -137,6 +137,16 @@ I now needed to actually enable remote management on `AD01-isaiah`.
 
 ### Part 08 - Enable Remote Management on `AD01-isaiah`
 
+I started by going into server manager, and under "AD DS" I right clicked `AD01-isaiah`, and selected computer management.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4190fa51-2254-4205-be26-3f447ea6a637)
+
+After an attempt at connecting, I recieved an error message.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0ceb783f-5ab9-4aba-9ba2-5d38242f8d3e)
+
+In order to resolve this I needed to adjust the Firewall properties on `AD01-isaiah`. In order to accomplish this I first launched PowerShell on `MGMT01-isaiah`. I then used the command `ssh isaiah-adm@isaiah.local@AD01-isaiah` to log into the domain account `isaiah-adm` on `AD01-isaiah`.
+
 ### Part 09 - SNMP Service Security Properties on `AD01-isaiah`
 
 
