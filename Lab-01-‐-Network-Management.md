@@ -117,14 +117,25 @@ After this I exited out of WEB01-isaiah, and remote connected to NMON01-isaiah. 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7bb47858-ac8c-464d-aa19-58f945fec084)
 
-
+Now I was ready to move onto installing SNMP services on `AD01-isaiah`.
 
 ### Part 06 - Installing SNMP Service on `AD01-isaiah`
 
+I started installing SNMP services on `AD01-isaiah` by navigating to server manager on `MGMT01-isaiah`. After this I went to "Add roles and features". Here I selected `AD01-isaiah`, and skipped through the wizard until I got to the features. Here I enabled SNMP services, and finished through the wizard.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d31d872c-5e04-4f79-8269-9c0b11d695a2)
+
+I now needed to install SNMP tools on `MGMT01-isaiah`. 
 
 ### Part 07 - Install SNMP Tools on `MGMT01-isaiah`
 
-### Part 08 - Install Remote Management on `AD01-isaiah`
+In order to install SNMP tools, I once again went into server manager on `MGMT01-isaiah`, and then to the "Add roles and features" wizard. Here I selected `MGMT01-isaiah` in the server selection, and went to "Features". I then expanded "Remote Server Administration Tools", and expanded "Feature Administration Tools". Here I enabled "SNMP Tools", and finished the wizard and installation. 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f93f8e90-1264-485c-ab94-f3085ef98468)
+
+I now needed to actually enable remote management on `AD01-isaiah`.
+
+### Part 08 - Enable Remote Management on `AD01-isaiah`
 
 ### Part 09 - SNMP Service Security Properties on `AD01-isaiah`
 
