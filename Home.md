@@ -3,7 +3,8 @@
 3. Course Progression
    * Lab 00 -
    * Lab 01 - 
-
+4. Group Projects
+   * Group Project 00 - 
 # Course Overview
 ### Course Description
 
