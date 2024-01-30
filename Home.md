@@ -1,10 +1,10 @@
 1. Course Overview
 2. Topic Coverage
 3. Course Progression
-   ### * Lab 00 - Setting up a VM environment
+   ## * Lab 00 - Setting up a VM environment
    * Lab 01 - Network Management
 4. Group Projects
-   * Group Project 00 - OpenNMS
+   ## * Group Project 00 - OpenNMS
 # Course Overview
 ### Course Description
 
