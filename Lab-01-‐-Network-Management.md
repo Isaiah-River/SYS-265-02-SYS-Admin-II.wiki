@@ -189,7 +189,7 @@ For my next deliverable I went to capture some SNMP packets between `NMON01-isai
 
 ### Part 11 - Capturing SNMP packets from `NMON01-isaiah` to `WEB01-isaiah`
 
-I started by opening a remote connection on `WEB01-isaiah` with the command `ssh isaiah-adm@web01-isaiah`. I then ran the command `sudo tcpdump -i ens192 port 161 -c10 -AAA` to start listening to port 161 on the ethernet connection for a count of 10 packet. In order to receive some packets, I then opened another PowerShell window, and remote connected to `NMON01-isaiah` with the command `ssh isaiah-adm@nmon01-isaiah`. I then ran the a similar system query as before, but this time on `WEB01-isaiah` instead of `AD01-isaiah`. I did this with the command `snmpwalk -Os -c SYS265 -v2c web01-isaiah system`.
+I started by opening a remote connection on `WEB01-isaiah` with the command `ssh isaiah-adm@web01-isaiah`. I then ran the command `sudo tcpdump -i ens192 port 161 -c10 -AAA` to start listening to port 161 on the ethernet connection for a count of 10 packet. In order to receive some packets, I then opened another PowerShell window, and remote connected to `NMON01-isaiah` with the command `ssh isaiah-adm@nmon01-isaiah`. I then ran the a similar system query as before, but this time on `WEB01-isaiah` instead of `AD01-isaiah`. I did this with the command `snmpwalk -Os -c SYS265 -v2c web01-isaiah system`. I then saw the SNMP packets pop up on the `WEB01-isaiah` PowerShell window.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cf937e4d-ed83-4858-9c7b-5dd9aefe999c)
 
@@ -208,7 +208,7 @@ I started by opening a remote connection on `WEB01-isaiah` with the command `ssh
 
 **Deliverable 4 - **
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d5670012-30ce-450c-b043-b02198f91cbc)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/51c3816a-aa8f-425f-8e3b-f50dd0636803)
 
 ***
 
