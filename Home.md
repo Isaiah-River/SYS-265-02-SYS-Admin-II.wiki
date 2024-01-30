@@ -1,8 +1,8 @@
 1. Course Overview
 2. Topic Coverage
 3. Course Progression
-> * Lab 00 -
-> * Lab 01 - 
+   * Lab 00 -
+   * Lab 01 - 
 
 # Course Overview
 ### Course Description
