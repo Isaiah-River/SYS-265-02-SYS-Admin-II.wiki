@@ -193,6 +193,8 @@ I started by opening a remote connection on `WEB01-isaiah` with the command `ssh
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cf937e4d-ed83-4858-9c7b-5dd9aefe999c)
 
+At this point, I was ready to move on to my deliverables.
+
 ### Part 12 - Deliverables
 
 At this point I was ready to start capturing screenshots for my deliverables. [My submission can be viewed at this link.](https://docs.google.com/document/d/1blIe-ptyAmP6d6s0AsZ7qYycRKgBAmPXYjhrpatGI_s/edit?usp=sharing)
