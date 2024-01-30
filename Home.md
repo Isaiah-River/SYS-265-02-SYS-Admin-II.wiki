@@ -44,5 +44,3 @@ This course focuses on the tasks and issues involved in the administration of di
 > 
 > Objectives included in this lab:
 > * Objective 1
-
-Course Percentage: 
