@@ -194,19 +194,20 @@ I started by opening a remote connection on `WEB01-isaiah` with the command `ssh
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cf937e4d-ed83-4858-9c7b-5dd9aefe999c)
 
 ### Part 12 - Deliverables
+
 **Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/88755092-af2b-419c-8464-ff8adea81aab)
 
-**Deliverable 2 -  Provide the output from the commands `nslookup 10.0.5.200` and `snmpwalk -Os -c SYS265 -v2c WEB01-isaiah system` run on nmon01**
+**Deliverable 2 - Provide the output from the commands `nslookup 10.0.5.200` and `snmpwalk -Os -c SYS265 -v2c WEB01-isaiah system` run on `NMON01-isaiah`**
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e9a215c4-86be-42d6-88bf-da240662c12d)
 
-**Deliverable 3 - **
+**Deliverable 3 -  Provide the output of the SNMP system values on `AD01-isaiah`**
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6bf915bf-0687-41c5-8651-6cd757bbaac2)
 
-**Deliverable 4 - **
+**Deliverable 4 - Provide a screenshot from the tcpdump session on `WEB01-isaiah` that shows the clear text community string.**
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/51c3816a-aa8f-425f-8e3b-f50dd0636803)
 
