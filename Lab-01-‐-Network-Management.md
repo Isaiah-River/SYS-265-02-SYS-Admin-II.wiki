@@ -195,6 +195,8 @@ I started by opening a remote connection on `WEB01-isaiah` with the command `ssh
 
 ### Part 12 - Deliverables
 
+At this point I was ready to start capturing screenshots for my deliverables. [My submission can be viewed at this link.](https://docs.google.com/document/d/1blIe-ptyAmP6d6s0AsZ7qYycRKgBAmPXYjhrpatGI_s/edit?usp=sharing)
+
 **Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/88755092-af2b-419c-8464-ff8adea81aab)
@@ -210,6 +212,8 @@ I started by opening a remote connection on `WEB01-isaiah` with the command `ssh
 **Deliverable 4 - Provide a screenshot from the tcpdump session on `WEB01-isaiah` that shows the clear text community string.**
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/51c3816a-aa8f-425f-8e3b-f50dd0636803)
+
+After successfully finishing capturing my deliverables, I ensured to capture snapshots on each of my VMs.
 
 ***
 
