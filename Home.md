@@ -43,3 +43,11 @@ This course focuses on the tasks and issues involved in the administration of di
 > 
 > Objectives included in this lab:
 > * Objective 1
+
+# Group Projects
+
+### • Group Project 01 - OpenNMS
+> In this project, we (Insert description)
+> 
+> Objectives included in this lab:
+> * Objective 1
