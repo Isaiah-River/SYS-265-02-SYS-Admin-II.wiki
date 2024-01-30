@@ -173,9 +173,25 @@ I applied and saved my adjustments and restarted SNMP services by expanding "SNM
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2c7fe2df-88dd-4693-992a-9a54a496bd84)
 
+Next up was querying `AD01-isaiah` while remotely connected to `NMON01-isaiah` for a deliverable.
+
 ### Part 10 - Querying `AD01-isaiah` from `NMON01-isaiah`
 
+I started by remote connecting into the local `isaiah-adm` account on `NMON01-isaiah` by using the command `ssh isaiah-adm@nmon01-isaiah`. I then ran the command `snmpwalk -Os -c SYS265 -v2c AD01-isaiah | wc -l` to print out how much SNMP information was available. In my case, there were 11981 lines.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9ced9403-5c48-4c0f-9f85-2f736a379c9e)
+
+After this I ran the command `snmpwalk -Os -c SYS265 -v2c ad01-isaiah system`, and screenshotted the output for a deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7f713706-d989-4052-b64b-2692e7b2b5f8)
+
+For my next deliverable I went to capture some SNMP packets between `NMON01-isaiah` and `WEB01-isaiah`
+
 ### Part 11 - Capturing SNMP packets from `NMON01-isaiah` to `WEB01-isaiah`
+
+I started by opening a remote connection on `WEB01-isaiah` with the command `ssh isaiah-adm@web01-isaiah`. I then ran the command `sudo tcpdump -i ens192 port 161 -c10 -AAA` to start listening to port 161 on the ethernet connection for a count of 10 packet. In order to receive some packets, I then opened another PowerShell window, and remote connected to `NMON01-isaiah` with the command `ssh isaiah-adm@nmon01-isaiah`. I then ran the a similar system query as before, but this time on `WEB01-isaiah` instead of `AD01-isaiah`. I did this with the command `snmpwalk -Os -c SYS265 -v2c web01-isaiah system`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cf937e4d-ed83-4858-9c7b-5dd9aefe999c)
 
 ### Part 12 - Deliverables
 **Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
@@ -187,7 +203,13 @@ I applied and saved my adjustments and restarted SNMP services by expanding "SNM
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e9a215c4-86be-42d6-88bf-da240662c12d)
 
 **Deliverable 3 - **
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6bf915bf-0687-41c5-8651-6cd757bbaac2)
+
 **Deliverable 4 - **
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d5670012-30ce-450c-b043-b02198f91cbc)
+
 ***
 
 # Further Research
