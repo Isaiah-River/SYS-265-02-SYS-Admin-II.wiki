@@ -1,5 +1,3 @@
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/be6184ca-e6cd-4043-a1d3-f3343c8f7c7f)
-
 # Course Overview
 ### Course Description
 
