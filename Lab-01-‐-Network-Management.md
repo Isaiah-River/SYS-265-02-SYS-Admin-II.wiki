@@ -199,17 +199,26 @@ At this point I was ready to start capturing screenshots for my deliverables. [M
 
 **Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
 
+> For this deliverable I had screenshot of the output of running the command `snmpwalk -Os -c SYS265 -v2c FW01-isaiah system` on `NMON01-isaiah` which shows some of the SNMP values from FW01-isaiah including information such as the system contact, name, and location.
+
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/88755092-af2b-419c-8464-ff8adea81aab)
 
 **Deliverable 2 - Provide the output from the commands `nslookup 10.0.5.200` and `snmpwalk -Os -c SYS265 -v2c WEB01-isaiah system` run on `NMON01-isaiah`**
+
+> In this deliverable, I had to provide the output from running the commands `nslookup 10.0.5.200`, and then `snmpwalk -Os -c SYS265 -v2c web01-isaiah system` on `NMON01-isaiah`
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e9a215c4-86be-42d6-88bf-da240662c12d)
 
 **Deliverable 3 -  Provide the output of the SNMP system values on `AD01-isaiah`**
 
+> For this deliverable I had to provide the output of the SNMP system values on `AD01-isaiah` by running the command `snmpwalk -Os -c SYS265 -v2c ad01-isaiah system` from `NMON01-isaiah`.
+
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6bf915bf-0687-41c5-8651-6cd757bbaac2)
 
 **Deliverable 4 - Provide a screenshot from the tcpdump session on `WEB01-isaiah` that shows the clear text community string.**
+
+> For this last deliverable I had to connect to `WEB01-isaiah` and run the command `sudo tcpdump -i ens192 port 161 -c10 -AAA` to start listening to port 161 on the ethernet connection for a count of 10 packet. In order to receive some packets, I then opened another PowerShell window, and remote connected to `NMON01-isaiah` with the command `ssh isaiah-adm@nmon01-isaiah`. I then ran the a similar system query as before, but this time on `WEB01-isaiah` instead of `AD01-isaiah`. I did this with the command `snmpwalk -Os -c SYS265 -v2c web01-isaiah system`. I then saw the SNMP packets pop up on the `WEB01-isaiah` PowerShell window.
+
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/51c3816a-aa8f-425f-8e3b-f50dd0636803)
 
