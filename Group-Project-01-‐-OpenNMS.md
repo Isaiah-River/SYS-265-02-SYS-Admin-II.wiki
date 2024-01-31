@@ -19,6 +19,7 @@ After installing Java, I had to actually go and install OpenNMS. I did this by f
      sudo yum install -y epel-release
 
 
+
      sudo yum install -y https://yum.opennms.org/repofiles/opennms-repo-stable-rhel8.noarch.rpm
 
 ### Part 0X - Deliverables
