@@ -1,10 +1,11 @@
 # Main Lab
 ## Overview
-Description
+In this lab, I configured SNMP services on `FW01-isaiah`, `WEB01-isaiah`, and `AD01-isaiah`.  I also configured a network monitoring system called `NMON01-isaiah`, which was used in querying our systems for SNMP properties.
 
 ## Objectives
-* Set up and configure SNMP services
-* 
+* Set up and configure SNMP services `FW01-isaiah`, `WEB01-isaiah`, and `AD01-isaiah`.
+* Set up and configure `NMON01-isaiah`.
+* Familiarize myself with SNMP services.
 
 ***
 
