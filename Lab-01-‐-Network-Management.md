@@ -199,7 +199,7 @@ At this point I was ready to start capturing screenshots for my deliverables. [M
 
 **Deliverable 1 - Output that shows some of the SNMP values from `FW01-isaiah`**
 
-> For this deliverable I had screenshot of the output of running the command `snmpwalk -Os -c SYS265 -v2c FW01-isaiah system` on `NMON01-isaiah` which shows some of the SNMP values from FW01-isaiah including information such as the system contact, name, and location.
+> For this deliverable I had to screenshot of the output of running the command `snmpwalk -Os -c SYS265 -v2c FW01-isaiah system` on `NMON01-isaiah` which shows some of the SNMP values from FW01-isaiah including information such as the system contact, name, and location.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/88755092-af2b-419c-8464-ff8adea81aab)
 
