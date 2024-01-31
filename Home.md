@@ -32,10 +32,12 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Joining the domain with a workstation VM
 
 ### [• Lab 01 - Network Management](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-01-%E2%80%90-Network-Management)
-> In this lab, I (Insert description)
+> In this lab, I configured SNMP services on `FW01-isaiah`, `WEB01-isaiah`, and `AD01-isaiah`.  I also configured a network monitoring system called `NMON01-isaiah`, which was used in querying our systems for SNMP properties.
 > 
 > Objectives included in this lab:
-> * Objective 1
+> * Set up and configure SNMP services `FW01-isaiah`, `WEB01-isaiah`, and `AD01-isaiah`.
+> * Set up and configure `NMON01-isaiah`.
+> * Familiarize myself with SNMP services.
 
 # Group Projects
 
