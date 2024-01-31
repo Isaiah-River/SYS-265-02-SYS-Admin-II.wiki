@@ -14,7 +14,7 @@ To start I had to install OpenNMS. I did this by first remote connecting into `W
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9ce9fe51-2e64-42bf-ae2c-8410197ec11c)
 
-After installing Java, I had to actually go and install OpenNMS. I did this by first adding the OpenNMS GitHub repository with the commands
+After installing Java, I had to actually go and install OpenNMS. I did this by first adding the OpenNMS GitHub repository, and then installing it with the following commands:
 
      sudo yum install -y epel-release
 
