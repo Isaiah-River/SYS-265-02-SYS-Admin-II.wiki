@@ -35,7 +35,31 @@ I then had to adjust the access policy for PostgreSQL to use MD5. I did this by 
 
 With my configuration file set, I ran the command `sudo systemctl reload postgresql-12` to reload PostgreSQL, and went on to install OpenNMS.
 
-### Part 02 - Installing OpenNMS
+### Part 02 - Installing and configuring OpenNMS
+
+To start, I added the OpenNMS repository, and imported the GPG key by running the following commands:
+
+    `sudo yum -y install https://yum.opennms.org/repofiles/opennms-repo-stable-rhel7.noarch.rpm`
+
+***
+
+    `sudo rpm --import https://yum.opennms.org/OPENNMS-GPG-KEY`
+
+I then installed OpenNMS and the various components I needed for it by running the following commands:
+
+    `sudo yum -y install opennms` 
+
+***
+
+    `sudo yum -y install epel-release`
+
+***
+
+    `sudo yum -y install R-core`
+
+***
+
+    `sudo yum -y install yum-utils`
 
 
 ### Part 0X - Deliverables
