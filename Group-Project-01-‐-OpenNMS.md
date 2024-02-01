@@ -70,6 +70,18 @@ I saved and exited out of the configuration, and ran the command `sudo /opt/open
 
 I then enabled and started OpenNMS by running the command `sudo systemctl enable --now opennms`
 
+(INSERT SCREENSHOT)
+
+I then had to adjust my firewall settings. I did so with the following commands:
+
+    sudo firewall-cmd --permanent --add-port=8980/tcp
+    sudo firewall-cmd --reload
+    sudo firewall-cmd --permanent --add-masquerade
+    sudo firewall-cmd --permanent --add-port=162/udp
+    sudo firewall-cmd --permanent --add-port=10162/udp
+    sudo firewall-cmd --permanent --add-forward-port=port=162:proto=udp:toport=10162
+    sudo firewall-cmd --reload
+
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
 
