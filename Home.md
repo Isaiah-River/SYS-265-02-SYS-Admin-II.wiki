@@ -52,7 +52,7 @@ This course focuses on the tasks and issues involved in the administration of di
 ## Group Projects
 
 ### • Group Project 01 - OpenNMS
-> In this project, we (Insert description)
+> In this project, we introduced OpenNMS into our VM environment, and configured several network management traps.
 > 
-> Objectives included in this lab:
-> * Objective 1
+> Objectives included in this project:
+> * Install and configure OpenNMS
