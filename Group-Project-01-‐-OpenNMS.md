@@ -42,6 +42,7 @@ To start, I added the OpenNMS repository, and imported the GPG key by running th
 
     # Add the OpenNMS repository
     sudo yum -y install https://yum.opennms.org/repofiles/opennms-repo-stable-rhel7.noarch.rpm
+
     # Import the GPG Key
     sudo rpm --import https://yum.opennms.org/OPENNMS-GPG-KEY
 
