@@ -61,6 +61,8 @@ I then installed OpenNMS and the various components I needed for it by running t
 
     `sudo yum -y install yum-utils`
 
+After installing these components, I disabled auto updates for OpenNMS Horizon by running the command `sudo yum-config-manager --disable opennms-repo-stable-*`. With this done, I was ready to move onto configuring OpenNMS for use. I started by configuring the PostgreSQL database access with the command `sudo -u opennms vi /opt/opennms/etc/opennms-datasources.xml`.
+
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
