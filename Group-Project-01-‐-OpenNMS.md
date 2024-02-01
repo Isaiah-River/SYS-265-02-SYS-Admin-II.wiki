@@ -61,11 +61,11 @@ I then installed OpenNMS and the various components I needed for it by running t
 
     `sudo yum -y install yum-utils`
 
-After installing these components, I disabled auto updates for OpenNMS Horizon by running the command `sudo yum-config-manager --disable opennms-repo-stable-*`. With this done, I was ready to move onto configuring OpenNMS for use. I started by configuring the PostgreSQL database access with the command `sudo -u opennms vi /opt/opennms/etc/opennms-datasources.xml`. Here I adjusted the configuration in relation to the information and passwords I set up when configuring PostgreSQL.
+After installing these components, I disabled auto updates for OpenNMS Horizon by running the command `sudo yum-config-manager --disable opennms-repo-stable-*`. With this done, I was ready to move onto configuring OpenNMS for use. I started by configuring the PostgreSQL database access with the command `sudo -u opennms vi /opt/opennms/etc/opennms-datasources.xml`. Here I adjusted the configuration in relation to the information and passwords I set up when configuring PostgreSQL as seen below:
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7899d075-d1a4-48fe-85b4-36b6cad89c13)
 
-I saved and exited out of the configuration,
+I saved and exited out of the configuration, and ran the command `sudo /opt/opennms/bin/runjava -s` to detect and assign Java environment and persist in `/opt/opennms/etc/java.conf`. I then ran the command sudo `/opt/opennms/bin/install -dis` to initialize the database and detect system libraries persisted in `/opt/opennms/etc/libraries.properties`
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
