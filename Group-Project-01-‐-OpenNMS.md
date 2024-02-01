@@ -27,6 +27,13 @@ After starting PostGreSQL, I had to creat an OpenNMS database user and password.
 
 I then adjusted the PostGreSQL superuser password with the command `sudo -i -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'Insert_Password';"`, replacing `Insert_Password` with my actual chosen password.
 
+(INSERT SCREENSHOT)
+
+I then had to adjust the access policy for PostgreSQL to use MD5. I did this by opening the configuration file for PostgreSQL using the command `sudo vi /var/lib/pgsql/12/data/pg_hba.conf`. At the bottom I adjusted the settings for Horizon accessing the database over the local network, changing both IPv4 and IPv6 local connections to use `md5` instead of `ident` under method.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8f199f74-f217-49d6-b220-5b5c9ca608b3)
+
+
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
 
