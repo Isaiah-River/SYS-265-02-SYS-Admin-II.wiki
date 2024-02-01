@@ -47,6 +47,7 @@ To start, I added the OpenNMS repository, and imported the GPG key by running th
     sudo rpm --import https://yum.opennms.org/OPENNMS-GPG-KEY
 
 I then installed OpenNMS and the various components I needed for it by running the following commands:
+
     # Install OpenNMS
     sudo yum -y install opennms
 
