@@ -25,7 +25,8 @@ After starting PostGreSQL, I had to creat an OpenNMS database user and password.
 
 (INSERT SCREENSHOT)
 
-I then adjusted the PostGreSQL superuser password with the command `sudo -i -u postgres psql -c "ALTER USER postgres WITH PASSWORD '(Insert_Password)';"`
+I then adjusted the PostGreSQL superuser password with the command `sudo -i -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'Insert_Password';"`, replacing `Insert_Password` with my actual chosen password.
+
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
 
