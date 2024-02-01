@@ -29,6 +29,7 @@ This course focuses on the tasks and issues involved in the administration of di
 * Automation and Provisioning
 
 # Course Progression
+## Labs
 ### [• Lab 00 - Setting up a VM environment](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-2/wiki/Lab-01-%E2%80%90-Setting-up-a-VM-environment)
 > In this lab, I rebuilt a similar VM environment to what I completed in SYS-Admin I. 
 > 
@@ -48,7 +49,7 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Set up and configure `NMON01-isaiah`.
 > * Familiarize myself with SNMP services.
 
-# Group Projects
+## Group Projects
 
 ### • Group Project 01 - OpenNMS
 > In this project, we (Insert description)
