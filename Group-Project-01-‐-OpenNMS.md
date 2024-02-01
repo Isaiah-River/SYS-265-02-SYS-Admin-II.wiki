@@ -74,9 +74,14 @@ I then enabled and started OpenNMS by running the command `sudo systemctl enable
 
 I then had to adjust my firewall settings. I did so with the following commands:
 
+    # Allow connection to the web UI from your network
     sudo firewall-cmd --permanent --add-port=8980/tcp
     sudo firewall-cmd --reload
+
+    # Enable Masquerade to allow port forwarding
     sudo firewall-cmd --permanent --add-masquerade
+
+    # Forward SNMP Trap UDP port 162 to 10162
     sudo firewall-cmd --permanent --add-port=162/udp
     sudo firewall-cmd --permanent --add-port=10162/udp
     sudo firewall-cmd --permanent --add-forward-port=port=162:proto=udp:toport=10162
