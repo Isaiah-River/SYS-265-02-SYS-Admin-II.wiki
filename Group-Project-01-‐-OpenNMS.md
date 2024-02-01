@@ -10,18 +10,22 @@ For this group project we looked into various network monitoring systems, and ch
 ## Completing the Lab
 ### Part 01 - Installing and Configuring PostgreSQL
 
-To avoid any issues with my configuration, I began by running the command `sudo yum update -y` to update the yum installer. After this I had to install and configure PostgreSQL, which is a prerequisite for setting up OpenNMS. I started by installing PostgreSQL by running the following commands:
+I started by logging into `MGMT01-isaiah` and starting a PowerShell session. I ran the command `ssh isaiah-adm@NMON01-isaiah` to remote connect into `NMON01-isaiah`. To avoid any issues with my configuration, I began by running the command `sudo yum update -y` to update the yum installer. After this I had to install and configure PostgreSQL, which is a prerequisite for setting up OpenNMS. I installed PostgreSQL by running the following commands:
 
     `sudo yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm` to 
 
 ***
     `sudo yum install postgresql12-server postgresql12 -y`
 
-After installing PostgreSQL, I had to initialize the database. I did this by running the command `sudo /usr/pgsql-12/bin/postgresql-12-setup initdb`. I then enabled PostgreSQL on system boot and started it immediately with the command `sudo systemctl enable --now postgresql-12`.
+After installing PostgreSQL, I had to configure it. To start I had to initialize the database. I did this by running the command `sudo /usr/pgsql-12/bin/postgresql-12-setup initdb`. I then enabled PostgreSQL on system boot and started it immediately with the command `sudo systemctl enable --now postgresql-12`.
 
 (INSERT SCREENSHOT)
 
+After starting PostGreSQL, I had to creat an OpenNMS database user and password. I did this by running the command `sudo -i -u postgres createuser -P opennms`, which prompted to add a password to the account. This created a user named `opennms` with my selected password. I then ran the command `sudo -i -u postgres createdb -O opennms opennms` to create an empty database and set the owner to the `opennms` user.
 
+(INSERT SCREENSHOT)
+
+I then adjusted the PostGreSQL superuser password with the command `sudo -i -u postgres psql -c "ALTER USER postgres WITH PASSWORD '(Insert Password)';"`
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
 
