@@ -13,10 +13,10 @@ For this group project we looked into various network monitoring systems, and ch
 I started by logging into `MGMT01-isaiah` and starting a PowerShell session. I ran the command `ssh isaiah-adm@NMON01-isaiah` to remote connect into `NMON01-isaiah`. To avoid any issues with my configuration, I began by running the command `sudo yum update -y` to update the yum installer. After this I had to install and configure PostgreSQL, which is a prerequisite for setting up OpenNMS. I installed PostgreSQL by running the following commands:
 
     # Add PostgreSQL 12 package repository
-    `sudo yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm`
+    sudo yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm
 
     # Install PostgreSQL 12 client and server
-    `sudo yum install postgresql12-server postgresql12 -y`
+    sudo yum install postgresql12-server postgresql12 -y
 
 After installing PostgreSQL, I had to configure it. To start I had to initialize the database. I did this by running the command `sudo /usr/pgsql-12/bin/postgresql-12-setup initdb`. I then enabled PostgreSQL on system boot and started it immediately with the command `sudo systemctl enable --now postgresql-12`.
 
