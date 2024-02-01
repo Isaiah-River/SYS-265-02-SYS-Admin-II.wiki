@@ -17,6 +17,10 @@ To avoid any issues with my configuration, I began by running the command `sudo 
 ***
     `sudo yum install postgresql12-server postgresql12 -y`
 
+After installing PostgreSQL, I had to initialize the database. I did this by running the command `sudo /usr/pgsql-12/bin/postgresql-12-setup initdb`. I then enabled PostgreSQL on system boot and started it immediately with the command `sudo systemctl enable --now postgresql-12`.
+
+(INSERT SCREENSHOT)
+
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
