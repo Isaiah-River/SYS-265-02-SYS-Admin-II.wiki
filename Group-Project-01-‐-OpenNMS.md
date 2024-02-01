@@ -12,7 +12,7 @@ For this group project we looked into various network monitoring systems, and ch
 
 I started by logging into `MGMT01-isaiah` and starting a PowerShell session. I ran the command `ssh isaiah-adm@NMON01-isaiah` to remote connect into `NMON01-isaiah`. To avoid any issues with my configuration, I began by running the command `sudo yum update -y` to update the yum installer. After this I had to install and configure PostgreSQL, which is a prerequisite for setting up OpenNMS. I installed PostgreSQL by running the following commands:
 
-    `sudo yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm` to 
+    `sudo yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm`
 
 ***
     `sudo yum install postgresql12-server postgresql12 -y`
@@ -65,7 +65,11 @@ After installing these components, I disabled auto updates for OpenNMS Horizon b
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7899d075-d1a4-48fe-85b4-36b6cad89c13)
 
-I saved and exited out of the configuration, and ran the command `sudo /opt/opennms/bin/runjava -s` to detect and assign Java environment and persist in `/opt/opennms/etc/java.conf`. I then ran the command sudo `/opt/opennms/bin/install -dis` to initialize the database and detect system libraries persisted in `/opt/opennms/etc/libraries.properties`
+I saved and exited out of the configuration, and ran the command `sudo /opt/opennms/bin/runjava -s` to detect and assign Java environment and persist in `/opt/opennms/etc/java.conf`. I then ran the command `sudo /opt/opennms/bin/install -dis` to initialize the database and detect system libraries persisted in `/opt/opennms/etc/libraries.properties`
+
+(INSERT SCREENSHOT)
+
+I then enabled and started OpenNMS by running the command `sudo systemctl enable --now opennms`
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
