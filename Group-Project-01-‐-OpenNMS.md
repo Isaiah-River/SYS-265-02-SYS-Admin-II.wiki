@@ -8,23 +8,15 @@ For this group project we looked into various network monitoring systems, and ch
 ***
 
 ## Completing the Lab
-### Part 01 - Installing OpenNMS
+### Part 01 - Installing and Configuring PostgreSQL
 
-To start I had to install OpenNMS. I did this by first remote connecting into `WEB01-isaiah` with the command `ssh isaiah-adm@web01-isaiah`. I then had to install Java as it was a requirement for OpenNMS. I did this by running the command `sudo yum install java-11-openjdk-devel`.
+To avoid any issues with my configuration, I began by running the command `sudo yum update -y` to update the yum installer. After this I had to install and configure PostgreSQL, which is a prerequisite for setting up OpenNMS. I started by installing PostgreSQL by running the following commands:
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9ce9fe51-2e64-42bf-ae2c-8410197ec11c)
-
-After installing Java, I had to actually go and install OpenNMS. I did this by first adding the OpenNMS GitHub repository, and then installing it with the following commands:
-
-     sudo yum install -y epel-release
+    `sudo yum -y install https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm` to 
 
 ***
+    `sudo yum install postgresql12-server postgresql12 -y`
 
-     sudo yum install -y https://yum.opennms.org/repofiles/opennms-repo-stable-rhel8.noarch.rpm
-
-***
-
-     sudo yum install -y opennms
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
