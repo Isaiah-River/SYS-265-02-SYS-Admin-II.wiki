@@ -1,10 +1,10 @@
 # * [Main Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#main-lab)
 
-##     • [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#overview)
+    • [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#overview)
 
-##     • [Objectives](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#objectives)
+    • [Objectives](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#objectives)
 
-##     • [Completing the Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#completing-the-lab)
+    • [Completing the Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#completing-the-lab)
 
 ##     • [Part 01 - Configuring FW01-isaiah](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#part-01---configuring-fw01-isaiah)
 
