@@ -1,6 +1,6 @@
 # * [Main Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#main-lab)
 
-    ## * [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#overview)
+##     * [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#overview)
 
     ## * [Objectives](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#objectives)
 
