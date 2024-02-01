@@ -41,22 +41,22 @@ With my configuration file set, I ran the command `sudo systemctl reload postgre
 To start, I added the OpenNMS repository, and imported the GPG key by running the following commands:
 
     # Add the OpenNMS repository
-    `sudo yum -y install https://yum.opennms.org/repofiles/opennms-repo-stable-rhel7.noarch.rpm`
+    sudo yum -y install https://yum.opennms.org/repofiles/opennms-repo-stable-rhel7.noarch.rpm
     # Import the GPG Key
-    `sudo rpm --import https://yum.opennms.org/OPENNMS-GPG-KEY`
+    sudo rpm --import https://yum.opennms.org/OPENNMS-GPG-KEY
 
 I then installed OpenNMS and the various components I needed for it by running the following commands:
     # Install OpenNMS
-    `sudo yum -y install opennms` 
+    sudo yum -y install opennms
 
     # Install epel-release
-    `sudo yum -y install epel-release`
+    sudo yum -y install epel-release
 
     # Install R-Core
-    `sudo yum -y install R-core`
+    sudo yum -y install R-core
 
     # Install Yum-Utils
-    `sudo yum -y install yum-utils`
+    sudo yum -y install yum-utils
 
 After installing these components, I disabled auto updates for OpenNMS Horizon by running the command `sudo yum-config-manager --disable opennms-repo-stable-*`. With this done, I was ready to move onto configuring OpenNMS for use. I started by configuring the PostgreSQL database access with the command `sudo -u opennms vi /opt/opennms/etc/opennms-datasources.xml`. Here I adjusted the configuration in relation to the information and passwords I set up when configuring PostgreSQL as seen below:
 
