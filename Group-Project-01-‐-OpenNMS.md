@@ -33,7 +33,10 @@ I then had to adjust the access policy for PostgreSQL to use MD5. I did this by 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8f199f74-f217-49d6-b220-5b5c9ca608b3)
 
-With my configuration file set, I ran the command `sudo systemctl reload postgresql-12` to reload PostgreSQL, and went on to install OpenNMS
+With my configuration file set, I ran the command `sudo systemctl reload postgresql-12` to reload PostgreSQL, and went on to install OpenNMS.
+
+### Part 02 - Installing OpenNMS
+
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
