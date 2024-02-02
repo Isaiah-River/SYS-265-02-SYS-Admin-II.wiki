@@ -70,7 +70,7 @@ After installing these components, I disabled auto updates for OpenNMS Horizon b
 
 I saved and exited out of the configuration, and ran the command `sudo /opt/opennms/bin/runjava -s` to detect and assign Java environment and persist in `/opt/opennms/etc/java.conf`. I then ran the command `sudo /opt/opennms/bin/install -dis` to initialize the database and detect system libraries persisted in `/opt/opennms/etc/libraries.properties`
 
-(INSERT SCREENSHOT)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8f540571-de1b-4fc6-8a94-2ebfdf27fd56)
 
 I then enabled and started OpenNMS by running the command `sudo systemctl enable --now opennms`
 
