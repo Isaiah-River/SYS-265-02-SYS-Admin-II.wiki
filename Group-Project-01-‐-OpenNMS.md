@@ -91,7 +91,12 @@ I then had to adjust my firewall settings. I did so with the following commands:
     sudo firewall-cmd --permanent --add-forward-port=port=162:proto=udp:toport=10162
     sudo firewall-cmd --reload
 
-With my Firewall configured, I ran the command `snmptrap -v2c -c SYS265 10.0.5.11 '' 1.3.6.1.4.1.2021.991.17 .1.3.6.1.2.1.1.6.0 s "Text you would like to send"`
+With my Firewall configured, I ran the command `snmptrap -v2c -c SYS265 10.0.5.11 '' 1.3.6.1.4.1.2021.991.17 .1.3.6.1.2.1.1.6.0 s "Test Trap"`
+
+### Part 03 - Web configuration
+
+After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, and connected to `10.0.5.11:8090/opennms` to connect to connect through the web GUI. Here I logged in with the default credentials of a username of `admin`, and a password of `admin`.
+
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
