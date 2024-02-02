@@ -24,7 +24,7 @@ After this I had to install and configure PostgreSQL, which is a prerequisite fo
 
 After installing PostgreSQL, I had to configure it. To start I had to initialize the database. I did this by running the command `sudo /usr/pgsql-12/bin/postgresql-12-setup initdb`. I then enabled PostgreSQL on system boot and started it immediately with the command `sudo systemctl enable --now postgresql-12`.
 
-(INSERT SCREENSHOT)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/626972d8-0fe4-4799-b25f-1f2997682354)
 
 After starting PostGreSQL, I had to creat an OpenNMS database user and password. I did this by running the command `sudo -i -u postgres createuser -P opennms`, which prompted to add a password to the account. This created a user named `opennms` with my selected password. I then ran the command `sudo -i -u postgres createdb -O opennms opennms` to create an empty database and set the owner to the `opennms` user.
 
