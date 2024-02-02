@@ -74,7 +74,7 @@ I saved and exited out of the configuration, and ran the command `sudo /opt/open
 
 I then enabled and started OpenNMS by running the command `sudo systemctl enable --now opennms`
 
-(INSERT SCREENSHOT)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8afa48e6-bd52-4620-92c2-ba6ca0ace81f)
 
 I then had to adjust my firewall settings. I did so with the following commands:
 
