@@ -12,7 +12,7 @@ For this group project we looked into various network monitoring systems, and ch
 
 I started by logging into `MGMT01-isaiah` and starting a PowerShell session. I ran the command `ssh isaiah-adm@NMON01-isaiah` to remote connect into `NMON01-isaiah`. To avoid any issues with my configuration, I began by running the command `sudo yum update -y` to update the yum installer.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c089f15a-1601-4f95-985e-ad5062c49afa)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/fb814b85-89f3-4352-90c2-8c860c83eea1)
 
 After this I had to install and configure PostgreSQL, which is a prerequisite for setting up OpenNMS. I installed PostgreSQL by running the following commands:
 
