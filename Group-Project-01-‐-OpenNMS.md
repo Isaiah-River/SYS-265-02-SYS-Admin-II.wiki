@@ -28,7 +28,7 @@ After installing PostgreSQL, I had to configure it. To start I had to initialize
 
 After starting PostGreSQL, I had to creat an OpenNMS database user and password. I did this by running the command `sudo -i -u postgres createuser -P opennms`, which prompted to add a password to the account. This created a user named `opennms` with my selected password. I then ran the command `sudo -i -u postgres createdb -O opennms opennms` to create an empty database and set the owner to the `opennms` user.
 
-(INSERT SCREENSHOT)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d83f45c0-3e41-4a9a-b154-fc04aaa767ba)
 
 I then adjusted the PostGreSQL superuser password with the command `sudo -i -u postgres psql -c "ALTER USER postgres WITH PASSWORD 'Insert_Password';"`, replacing `Insert_Password` with my actual chosen password.
 
