@@ -95,7 +95,7 @@ With my Firewall configured, I ran the command `snmptrap -v2c -c SYS265 10.0.5.1
 
 ### Part 03 - Web configuration
 
-After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, and connected to `10.0.5.11:8090/opennms` to connect to connect through the web GUI. Here I logged in with the default credentials of a username of `admin`, and a password of `admin`. After this I navigated to settings in the top right corner, I then navigated to "Manually add an interface" under "Provisioning". I then added the IP addresses of `FW01-isaiah` (`10.0.5.2`), `MGMT01-isaiah` (`10.0.5.10`),  `AD01-isaiah` (`10.0.5.5)`, `WEB01-isaiah` (`10.0.5.200`), and `NMON01-isaiah` (`10.0.5.11`). I then navigated to info and then nodes to confirm that each of my interfaces were there.
+After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, and connected to `10.0.5.11:8090/opennms` to connect to connect through the web GUI. Here I logged in with the default credentials of a username of `admin`, and a password of `admin`. After this I navigated to settings in the top right corner, I then navigated to "Manually add an interface" under "Provisioning". I then added the IP addresses of `FW01-isaiah` (`10.0.5.2`), `MGMT01-isaiah` (`10.0.5.10`),  `AD01-isaiah` (`10.0.5.5`), `WEB01-isaiah` (`10.0.5.200`), and `NMON01-isaiah` (`10.0.5.11`). I then navigated to info and then nodes to confirm that each of my interfaces were there.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea6e6fbf-f3e5-4b1d-a779-0db842a78f0a)
 
