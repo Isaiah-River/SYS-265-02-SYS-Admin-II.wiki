@@ -95,10 +95,7 @@ With my Firewall configured, I ran the command `snmptrap -v2c -c SYS265 10.0.5.1
 
 ### Part 03 - Web configuration
 
-After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, and connected to `10.0.5.11:8090/opennms` to connect to connect through the web GUI. Here I logged in with the default credentials of a username of `admin`, and a password of `admin`. After logging in, I clicked the plus button in the top right to add a new node. Here I supplied the information for `MGMT01-isaiah`.
-
-
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/18d6bc71-77c2-4da7-a038-86583f671517)
+After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, and connected to `10.0.5.11:8090/opennms` to connect to connect through the web GUI. Here I logged in with the default credentials of a username of `admin`, and a password of `admin`. 
 
 
 ### Part 0X - Deliverables
