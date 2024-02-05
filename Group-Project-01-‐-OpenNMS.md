@@ -99,6 +99,14 @@ After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea6e6fbf-f3e5-4b1d-a779-0db842a78f0a)
 
+After this I went back to settings. Here I navigated to "Manage surveillance categories" under "Provisioning". I started by removing the default categories. I then added a new category named `SYS265 Network`. 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c021c2fe-9bbb-441f-b103-d3d1b33ab970)
+
+I then edited the newly created category, and added all my VMs.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8caddd99-e006-4398-8595-2ca40ec2f94b)
+
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
 
