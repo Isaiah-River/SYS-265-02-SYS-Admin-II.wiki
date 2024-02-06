@@ -103,6 +103,13 @@ After this I navigated back to the "Admin" settings in the top right. I then fou
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2cf51fad-8552-4e74-a379-5e13fba6f779)
 
+Here I set the range of IPs to the Linux systems by filling the rule in with `IPADDR IPLIKE 10.0.5.11,200`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ee3d7ad0-6884-4883-b4da-7e5e3e5aa705)
+
+I then clicked validate rule, and confirmed that my IP addresses for each Linux system were here and correct. I then continued to choose the path. Here I then set the path configuration as seen below:
+
+I then went back and repeated this step for my Windows PCs.
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
