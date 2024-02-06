@@ -109,6 +109,8 @@ Here I set the range of IPs to the Linux systems by filling the rule in with `IP
 
 I then clicked validate rule, and confirmed that my IP addresses for each Linux system were here and correct. I then continued to choose the path. Here I then set the path configuration as seen below:
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5e517a99-7008-4e03-91dd-3c86d4d41a0c)
+
 I then went back and repeated this step for my Windows PCs.
 
 ### Part 0X - Deliverables
