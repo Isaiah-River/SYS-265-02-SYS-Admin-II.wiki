@@ -99,7 +99,7 @@ After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea6e6fbf-f3e5-4b1d-a779-0db842a78f0a)
 
-After this I navigated back to the "Admin" settings in the top right. I then found "Configure notifications" under "Event Management", and selected "Configure event notifications". I then clicked the "Add new event notification" button. I then searched for `OpenNMS-defined node event: nodeDown`, selected it, and hit next.
+After this I navigated back to the "Admin" settings in the top right. I then found "Configure notifications" under "Event Management", and selected "Configure event notifications". I started by disabling the default "nodeDown" event. I then clicked the "Add new event notification" button. I then searched for `OpenNMS-defined node event: nodeDown`, selected it, and hit next.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2cf51fad-8552-4e74-a379-5e13fba6f779)
 
@@ -111,7 +111,7 @@ I then clicked validate rule, and confirmed that my IP addresses for each Linux 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5e517a99-7008-4e03-91dd-3c86d4d41a0c)
 
-I then went back and repeated this step for my Windows PCs.
+I clicked finish, and made sure to enable my new event notification. I then went back and repeated this step for my Windows PC's IP range, and a similar path configuration.
 
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
