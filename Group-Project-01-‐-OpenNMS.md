@@ -99,8 +99,6 @@ After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea6e6fbf-f3e5-4b1d-a779-0db842a78f0a)
 
-
-
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
 
