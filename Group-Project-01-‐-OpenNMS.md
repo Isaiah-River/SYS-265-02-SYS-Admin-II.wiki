@@ -99,6 +99,8 @@ After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea6e6fbf-f3e5-4b1d-a779-0db842a78f0a)
 
+After this I navigated back to the "Admin" settings in the top right. I then found "Configure notifications" under "Event Management", and selected "Configure event notifications". I then clicked the "Add new event notification" button. I then searched for `OpenNMS-defined node event: nodeDown`, selected it, and hit next.
+
 ### Part 0X - Deliverables
 **Deliverable 1 - Description**
 
