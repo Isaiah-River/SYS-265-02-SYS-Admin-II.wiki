@@ -133,6 +133,8 @@ I clicked finish, and made sure to enable my new event notification. I then went
 
 **Deliverable 1 - What Server Monitoring Software are you using, and reference where you got it.**
 
+For our group project, we decided to use OpenNMS, a free network monitoring service. The repo can be found at [this link](https://download.postgresql.org/pub/repos/yum/reporpms/EL-7-x86_64/pgdg-redhat-repo-latest.noarch.rpm).
+
 **Deliverable 2 - Provide the build and configuration instructions for your clients and your Network Management Server Software, such that another SYS265 student can duplicate your installation.**
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d602c9fd-c4d0-43c3-b6f0-59005965378e)
