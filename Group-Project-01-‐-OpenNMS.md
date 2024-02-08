@@ -161,18 +161,23 @@ For our group project, we decided to use OpenNMS, a free network monitoring serv
 **Deliverable 7 - Provide a team video demo**
 
 Link to folder with Team Video Demos:
+
 https://drive.google.com/drive/folders/1kl-YC2z7iX3J9d28_JprGqHo7bL6XjGA?usp=drive_link
 
 Part 1 - Successfully installed and configured solution review:
+
 https://drive.google.com/file/d/1oxBh89ucz-YFDVEOoBfLlcH3m0Sr31PV/view?usp=drive_link
 
 Part 2 - Test that shows an alert when two of your hosts go down:
+
 https://drive.google.com/file/d/1AX6T89r7RxcgxrdWKMRvbIRAYZLZtXng/view?usp=drive_link
 
 Part 3 - Test that shows an alert when one of your monitored assets' hard drives passes a threshold:
+
 https://drive.google.com/file/d/1Zdj_MhktuoMcw57CzU0vMv4vf0O6ua3J/view?usp=sharing
 
 Part 4 - What are the pros and cons of OpenNMS:
+
 https://drive.google.com/file/d/1lv6BveABlx99nJcQVp8EQCnetB6m3qya/view?usp=drive_link
 
 ***
