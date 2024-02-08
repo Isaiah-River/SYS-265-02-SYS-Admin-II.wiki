@@ -4,7 +4,7 @@
     * Overview
     * Objectives
     * Completing the project
-        * Part 01 - Installing and Configuring PostgreSQL
+        * Part 01 - Installing and onfiguring PostgreSQL
         * Part 02 - Installing and configuring OpenNMS
         * Part 03 - Web configuration
         * Part 04 - Setting up an alarm for when nodes go down
@@ -25,7 +25,7 @@ For this group project we looked into various network monitoring systems, and ch
 ***
 
 ## Completing the project
-### Part 01 - Installing and Configuring PostgreSQL
+### Part 01 - Installing and configuring PostgreSQL
 
 I started by logging into `MGMT01-isaiah` and starting a PowerShell session. I ran the command `ssh isaiah-adm@NMON01-isaiah` to remote connect into `NMON01-isaiah`. To avoid any issues with my configuration, I began by running the command `sudo yum update -y` to update the yum installer.
 
