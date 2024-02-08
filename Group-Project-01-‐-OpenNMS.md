@@ -99,7 +99,19 @@ After finishing my install of OpenNMS, I launched a browser on `MGMT01-isaiah`, 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea6e6fbf-f3e5-4b1d-a779-0db842a78f0a)
 
-After this I navigated back to the "Admin" settings in the top right. I then found "Configure notifications" under "Event Management", and selected "Configure event notifications". I started by disabling the default "nodeDown" event. I then clicked the "Add new event notification" button. I then searched for `OpenNMS-defined node event: nodeDown`, selected it, and hit next.
+I then changed the community string for each of my nodes. I did this by once again navigating to the Admin settings tab in the top right. From here I found “Configure SNMP community names by IP address”.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/774519f8-ceb2-49a4-a821-2846697e2308)
+
+Here I looked up the IP addresses for connected nodes, and adjusted the v1/v2c specific parameters to read and write to the SYS265 community string.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9377066f-3443-453b-9ab1-e59b5e9de89a)
+
+With my nodes correctly added, I was ready to move on  to configuring my alarms.
+
+### Part 04 - Setting up an alarm for when nodes go down
+
+In order to start setting up alarms, I navigated back to the "Admin" settings in the top right. I then found "Configure notifications" under "Event Management", and selected "Configure event notifications". I started by disabling the default "nodeDown" event. I then clicked the "Add new event notification" button. I then searched for `OpenNMS-defined node event: nodeDown`, selected it, and hit next.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2cf51fad-8552-4e74-a379-5e13fba6f779)
 
@@ -111,11 +123,27 @@ I then clicked validate rule, and confirmed that my IP addresses for each Linux 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5e517a99-7008-4e03-91dd-3c86d4d41a0c)
 
-I clicked finish, and made sure to enable my new event notification. I then went back and repeated this step for my Windows PC's IP range, and a similar path configuration.
+I clicked finish, and made sure to enable my new event notification. I then went back and repeated this step for my Windows PC's IP range, and a similar path configuration. This concluded my alarms for when nodes go down.
 
-### Part 0X - Deliverables
+### Part 05 - Setting up an alarm for when disk usage is past a threshold
+
+### Part 06 - Deliverables
+
 [My submission can be viewed at this link.](https://docs.google.com/document/d/17qdyjN8fiYO800L0RJQFAaQ4LLrokTCLYpKMjtDHj4w/edit?usp=sharing)
-**Deliverable 1 - Description**
+
+**Deliverable 1 - What Server Monitoring Software are you using, and reference where you got it.**
+
+**Deliverable 2 - Provide the build and configuration instructions for your clients and your Network Management Server Software, such that another SYS265 student can duplicate your installation.**
+
+**Deliverable 3 - Review successfully installed and configured solution.**
+
+**Deliverable 4 - Develop a test that shows an alert when two of your hosts go down (test on Linux and Windows).**
+
+**Deliverable 5 - Develop a test that shows an alert when one of your monitored assets hard drives passes a threshold (Linux or Windows).**
+
+**Deliverable 6 - What are the pros and cons of this software? Would you recommend it?**
+
+**Deliverable 7 - Provide a team video demo**
 
 
 ***
