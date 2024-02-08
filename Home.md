@@ -49,6 +49,20 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Set up and configure `NMON01-isaiah`.
 > * Familiarize myself with SNMP services.
 
+### • Lab 02 - Docker
+> (Overview)
+>
+> Objectives included in this lab:
+> * Object 1
+
+## Solo Projects
+
+### • Solo Project 01 - Docker
+> (Overview)
+>
+> Objectives included in this lab:
+> * Object 1
+
 ## Group Projects
 
 ### • [Group Project 01 - OpenNMS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/)
