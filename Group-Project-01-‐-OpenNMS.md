@@ -1,3 +1,17 @@
+# Navigation
+
+* Main Project
+    * Overview
+    * Objectives
+    * Completing the project
+        * Part 01 - Installing and Configuring PostgreSQL
+        * Part 02 - Installing and configuring OpenNMS
+        * Part 03 - Web configuration
+        * Part 04 - Setting up an alarm for when nodes go down
+        * Part 05 - Setting up an alarm for when disk usage is past a threshold
+        * Part 06 - Deliverables
+    * Further Research
+        * GPG Key
 # Main project
 ## Overview
 For this group project we looked into various network monitoring systems, and chose one to install, configure, and implement into our VM environment. Our group decided to focus on OpenNMS.
