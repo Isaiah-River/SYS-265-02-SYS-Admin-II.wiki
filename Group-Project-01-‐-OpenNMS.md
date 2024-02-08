@@ -135,6 +135,8 @@ I clicked finish, and made sure to enable my new event notification. I then went
 
 **Deliverable 2 - Provide the build and configuration instructions for your clients and your Network Management Server Software, such that another SYS265 student can duplicate your installation.**
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ec49b973-cab4-487c-81f5-24db6b550bb8)
+
 **Deliverable 3 - Review successfully installed and configured solution.**
 
 **Deliverable 4 - Develop a test that shows an alert when two of your hosts go down (test on Linux and Windows).**
