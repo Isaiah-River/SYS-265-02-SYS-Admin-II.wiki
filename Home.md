@@ -8,18 +8,18 @@
 
 
 # Navigation
-* Course Overview
-    * Course Description
-    * Topic Coverage
-* Course Progression
-    * Labs
-        * Lab 00 - Setting up a VM environment
-        * Lab 01 - Network Management
+* [Course Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#course-overview)
+    * [Course Description](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#course-description)
+    * [Topic Coverage](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#topic-coverage)
+* [Course Progression](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#course-progression)
+    * [Labs](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#labs)
+        * [Lab 00 - Setting up a VM environment](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#-lab-00---setting-up-a-vm-environment)
+        * [Lab 01 - Network Management](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#-lab-01---network-management)
         * Lab 02 - Docker
     * Solo Projects
         * Solo Project 01 - Docker
     * Group Projects
-        * Group Project 01 - OpenNMS
+        * [Group Project 01 - OpenNMS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#-group-project-01---opennms)
 
 # Course Overview
 ### Course Description
