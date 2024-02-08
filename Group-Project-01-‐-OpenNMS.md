@@ -114,7 +114,9 @@ I then clicked validate rule, and confirmed that my IP addresses for each Linux 
 I clicked finish, and made sure to enable my new event notification. I then went back and repeated this step for my Windows PC's IP range, and a similar path configuration.
 
 ### Part 0X - Deliverables
+[My submission can be viewed at this link.](https://docs.google.com/document/d/17qdyjN8fiYO800L0RJQFAaQ4LLrokTCLYpKMjtDHj4w/edit?usp=sharing)
 **Deliverable 1 - Description**
+
 
 ***
 
