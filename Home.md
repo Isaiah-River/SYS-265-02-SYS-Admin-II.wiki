@@ -55,4 +55,7 @@ This course focuses on the tasks and issues involved in the administration of di
 > In this project, we introduced OpenNMS into our VM environment, and configured several network management traps.
 > 
 > Objectives included in this project:
-> * Install and configure OpenNMS
+> * Set up and configure PostgreSQL
+> * Set up and configure OpenNMS
+> * Configure OpenNMS through the web GUI
+> * Set up alarms for when two hosts go down, and for when disk space usage is beyond a certain threshold
