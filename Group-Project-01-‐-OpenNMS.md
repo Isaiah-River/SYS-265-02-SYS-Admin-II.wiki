@@ -3,7 +3,10 @@
 For this group project we looked into various network monitoring systems, and chose one to install, configure, and implement into our VM environment. Our group decided to focus on OpenNMS.
 
 ## Objectives
+* Set up and configure PostgreSQL
 * Set up and configure OpenNMS
+* Configure OpenNMS through the web GUI
+* Set up alarms for when two hosts go down, and for when disk space usage is beyond a certain threshold
 
 ***
 
