@@ -7,6 +7,20 @@
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 
 
+# Navigation
+* Course Overview
+    * Course Description
+    * Topic Coverage
+* Course Progression
+    * Labs
+        * Lab 00 - Setting up a VM environment
+        * Lab 01 - Network Management
+        * Lab 02 - Docker
+    * Solo Projects
+        * Solo Project 01 - Docker
+    * Group Projects
+        * Group Project 01 - OpenNMS
+
 # Course Overview
 ### Course Description
 
