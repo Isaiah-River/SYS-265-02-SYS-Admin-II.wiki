@@ -1,17 +1,18 @@
 # Navigation
 
-* Main Project
-    * Overview
-    * Objectives
-    * Completing the project
-        * Part 01 - Installing and onfiguring PostgreSQL
-        * Part 02 - Installing and configuring OpenNMS
-        * Part 03 - Web configuration
-        * Part 04 - Setting up an alarm for when nodes go down
-        * Part 05 - Setting up an alarm for when disk usage is past a threshold
-        * Part 06 - Deliverables
-    * Further Research
-        * GPG Key
+* [Main Project](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#main-project)
+    * [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#overview)
+    * [Objectives](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#objectives)
+    * [Completing the project](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#completing-the-project)
+        * [Part 01 - Installing and onfiguring PostgreSQL](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-01---installing-and-configuring-postgresql)
+        * [Part 02 - Installing and configuring OpenNMS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-02---installing-and-configuring-opennms)
+        * [Part 03 - Web configuration](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-03---web-configuration)
+        * [Part 04 - Setting up an alarm for when nodes go down](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-04---setting-up-an-alarm-for-when-nodes-go-down)
+        * P[art 05 - Setting up an alarm for when disk usage is past a threshold](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-05---setting-up-an-alarm-for-when-disk-usage-is-past-a-threshold)
+        * [Part 06 - Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-06---deliverables)
+    * [Further Research](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#further-research)
+        * [GPG Key](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#what-is-a-gpg-key)
+
 # Main project
 ## Overview
 For this group project we looked into various network monitoring systems, and chose one to install, configure, and implement into our VM environment. Our group decided to focus on OpenNMS.
