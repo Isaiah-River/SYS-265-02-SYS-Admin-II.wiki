@@ -141,6 +141,8 @@ For our group project, we decided to use OpenNMS, a free network monitoring serv
 
 **Deliverable 3 - Review successfully installed and configured solution.**
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ab572a7a-2a99-4fbf-93df-59e268152a8f)
+
 **Deliverable 4 - Develop a test that shows an alert when two of your hosts go down (test on Linux and Windows).**
 
 **Deliverable 5 - Develop a test that shows an alert when one of your monitored assets hard drives passes a threshold (Linux or Windows).**
