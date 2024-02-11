@@ -42,7 +42,15 @@ I then ran the command `sudo vi /etc/cloud/cloud.cfg` and adjusted the `preserve
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/03185a28-558b-4221-b0c7-328fc9ed0ea7)
 
-Saving and exiting out of vi, I went to disable `root` SSH logon.
+Saving and exiting out of vi, I went to disable `root` SSH logon. I did this by running the command `sudo vi /etc/ssh/sshd_config` to edit the SSH configuration file. I then uncommented out `PermitRootLogin`, and set it equal to `no`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/41f9768a-7d54-4daa-8709-62e3aaea1552)
+
+I saved and quit out of vi, and I then ran the command `sudo service ssh restart` to restart the SSH service.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a419124c-5693-4b58-9c8c-1e63038b6ba1)
+
+
 ### Part 02 - 
 
 ### Part 03 - 
