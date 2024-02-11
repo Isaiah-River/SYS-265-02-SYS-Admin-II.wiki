@@ -65,7 +65,7 @@ I then needed to install the required packages. I ran the command `sudo apt-get 
 
 I then was prompted with the hostname of Kerberos servers in the `isaiah.local` domain, which I set to `AD01-ISAIAH`
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/bc07c2bb-11db-44bd-8e47-5ba7f0e98c3e)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/3850291e-b76c-4d50-9ebd-4d7f42618922)
 
 I then went onto creating the appropriate DNS records for it by booting up DNS manager on `MGMT01-isaiah`. Here I created a new A record in the isaiah.local forward lookup zone. Here I added the name `DOCKER01-isaiah`, and set the IP to `10.0.5.12`, ensuring to create a PTR record with it.
 
