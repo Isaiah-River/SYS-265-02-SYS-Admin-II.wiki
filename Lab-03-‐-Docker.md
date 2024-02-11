@@ -18,7 +18,12 @@ I booted up `DOCKER01-isaiah`, and then proceeded to run into some issues resolv
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/3bfa2069-efa2-468c-b71a-8c58a8741c18)
 
-I saved and quit out of vi, and moved onto adjusting the hostname by using the command `sudo vi /etc/hostname`, and adjusting it from `ubuntu` to `DOCKER01-isaiah`. I saved and quit out of vi, and ran the command `hostnamectl` to ensure the change was made.
+
+I saved and quit out of vi. I then updated the netplan with the command `sudo netplan apply`, and then running the command `ip addr` to ensure my IP address was updated.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/067ad301-81e3-439d-9f1c-2c247c70888e)
+
+Moving on to adjust the hostname, I ran the the command `sudo vi /etc/hostname`, and adjusted it from `ubuntu` to `DOCKER01-isaiah`. I saved and quit out of vi, and ran the command `hostnamectl` to ensure the change was made.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/882f4604-aa56-40f8-91e9-12424adf1da4)
 
@@ -53,6 +58,7 @@ I saved and quit out of vi, and I then ran the command `sudo service ssh restart
 I then needed to add `DOCKER01-isaiah` to the domain. I started by creating the appropriate DNS records for it by booting up DNS manager on `MGMT01-isaiah`. Here I created a new A record in the isaiah.local forward lookup zone. Here I added the name `DOCKER01-isaiah`, and set the IP to `10.0.5.12`, ensuring to create a PTR record with it.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e834cf36-91d9-44a6-81ee-48e4ed5ce1f4)
+
 
 
 ### Part 02 - 
