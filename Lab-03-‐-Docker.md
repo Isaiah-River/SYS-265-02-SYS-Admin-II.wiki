@@ -14,7 +14,7 @@ I started this lab by configuring my newly added VM, `DOCKER01-isaiah`. As per u
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9f010eb4-fc15-4ece-ac47-cac01ab4b5ab)
 
-I then proceeded to run into some issues resolving the login, but after scouring some other tech journals, I found the logon username was `champuser` and the password was `Ch@mpl@1n!22`. After logging in, I began by adjusting my network settings. I did this by running the command `sudo vi /etc/netplan/00-installer-config.yaml`. Here I adjusted the file with the new lines as seen below:
+I booted up `DOCKER01-isaiah`, and then proceeded to run into some issues resolving what the login was, but after scouring some other tech journals, I found the logon username was `champuser` and the password was `Ch@mpl@1n!22`. After logging in, I began by adjusting my network settings. I did this by running the command `sudo vi /etc/netplan/00-installer-config.yaml`. Here I adjusted the file with the new lines as seen below:
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/3bfa2069-efa2-468c-b71a-8c58a8741c18)
 
@@ -49,6 +49,10 @@ Saving and exiting out of vi, I went to disable `root` SSH logon. I did this by 
 I saved and quit out of vi, and I then ran the command `sudo service ssh restart` to restart the SSH service.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a419124c-5693-4b58-9c8c-1e63038b6ba1)
+
+I then needed to add `DOCKER01-isaiah` to the domain. I started by creating the appropriate DNS records for it by booting up DNS manager on `MGMT01-isaiah`. Here I created a new A record in the isaiah.local forward lookup zone. Here I added the name `DOCKER01-isaiah`, and set the IP to `10.0.5.12`, ensuring to create a PTR record with it.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e834cf36-91d9-44a6-81ee-48e4ed5ce1f4)
 
 
 ### Part 02 - 
