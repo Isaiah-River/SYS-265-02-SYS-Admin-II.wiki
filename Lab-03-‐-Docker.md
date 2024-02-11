@@ -61,6 +61,8 @@ I then needed to add `DOCKER01-isaiah` to the domain. I started by running the c
 
 I then needed to install the required packages. I ran the command `sudo apt-get update` to update the package handling tool. I then ran the command `sudo apt-get install krb5-user samba sssd sssd-tools libnss-sss libpam-sss ntp ntpdate realmd adcli` to install the actual packages. During the installation, I was prompted with the domain that should be used, which I ensured was `ISAIAH.LOCAL` (keep this in uppercase for this installation.)
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/821fb1b2-e2e1-4d2f-9993-ce700f067646)
+
 
 I then went onto creating the appropriate DNS records for it by booting up DNS manager on `MGMT01-isaiah`. Here I created a new A record in the isaiah.local forward lookup zone. Here I added the name `DOCKER01-isaiah`, and set the IP to `10.0.5.12`, ensuring to create a PTR record with it.
 
