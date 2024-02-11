@@ -55,7 +55,12 @@ I saved and quit out of vi, and I then ran the command `sudo service ssh restart
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a419124c-5693-4b58-9c8c-1e63038b6ba1)
 
-I then needed to add `DOCKER01-isaiah` to the domain. I started by creating the appropriate DNS records for it by booting up DNS manager on `MGMT01-isaiah`. Here I created a new A record in the isaiah.local forward lookup zone. Here I added the name `DOCKER01-isaiah`, and set the IP to `10.0.5.12`, ensuring to create a PTR record with it.
+I then needed to add `DOCKER01-isaiah` to the domain. I started by running the command `sudo /etc/hosts`, and adjusting the private loopback address, `127.0.1.1`, to `DOCKER01-isaiah` instead of `ubuntu`
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e6ebcb1c-2b34-4435-a8c6-02c79145e408)
+
+
+I then went onto creating the appropriate DNS records for it by booting up DNS manager on `MGMT01-isaiah`. Here I created a new A record in the isaiah.local forward lookup zone. Here I added the name `DOCKER01-isaiah`, and set the IP to `10.0.5.12`, ensuring to create a PTR record with it.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e834cf36-91d9-44a6-81ee-48e4ed5ce1f4)
 
