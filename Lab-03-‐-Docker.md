@@ -30,7 +30,19 @@ I then needed to add my newly created local user `isaiah-adm` account to the adm
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f2dc7a6f-82b9-404c-898a-d88fea38e302)
 
+I then added `isaiah-adm` to the sudo user group by running the command `sudo usermod -aG sudo isaiah-adm`, once again reconfirming with `id isaiah-adm`.
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/163a28b3-7dbd-4f7f-8527-334d711d3f3f)
+
+I then switched users into my new sudo user account with `su isaiah-adm` and providing my password.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f0bc9fb2-06ea-4b3b-8703-a5a8f6593ef8)
+
+I then ran the command `sudo vi /etc/cloud/cloud.cfg` and adjusted the `preserve_hostname` setting to true rather than false.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/03185a28-558b-4221-b0c7-328fc9ed0ea7)
+
+Saving and exiting out of vi, I went to disable `root` SSH logon.
 ### Part 02 - 
 
 ### Part 03 - 
