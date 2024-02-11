@@ -71,6 +71,9 @@ I then went onto creating the appropriate DNS records for it by booting up DNS m
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e834cf36-91d9-44a6-81ee-48e4ed5ce1f4)
 
+I was then prompted for the administrative server which I once again set to `AD01-ISAIAH`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0e5161c4-7770-43fd-8838-c6f7be12f429)
 
 
 ### Part 02 - 
