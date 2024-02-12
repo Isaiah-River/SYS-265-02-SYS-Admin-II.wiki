@@ -67,20 +67,34 @@ I then was prompted with the hostname of Kerberos servers in the `isaiah.local` 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/3850291e-b76c-4d50-9ebd-4d7f42618922)
 
-I then went onto creating the appropriate DNS records for it by booting up DNS manager on `MGMT01-isaiah`. Here I created a new A record in the isaiah.local forward lookup zone. Here I added the name `DOCKER01-isaiah`, and set the IP to `10.0.5.12`, ensuring to create a PTR record with it.
-
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e834cf36-91d9-44a6-81ee-48e4ed5ce1f4)
-
 I was then prompted for the administrative server which I once again set to `AD01-ISAIAH`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0e5161c4-7770-43fd-8838-c6f7be12f429)
 
+After restarting services at the end of the installation, I ran the command `sudo vi /etc/ntp.conf`, and went to the bottom of the configuration settings. Here I added the line `server isaiah.local` and saved and quit out of vi editor.
 
-### Part 02 - 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/1950f8b5-4637-4d75-8a23-f354cf3f6cef)
+
+I then needed to ensure that time was synced with the managed domain. I did this with the following commands
+
+    sudo systemctl stop ntp
+    sudo ntpdate aaddscontoso.com
+    sudo systemctl start ntp
+
+I then went onto creating the appropriate DNS records for it by booting up DNS manager on `MGMT01-isaiah`. Here I created a new A record in the isaiah.local forward lookup zone. Here I added the name `DOCKER01-isaiah`, and set the IP to `10.0.5.12`, ensuring to create a PTR record with it.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e834cf36-91d9-44a6-81ee-48e4ed5ce1f4)
+
+Booting up PowerShell, ran the command `ssh isaiah-adm@DOCKER01-isaiah.isaiah.local` to login as my `isaiah-adm` domain account, and ran the command `sudo -i`, and then ran the command `ping -c 1 champlain.edu`. I screenshotted this for my first deliverable. I then moved onto installing Docker.
+
+### Part 02 - Installing Docker
 
 ### Part 03 - 
 
 ### Part 0X - Deliverables
+
+* Deliverable 01 - 
+
 
 # Further Research
 
