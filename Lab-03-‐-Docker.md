@@ -187,61 +187,61 @@ Moving on, I booted up a browser on `MGMT01-isaiah`, and navigated to `http://do
 
 At this point I was ready to start capturing screenshots for my deliverables. [My submission can be viewed at this link.](https://docs.google.com/document/d/1vpJqr4Q6zgFX9JtR5vakbFO0VJ4OcSfKpyjk0p9ebCg/edit?usp=sharing)
 
-** Deliverable 01 - Screenshot showing PuTTY or powershell SSH session from `MGMT01-isaiah`. **
+**Deliverable 01 - Screenshot showing PuTTY or powershell SSH session from `MGMT01-isaiah`.**
 
 > This screenshot shows me remote connecting into the isaiah-account on DOCKER01-isaiah, after setting up, configuring, and joining it to the domain. I then run the command `sudo -i` to elevate to root. I then run a ping command on champlain.edu, showing that I am in fact connected to the internet and able to receive packets.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/fbc6d5e7-2b28-4894-a410-061c45efa508)
 
-** Deliverable 02 - Confirm the Docker Service is running and provide a screenshot. **
+**Deliverable 02 - Confirm the Docker Service is running and provide a screenshot.**
 
 > This screenshot shows me running the command sudo systemctl status docker, showing Docker up and running after my installation.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/302ac082-02c4-44f0-b21a-ecdb45c58202)
 
-** Deliverable 03 - Confirm that your sudo user can access and print out version information. **
+**Deliverable 03 - Confirm that your sudo user can access and print out version information.**
 
 > This screenshot shows me running the command docker version, highlighting that my account now has the permissions to view this after adding it to the Docker group.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a7ccd46f-e851-4e65-8d95-02980cad84b1)
 
-** Deliverable 04 - After running the docker hello world application as your named user, explain what has happened. **
+**Deliverable 04 - After running the docker hello world application as your named user, explain what has happened.**
 
 > In this screenshot I run the command docker run hello-world. In the first part it shows that it is unable to locally find the hello-world application. It then goes and pulls hello-world image from the docker hub. After finishing downloading it, the hello-world image is put into a container which then actually executes the hello-world output. Docker then hands this to the terminal that I am in.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/73d70e21-00be-46f8-bb74-31a4480c40c7)
 
-** Deliverable 05 - Provide a screenshot that shows the docker-compose version. **
+**Deliverable 05 - Provide a screenshot that shows the docker-compose version.**
 
 > This screenshot shows me running the command docker-compose --version showing the current installed version of Docker Compose after its installation.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/09643d55-deba-4886-ae46-3104081d412f)
 
-** Deliverable 06 - Provide a screenshot showing your custom Docker "Hello Message" **
+**Deliverable 06 - Provide a screenshot showing your custom Docker "Hello Message"**
 
 > This screenshot shows me running the command docker run --rm archlinux:latest /bin/echo “HELLO SYS-265 NOT SO SNOWY DAYS”, which pulls down an Arch Linux image, evokes the echo command, and then prints out my custom message.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4a3f522e-8f68-4119-aeb6-e90d036884de)
 
-** Deliverable 07 - Run the following commands, and answer this: based upon the version of kernels you see displayed within and outside of the container, what do you think is going on? **
+**Deliverable 07 - Run the following commands, and answer this: based upon the version of kernels you see displayed within and outside of the container, what do you think is going on?**
 
 > In this screenshot I run the command `cat /etc/lsb-release`, which prints out the current version of Ubuntu. Afterwards, I run the command `echo “Current Kernel is $(uname -a)”` which prints out the kernel being used by DOCKER01-isaiah. I then run `docker run -it archlinux /bin/uname -a` to evoke a docker container and print out it’s kernel. As you can see,  the actual kernel information is the same. This is because the kernel is what’s essentially at the core of the operating system controlling the various physical computer components. I’m assuming docker essentially hands down the kernel information into the Arch Linux image, so that it is able to use these parts in the same way `DOCKER01-isaiah` does.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/13ad8f5f-d310-45aa-9d4a-1c6c51a309ea)
 
-** Deliverable 08 - Research the docker run command.  What does the -d and -P mean? **
+**Deliverable 08 - Research the docker run command.  What does the -d and -P mean?**
 
 > Essentially `-d` detaches the container,  and runs the application in the background so that way I can still access the terminal, and `-P` is used to publish all the exposed ports within the container to a specific port on the host machine.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/173528c5-0773-4595-840d-fa8147c33ad3)
 
-** Deliverable 09 - Screenshot showing a browsing session between `MGMT01-isaiah` and `DOCKER01-isaiah` on the port shown in docker ps. **
+**Deliverable 09 - Screenshot showing a browsing session between `MGMT01-isaiah` and `DOCKER01-isaiah` on the port shown in docker ps.**
 
 > This screenshot shows me connecting to the basic networking python docker application by connecting docker01-isaiah on port 32768 (the random port selected from deliverable 8). I then run a hostname command in powershell to show that I’m connected from MGMT01-isaiah.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a1c678ce-2393-4834-b529-28c70cf11d4a)
 
-** Deliverable 10 - Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address. **
+**Deliverable 10 - Provide a screenshot showing a completed Wordpress installation that contains reference to the course and your name.  You should be accessing it by hostname and not IP address.**
 
 > This screenshot shows MGMT01-isaiah connected to docker01-isaiah/welcome-to-isaiah-rivers-dockerized-wordpress, which is my very barebones dockerized wordpress page. 
 
