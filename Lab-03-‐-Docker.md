@@ -175,7 +175,7 @@ I then moved onto setting up a Dockerized Wordpress.
 
 ### Part 09 - Dockerized Wordpress
 
-I started by downloading the default configuration .yaml for Wordpress, by running the command `wget https://raw.githubusercontent.com/docker/awesome-compose/master/wordpress-mysql/compose.yaml`. I then edited this file with the command `sudo vi compose.yaml`
+I started by downloading the default configuration .yaml for Wordpress, by running the command `wget https://raw.githubusercontent.com/docker/awesome-compose/master/wordpress-mysql/compose.yaml`. I then edited this file with the command `sudo vi compose.yaml` and confirmed it matched the document found [here](https://github.com/docker/awesome-compose/blob/master/wordpress-mysql/compose.yaml). I then ran the command `sudo systemctl restart docker` to restart docker, and then ran the command `docker compose up -d` to deploy it with docker compose.
 
 ### Part 0X - Deliverables
 
