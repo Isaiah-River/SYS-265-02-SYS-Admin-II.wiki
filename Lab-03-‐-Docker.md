@@ -177,6 +177,12 @@ I then moved onto setting up a Dockerized Wordpress.
 
 I started by downloading the default configuration .yaml for Wordpress, by running the command `wget https://raw.githubusercontent.com/docker/awesome-compose/master/wordpress-mysql/compose.yaml`. I then edited this file with the command `sudo vi compose.yaml` and confirmed it matched the document found [here](https://github.com/docker/awesome-compose/blob/master/wordpress-mysql/compose.yaml). I then ran the command `sudo systemctl restart docker` to restart docker, and then ran the command `docker compose up -d` to deploy it with docker compose.
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ab6071b8-04b5-47a2-982d-c03cd4b7b957)
+
+Moving on, I booted up a browser on `MGMT01-isaiah`, and navigated to `http://docker01-isaiah:80`, and navigated through the WordPress installer. After a brief set up, I customized a really barebones page, and took a screenshot for my final deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c31f1bfd-3fb8-4af8-9f3f-ed274cd2b408)
+
 ### Part 0X - Deliverables
 
 * Deliverable 01 - 
@@ -213,8 +219,9 @@ I started by downloading the default configuration .yaml for Wordpress, by runni
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a1c678ce-2393-4834-b529-28c70cf11d4a)
 
-
 * Deliverable 10 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/562f5481-fd2f-4183-ba1f-2797e43b5041)
 
 # Further Research
 
