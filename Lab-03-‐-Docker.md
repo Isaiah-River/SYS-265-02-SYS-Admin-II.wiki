@@ -89,6 +89,16 @@ Booting up PowerShell, ran the command `ssh isaiah-adm@DOCKER01-isaiah.isaiah.lo
 
 ### Part 02 - Installing Docker
 
+I began by updating packages with the command `sudo apt update`, and then installed packages which would let APT use packages over HTTPS with the command `sudo apt install apt-transport-https ca-certificates curl software-properties-common`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/262c9424-9334-4283-8d68-6186d1feb15a)
+
+I then added the GPG key for docker with the command `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`. I then ran the command `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"` to add the Docker repository to APT sources.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e27ffcde-7682-40c3-b89b-70d5e685ff8e)
+
+I then ran the command `apt-cache policy docker-ce` to Make sure I was about to install from the Docker repo instead of the default Ubuntu repo, and I then ran the command `sudo apt install docker-ce` to install docker.
+
 ### Part 03 - 
 
 ### Part 0X - Deliverables
