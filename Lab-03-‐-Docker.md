@@ -129,6 +129,12 @@ I then ran the command `docker-compose --version`, and took a screenshot for my 
 
 ### Part 05 - Making a "Hello SYS265" Docker image.
 
+I then ran the command `docker run --rm archlinux:latest /bin/echo "Hello SYS-265 NOT SO SNOWY DAYS"` to first pull down an Arch Linux image, before evoking the echo command with a custom message. I took a screenshot of this for my sixth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a8473675-a483-4fac-8874-596c14532ac0)
+
+### Part 06 -
+
 ### Part 0X - Deliverables
 
 * Deliverable 01 - 
@@ -146,6 +152,14 @@ I then ran the command `docker-compose --version`, and took a screenshot for my 
 * Deliverable 04 -
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/73d70e21-00be-46f8-bb74-31a4480c40c7)
+
+* Deliverable 05 - 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/09643d55-deba-4886-ae46-3104081d412f)
+
+* Deliverable 06 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4a3f522e-8f68-4119-aeb6-e90d036884de)
 
 
 # Further Research
