@@ -30,7 +30,7 @@ I then created a new directory for my OwnCloud Docker server. I did this by runn
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2ad6b2b7-63d3-4b81-b5f5-ccf08b1f9150)
 
-Within this new folder I ran the command `sudo vi docker-compose.yml` to create a .yml file that will be a base in which I can edit. I then pasted the following information into the .yml:
+Within this new folder I ran the command `sudo nano docker-compose.yml` to create a .yml file that will be a base in which I can edit. I then pasted the following information into the .yml:
 
     version: "3"
     
@@ -104,6 +104,10 @@ Within this new folder I ran the command `sudo vi docker-compose.yml` to create 
           retries: 5
         volumes:
           - redis:/data
+
+I then went and hardcoded `OWNCLOUD_ADMIN_USERNAME` and `OWNCLOUD_ADMIN_PASSWORD` under environment, setting them to my selected values.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2f6e7ef5-b7dd-4f8e-ae17-17ecb2b8b2b1)
 
 ### Part 02 - Dockerizing OwnCloud
 
