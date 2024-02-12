@@ -159,7 +159,15 @@ For deliverable eight, I analyzed what the flags `-d` and `-P` mean. In order to
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/dec56bc5-1ccc-405a-b6cb-db7c809a1935)
 
+Essentially `-d` detaches the container, so that way I can still access the terminal, and `-P` is used to publish all the exposed ports within the container to a random port on the host machine, in my case port 32768.
+
 ### Part 08 - Docker Networking
+
+With the networking application running in the background, I needed to add my newly forwarded port to my firewall. I started by running the command `sudo apt install firewalld`, to install the firewall package. I then added the port by running the command `sudo firewall-cmd --permanent --add-port=32768`. I then disabled the default Ubuntu firewall with the command `sudo ufw disable`. I then booted up a web browser, and connected to `http://docker01-isaiah:32768` to connect to the running Docker Networking program. I ran a whoami command in my terminal, and took a screenshot for my ninth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/1eeea4a1-2204-4768-817d-6403dc0382d3)
+
+
 
 ### Part 09 - Dockerized Wordpress
 
@@ -196,6 +204,9 @@ For deliverable eight, I analyzed what the flags `-d` and `-P` mean. In order to
 * Deliverable 08 -
 
 * Deliverable 09 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a1c678ce-2393-4834-b529-28c70cf11d4a)
+
 
 * Deliverable 10 -
 
