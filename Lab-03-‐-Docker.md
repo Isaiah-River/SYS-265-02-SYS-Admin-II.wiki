@@ -97,9 +97,17 @@ I then added the GPG key for docker with the command `curl -fsSL https://downloa
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e27ffcde-7682-40c3-b89b-70d5e685ff8e)
 
-I then ran the command `apt-cache policy docker-ce` to Make sure I was about to install from the Docker repo instead of the default Ubuntu repo, and I then ran the command `sudo apt install docker-ce` to install Docker. I ensured Docker was up and running by running the command `sudo systemctl status docker`.
+I then ran the command `apt-cache policy docker-ce` to Make sure I was about to install from the Docker repo instead of the default Ubuntu repo, and I then ran the command `sudo apt install docker-ce` to install Docker. I ensured Docker was up and running by running the command `sudo systemctl status docker`. I took a screenshot of this for my second deliverable. 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/1efd04ad-472e-4e1d-9905-bc5461abeedd)
+
+I then added my `isaiah-adm` account to the Docker group with the command `sudo usermod -aG docker ${USER}`, I applied this group change with the command `su isaiah-adm` to log back into my `isaiah-adm` account. 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/fab53ff4-0a3d-4b15-a3cb-3db128b54923)
+
+I then ran the command `docker version` to show information from Docker, and proove that my account now had permissions to view this. I took a screenshot for my third deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/77e0c53d-a3b3-49ca-a15e-dcca8bb0147a)
 
 ### Part 03 - 
 
@@ -109,7 +117,13 @@ I then ran the command `apt-cache policy docker-ce` to Make sure I was about to 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/fbc6d5e7-2b28-4894-a410-061c45efa508)
 
+* Deliverable 02 -
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/302ac082-02c4-44f0-b21a-ecdb45c58202)
+
+* Deliverable 03 - 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a7ccd46f-e851-4e65-8d95-02980cad84b1)
 
 # Further Research
 
