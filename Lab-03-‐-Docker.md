@@ -97,7 +97,9 @@ I then added the GPG key for docker with the command `curl -fsSL https://downloa
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e27ffcde-7682-40c3-b89b-70d5e685ff8e)
 
-I then ran the command `apt-cache policy docker-ce` to Make sure I was about to install from the Docker repo instead of the default Ubuntu repo, and I then ran the command `sudo apt install docker-ce` to install docker.
+I then ran the command `apt-cache policy docker-ce` to Make sure I was about to install from the Docker repo instead of the default Ubuntu repo, and I then ran the command `sudo apt install docker-ce` to install Docker. I ensured Docker was up and running by running the command `sudo systemctl status docker`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/1efd04ad-472e-4e1d-9905-bc5461abeedd)
 
 ### Part 03 - 
 
