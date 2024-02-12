@@ -111,7 +111,23 @@ I then ran the command `docker version` to show information from Docker, and pro
 
 ### Part 03 - Hello World
 
+Now that Docker was installed and configured properly, I ran the command `docker run hello-world` to run a basic "Hello world!" program. As seen below, in the first part it shows that it is unable to locally find the hello-world application. It then goes and pulls hello-world image from the docker hub. After finishing downloading it, the hello-world image is put into a container which then actually executes the hello-world output. Docker then hands this to the terminal that I am in. I took a screenshot of this and submitted it for my fourth deliverable. 
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/73d70e21-00be-46f8-bb74-31a4480c40c7)
+
+With this finished, I went on to install Docker Compose. 
+
+### Part 04 - Installing Docker Compose
+
+I installed Docker Compose by running the command `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`, and then set the correct permissions so that the docker-compose command is executable with the command `sudo chmod +x /usr/local/bin/docker-compose`. 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6252b868-63fe-4928-a951-b2d370fa6d88)
+
+I then ran the command `docker-compose --version`, and took a screenshot for my fifth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/09643d55-deba-4886-ae46-3104081d412f)
+
+### Part 05 - Making a "Hello SYS265" Docker image.
 
 ### Part 0X - Deliverables
 
