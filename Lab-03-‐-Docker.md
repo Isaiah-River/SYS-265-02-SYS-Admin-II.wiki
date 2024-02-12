@@ -163,13 +163,19 @@ Essentially `-d` detaches the container, so that way I can still access the term
 
 ### Part 08 - Docker Networking
 
-With the networking application running in the background, I needed to add my newly forwarded port to my firewall. I started by running the command `sudo apt install firewalld`, to install the firewall package. I then added the port by running the command `sudo firewall-cmd --permanent --add-port=32768`. I then disabled the default Ubuntu firewall with the command `sudo ufw disable`. I then booted up a web browser, and connected to `http://docker01-isaiah:32768` to connect to the running Docker Networking program. I ran a whoami command in my terminal, and took a screenshot for my ninth deliverable.
+With the networking application running in the background, I needed to add my newly forwarded port to my firewall. I started by running the command `sudo apt install firewalld`, to install the firewall package. I then added the port by running the command `sudo firewall-cmd --permanent --add-port=32768`. I then disabled the default Ubuntu firewall with the command `sudo ufw disable`. I then booted up a web browser, and connected to `http://docker01-isaiah:32768` to connect to the running Docker Networking program. I ran a `whoami` command in a new PowerShell session showing that I was on `MGMT01-isaiah`. I then took a screenshot for my ninth deliverable.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/1eeea4a1-2204-4768-817d-6403dc0382d3)
 
+After this I stopped the docker networking program with the command `docker stop exciting_mahavira`, running `docker ps` before and after.
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8694c6bd-88f3-4713-9816-c2bc5423ea82)
+
+I then moved onto setting up a Dockerized Wordpress.
 
 ### Part 09 - Dockerized Wordpress
+
+
 
 ### Part 0X - Deliverables
 
