@@ -71,7 +71,7 @@ This course focuses on the tasks and issues involved in the administration of di
 
 ## Solo Projects
 
-### • Solo Project 01 - Docker
+### • Solo Project 01 - OwnCloud Docker Project
 > (Overview)
 >
 > Objectives included in this lab:
