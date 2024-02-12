@@ -8,7 +8,7 @@
         * [Part 02 - Installing and configuring OpenNMS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-02---installing-and-configuring-opennms)
         * [Part 03 - Web configuration](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-03---web-configuration)
         * [Part 04 - Setting up an alarm for when nodes go down](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-04---setting-up-an-alarm-for-when-nodes-go-down)
-        * P[art 05 - Setting up an alarm for when disk usage is past a threshold](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-05---setting-up-an-alarm-for-when-disk-usage-is-past-a-threshold)
+        * [Part 05 - Setting up an alarm for when disk usage is past a threshold](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-05---setting-up-an-alarm-for-when-disk-usage-is-past-a-threshold)
         * [Part 06 - Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#part-06---deliverables)
     * [Further Research](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#further-research)
         * [GPG Key](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/#what-is-a-gpg-key)
