@@ -21,7 +21,15 @@
 
 ## Overview
 
+The goal of this lab was to set up and configure our newly created `DOCKER01-isaiah` VM, and to install and familiarize ourselves with Docker.
+
 ## Objectives
+
+* Set up and configure the newly created `DOCKER01-isaiah` VM
+* Install and configure Docker
+* Familiarize myself with Docker with the hello-world Docker application
+* Set up a simple networking Python Docker application
+* Set up Dockerized Wordpress
 
 ## Completing the Lab
 
