@@ -105,9 +105,10 @@ Within this new folder I ran the command `sudo nano docker-compose.yml` to creat
         volumes:
           - redis:/data
 
-I then went and hardcoded `OWNCLOUD_ADMIN_USERNAME` and `OWNCLOUD_ADMIN_PASSWORD` under environment, setting them to my selected values.
+I then went under environment, and set `OWNCLOUD_TRUSTED_DOMAIN` equal to `isaiah.local`, and set both `OWNCLOUD_ADMIN_USERNAME` and `OWNCLOUD_ADMIN_PASSWORD` to my selected values.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2f6e7ef5-b7dd-4f8e-ae17-17ecb2b8b2b1)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5a5f03f4-5196-4d19-ba21-b6be31aedee7)
+
 
 ### Part 02 - Dockerizing OwnCloud
 
