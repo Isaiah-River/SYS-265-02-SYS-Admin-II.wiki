@@ -1,5 +1,19 @@
 # Navigation
 
+* [Main Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#main-lab)
+    * [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#overview)
+    * [Objectives](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#objectives)
+    * [Completing the Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#completing-the-lab)
+        * [Part 01 - Configuring DOCKER01-isaiah](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#part-01---configuring-docker01-isaiah)
+        * [Part 02 - Installing Docker](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#part-02---installing-docker)
+        * [Part 03 - Hello World](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#part-03---hello-world)
+        * [Part 04 - Installing Docker Compose](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#part-04---installing-docker-compose)
+        * [Part 05 - Making a "Hello SYS265" Docker image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#part-05---making-a-hello-sys265-docker-image)
+        * [Part 06 - Docker Arch Linux Container](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#part-06---docker-arch-linux-container)
+        * [Part 07 - Docker Web Application](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#part-07---docker-web-application)
+        * [Part 08 - Docker Networking](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#part-08---docker-networking)
+        * [Part 09 - Dockerized Wordpress](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker#part-09---dockerized-wordpress)
+        * 
 # Main Lab
 
 ## Overview
@@ -183,7 +197,7 @@ Moving on, I booted up a browser on `MGMT01-isaiah`, and navigated to `http://do
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c31f1bfd-3fb8-4af8-9f3f-ed274cd2b408)
 
-### Part 0X - Deliverables
+### Part 10 - Deliverables
 
 At this point I was ready to start capturing screenshots for my deliverables. [My submission can be viewed at this link.](https://docs.google.com/document/d/1vpJqr4Q6zgFX9JtR5vakbFO0VJ4OcSfKpyjk0p9ebCg/edit?usp=sharing)
 
