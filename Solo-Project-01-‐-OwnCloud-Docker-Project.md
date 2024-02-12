@@ -32,14 +32,14 @@ I then created a new directory for my OwnCloud Docker server. I did this by runn
 
 Within this new folder I ran the command `sudo vi docker-compose.yml` to create a .yml file that will be a base in which I can edit. I then pasted the following information into the .yml:
 
-version: "3"
-
-volumes:
-  files:
-    driver: local
-  mysql:
-    driver: local
-  redis:
+    version: "3"
+    
+    volumes:
+      files:
+        driver: local
+      mysql:
+        driver: local
+      redis:
     driver: local
 
 services:
