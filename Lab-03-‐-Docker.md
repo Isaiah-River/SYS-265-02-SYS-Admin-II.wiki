@@ -133,7 +133,35 @@ I then ran the command `docker run --rm archlinux:latest /bin/echo "Hello SYS-26
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a8473675-a483-4fac-8874-596c14532ac0)
 
-### Part 06 -
+I then ran the command `docker images` to show all the availably downloaded images I have.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/57169a87-7542-44e6-8beb-e2067e902558)
+
+### Part 06 - Docker Arch Linux Container
+
+For this section, I ran the following commands to print out the current version of Ubuntu on `DOCKER01-isaiah`, print out the current version of `DOCKER01-isaiah`'s Linux kernel, invoke a container of the stored Ubuntu image as well as an interactive bash command prompt, and print out the kernel being used by the Ubuntu container:
+
+    cat /etc/lsb-release
+    echo "Current kernel is $(uname -a)"
+    docker run -it archlinux /bin/uname -a
+
+I took a screenshot of this for my seventh deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/033c12a7-6e11-4c8e-b1a0-016385739425)
+
+### Part 07 - Docker Web Application
+
+After analyzing the containerization of Docker, I moved onto setting up a basic Docker web application. I started by running the command `docker run -d -P training/webapp python app.py` to pull down the image, application and dependencies associated with a simple python web application.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6e26c140-56e2-4a2d-974a-573eb3d993e0)
+
+For deliverable eight, I analyzed what the flags `-d` and `-P` mean. In order to resolve this I ran the command `docker run --help`, and found the entries for the two flags in question.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/dec56bc5-1ccc-405a-b6cb-db7c809a1935)
+
+### Part 08 - Docker Networking
+
+### Part 09 - Dockerized Wordpress
 
 ### Part 0X - Deliverables
 
@@ -161,6 +189,15 @@ I then ran the command `docker run --rm archlinux:latest /bin/echo "Hello SYS-26
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4a3f522e-8f68-4119-aeb6-e90d036884de)
 
+* Deliverable 07 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/13ad8f5f-d310-45aa-9d4a-1c6c51a309ea)
+
+* Deliverable 08 -
+
+* Deliverable 09 -
+
+* Deliverable 10 -
 
 # Further Research
 
