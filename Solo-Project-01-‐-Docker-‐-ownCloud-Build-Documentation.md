@@ -25,9 +25,102 @@ Navigate out of the remote session and open a web browser. Navigate to:
 If all is well, you should be presented with a ownCloud page stating you cannot access as your domain is not allowed access. Navigate back to the remote session into DOCKER01-isaiah. Remove this temporary ownCloud instance with:
 
     docker kill oc-eval
-
-
     
 ## Part 01 - Test ownCloud connectivity
+
+Ensure that Docker is not running ownCloud anymore:
+
+    docker ps
+
+Remove any residual OpenNMS files:
+
+    sudo docker system prune -all
+    sudo docker volume prune -all
+
+Create a new directory for the ownCloud server, and navigate inside of the directory:
+
+    mkdir owncloud-docker-server
+    cd owncloud-docker-server
+
+Create and open a new docker-compose.yml file with vi:
+
+    sudo vi docker-compose.yml
+
+Paste in the following settings, adjusting the noted parts accordingly:
+
+    version: "3"
+    
+    volumes:
+      files:
+        driver: local
+      mysql:
+        driver: local
+      redis:
+        driver: local
+    
+    services:
+      owncloud:
+        image: owncloud/server:${OWNCLOUD_VERSION}
+        container_name: owncloud_server
+        restart: always
+        ports:
+          - ${HTTP_PORT}:8080
+        depends_on:
+          - mariadb
+          - redis
+        environment:
+          - OWNCLOUD_DOMAIN=${OWNCLOUD_DOMAIN}
+          - OWNCLOUD_TRUSTED_DOMAINS=${OWNCLOUD_TRUSTED_DOMAINS}
+          - OWNCLOUD_DB_TYPE=mysql
+          - OWNCLOUD_DB_NAME=owncloud
+          - OWNCLOUD_DB_USERNAME=owncloud
+          - OWNCLOUD_DB_PASSWORD=owncloud
+          - OWNCLOUD_DB_HOST=mariadb
+          - OWNCLOUD_ADMIN_USERNAME=Isaiah-adm # Adjust the owncloud admin name
+          - OWNCLOUD_ADMIN_PASSWORD=AdminPassword # Adjust the owncloud admin password
+          - OWNCLOUD_MYSQL_UTF8MB4=true
+          - OWNCLOUD_REDIS_ENABLED=true
+          - OWNCLOUD_REDIS_HOST=redis
+        healthcheck:
+          test: ["CMD", "/usr/bin/healthcheck"]
+          interval: 30s
+          timeout: 10s
+          retries: 5
+        volumes:
+          - files:/mnt/data
+    
+      mariadb:
+        image: mariadb:10.11 # Ensure mariadb is above the minimum required version of 10.9
+        container_name: owncloud_mariadb
+        restart: always
+        environment:
+          - MYSQL_ROOT_PASSWORD=owncloud
+          - MYSQL_USER=owncloud
+          - MYSQL_PASSWORD=owncloud
+          - MYSQL_DATABASE=owncloud
+          - MARIADB_AUTO_UPGRADE=1
+        command: ["--max-allowed-packet=128M", "--innodb-log-file-size=64M"]
+        healthcheck:
+          test: ["CMD", "mysqladmin", "ping", "-u", "root", "--password=owncloud"]
+          interval: 10s
+          timeout: 5s
+          retries: 5
+        volumes:
+          - mysql:/var/lib/mysql
+    
+      redis:
+        image: redis:latest # Update from redis:6 to redis:latest to resolve issues during installation
+        container_name: owncloud_redis
+        restart: always
+        command: ["--databases", "1"]
+        healthcheck:
+          test: ["CMD", "redis-cli", "ping"]
+          interval: 10s
+          timeout: 5s
+          retries: 5
+        volumes:
+          - redis:/data
+
+
 ## Part 02 - Building a customized ownCloud Docker image
 ## Part 03 - Configuring and connecting to ownCloud
