@@ -1,6 +1,6 @@
 # Brief Overview
 
-For my project I decided to install a Dockerized version of ownCloud, a free and open-source software for sharing and syncing files. In my project I needed to customize the trusted domains to allow for computers other than DOCKER01-isaiah to be able to access ownCloud. I also adjusted the ownCloud administrator username and password.
+For my project I decided to install a Dockerized version of ownCloud, a free and open-source software for sharing and syncing files. In my project I needed to customize the trusted domains to allow for computers other than `DOCKER01-isaiah` to be able to access ownCloud. I also adjusted the ownCloud administrator username and password.
 
 # Build Documentation
 
@@ -8,13 +8,13 @@ For my build, I followed the installation guide provided by the ownCloud docs, w
 
 ## Part 00 - Prerequisites 
 
-### Ensure DOCKER01-isaiah is connected to the isaiah.local domain
+### Ensure `DOCKER01-isaiah` is connected to the `isaiah.local` domain
 
-Launch PUTTY on MGMT01-isaiah, and start a remote session into DOCKER01-isaiah:
+Launch PUTTY on `MGMT01-isaiah`, and start a remote session into `DOCKER01-isaiah`:
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4eab8bc1-ddfd-462c-a9a5-423d2e0a6d66)
 
-Ping MGMT01-isaiah to ensure that DOCKER01-isaiah is able to resolve by name:
+Ping `MGMT01-isaiah` to ensure that `DOCKER01-isaiah` is able to resolve by name:
 
     ping -c1 mgmt01-isaiah
 
@@ -22,7 +22,7 @@ Ping MGMT01-isaiah to ensure that DOCKER01-isaiah is able to resolve by name:
 
 ### Test ownCloud connectivity:
 
-Ensure that isaiah-adm has Docker permissions:
+Ensure that `isaiah-adm` has Docker permissions:
 
     sudo usermod -aG docker isaiah-adm
 
@@ -38,7 +38,7 @@ If all is well, you should be presented with a ownCloud page stating "You are ac
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f94176d4-63c7-4015-abed-4ffde5b545af)
 
-Navigate back to the remote session into DOCKER01-isaiah. Remove this temporary ownCloud instance with:
+Navigate back to the remote session into `DOCKER01-isaiah`. Remove this temporary ownCloud instance with:
 
     docker kill oc-eval
     
@@ -62,7 +62,7 @@ Create a new directory for the ownCloud server, and navigate inside of the direc
     mkdir owncloud-docker-server
     cd owncloud-docker-server
 
-Create and open a new docker-compose.yml file with nano:
+Create and open a new `docker-compose.yml` file with nano:
 
     sudo nano docker-compose.yml
 
@@ -141,7 +141,7 @@ Paste in the following settings (docker-compose.yml can be found [here](https://
         volumes:
           - redis:/data
 
-Save and quit out of nano. Create a .env file within the folder using the command:
+Save and quit out of nano. Create a `.env` file within the folder using the command:
 
     sudo nano .env
 
@@ -168,7 +168,7 @@ Ensure that the server is up and running:
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/896f365b-2144-4f5d-8bae-054aa315b311)
 
-Launch a web browser on MGMT01-isaiah, and navigate once again to:
+Launch a web browser on `MGMT01-isaiah`, and navigate once again to:
 
     http://docker01-isaiah:8080
 
@@ -176,7 +176,7 @@ This time you will be presented with a login screen. Log in with the recently cu
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5af991f5-8246-49e4-a7bb-121747cde04d)
 
-Congratulations! You're now successfully connected to a Dockerized version of ownCloud from MGMT01-isaiah:
+Congratulations! You're now successfully connected to a Dockerized version of ownCloud from `MGMT01-isaiah`:
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0f135c4f-6ccf-4fe4-b7e1-a3e43752d849)
 
