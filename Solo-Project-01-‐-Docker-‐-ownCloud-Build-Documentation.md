@@ -102,7 +102,7 @@ Paste in the following settings, adjusting commented parts accordingly:
           - files:/mnt/data
     
       mariadb:
-        image: mariadb:10.11 # Ensure mariadb is above the minimum required version of 10.9
+        image: mariadb:10.11 # Ensure mariadb is not below the minimum required version of 10.9
         container_name: owncloud_mariadb
         restart: always
         environment:
@@ -121,7 +121,7 @@ Paste in the following settings, adjusting commented parts accordingly:
           - mysql:/var/lib/mysql
     
       redis:
-        image: redis:latest # Update from redis:6 to redis:latest to resolve issues during installation
+        image: redis:latest # Update from 'redis:6' to 'redis:latest' to resolve issues during installation
         container_name: owncloud_redis
         restart: always
         command: ["--databases", "1"]
@@ -167,3 +167,8 @@ Launch a web browser on MGMT01-isaiah, and navigate once again to:
 This time you will be presented with a login screen. Log in with the recently customized credentials:
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5af991f5-8246-49e4-a7bb-121747cde04d)
+
+Congratulations! You're now successfully connected to a Dockerized version of ownCloud from MGMT01-isaiah:
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0f135c4f-6ccf-4fe4-b7e1-a3e43752d849)
+
