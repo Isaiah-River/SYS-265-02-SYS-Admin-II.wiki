@@ -1,3 +1,11 @@
+# Brief Overview
+
+For my project I decided to install a Dockerized version of ownCloud, a free and open-source software for sharing and syncing files.
+
+# Build Documentation
+
+For my build, I followed the installation guide provided by the ownCloud docs, which can be found [here](https://doc.owncloud.com/server/next/admin_manual/installation/docker/).
+
 ## Part 00 - Prerequisites 
 
 ### Ensure DOCKER01-isaiah is connected to the isaiah.local domain
