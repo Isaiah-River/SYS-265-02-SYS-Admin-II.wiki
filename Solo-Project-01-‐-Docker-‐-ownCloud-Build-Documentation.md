@@ -137,7 +137,7 @@ Save and quit out of nano. Create a .env file within the folder using the comman
 
     sudo nano .env
 
-Inside the file, paste the following content (which can be found ![here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/blob/main/Solo%20Project%2001%20-%20Docker%20-%20ownCloud%20Configuration%20Files/.env), adjusting commented section appropriately:
+Inside the file, paste the following content (.env can be found [here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/blob/main/Solo%20Project%2001%20-%20Docker%20-%20ownCloud%20Configuration%20Files/.env)), adjusting commented section appropriately:
 
     cat << EOF > .env
     OWNCLOUD_VERSION=10.13
