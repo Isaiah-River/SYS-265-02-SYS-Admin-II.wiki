@@ -46,7 +46,7 @@ Create and open a new docker-compose.yml file with vi:
 
     sudo vi docker-compose.yml
 
-Paste in the following settings, adjusting the noted parts accordingly:
+Paste in the following settings, adjusting commented parts accordingly:
 
     version: "3"
     
@@ -120,6 +120,21 @@ Paste in the following settings, adjusting the noted parts accordingly:
           retries: 5
         volumes:
           - redis:/data
+
+Save and quit out of  vi. Create a .env file within the folder using the command:
+
+    sudo vi .env
+
+Inside the file, paste the following content adjusting commented section appropriately:
+
+    cat << EOF > .env
+    OWNCLOUD_VERSION=10.13
+    OWNCLOUD_DOMAIN=localhost:8080
+    OWNCLOUD_TRUSTED_DOMAINS=localhost, 10.0.5.5, ad01-isaiah, 10.0.5.12, docker02-isaiah, 10.0.5.10, mgmt01-isaiah  # Adjust the trusted domain to allow for connection outside of just the localhost
+    ADMIN_USERNAME=admin
+    ADMIN_PASSWORD=admin
+    HTTP_PORT=8080
+    EOF
 
 
 ## Part 02 - Building a customized ownCloud Docker image
