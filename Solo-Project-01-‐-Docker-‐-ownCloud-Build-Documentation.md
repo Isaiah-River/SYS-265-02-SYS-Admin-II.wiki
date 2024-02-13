@@ -154,4 +154,16 @@ Save and quit out of nano. Compose the actual Docker instance of ownCloud with t
 
 ## Part 03 - Configuring and connecting to Dockerized ownCloud
 
+Ensure that the server is up and running:
 
+    docker ps
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/896f365b-2144-4f5d-8bae-054aa315b311)
+
+Launch a web browser on MGMT01-isaiah, and navigate once again to:
+
+    http://docker01-isaiah:8080
+
+This time you will be presented with a login screen. Log in with the recently customized credentials:
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5af991f5-8246-49e4-a7bb-121747cde04d)
