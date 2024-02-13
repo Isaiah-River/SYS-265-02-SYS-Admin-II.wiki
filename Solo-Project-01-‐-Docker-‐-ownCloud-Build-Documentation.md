@@ -1,6 +1,6 @@
 ## Part 00 - Prerequisites 
 
-[https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/blob/main/Solo%20Project%2001%20-%20Docker%20-%20ownCloud%20Configuration%20Files/docker-compose.yml](test)
+[Here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/blob/main/Solo%20Project%2001%20-%20Docker%20-%20ownCloud%20Configuration%20Files/docker-compose.yml)
 
 ### Ensure DOCKER01-isaiah is connected to the isaiah.local domain
 
