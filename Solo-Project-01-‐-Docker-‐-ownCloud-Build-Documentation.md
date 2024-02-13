@@ -152,7 +152,7 @@ Save and quit out of nano. Compose the actual Docker instance of ownCloud with t
 
     sudo docker-compose up -d
 
-## Part 03 - Configuring and connecting to Dockerized ownCloud
+## Part 03 - Connecting to Dockerized ownCloud
 
 Ensure that the server is up and running:
 
