@@ -4,9 +4,13 @@
 
 Launch PUTTY on MGMT01-isaiah, and start a remote session into DOCKER01-isaiah:
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4eab8bc1-ddfd-462c-a9a5-423d2e0a6d66)
+
 Ping MGMT01-isaiah to ensure that DOCKER01-isaiah is able to resolve by name:
 
-    ping mgmt01-isaiah
+    ping -c1 mgmt01-isaiah
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/47c493be-8a2e-4712-a362-5266f7fdb6f3)
 
 ### Test ownCloud connectivity:
 
@@ -22,7 +26,11 @@ Navigate out of the remote session and open a web browser. Navigate to:
 
     http://docker01-isaiah:8080
 
-If all is well, you should be presented with a ownCloud page stating you cannot access as your domain is not allowed access. Navigate back to the remote session into DOCKER01-isaiah. Remove this temporary ownCloud instance with:
+If all is well, you should be presented with a ownCloud page stating "You are accessing the server through an untrusted domain.":
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f94176d4-63c7-4015-abed-4ffde5b545af)
+
+Navigate back to the remote session into DOCKER01-isaiah. Remove this temporary ownCloud instance with:
 
     docker kill oc-eval
     
@@ -31,6 +39,8 @@ If all is well, you should be presented with a ownCloud page stating you cannot 
 Ensure that Docker is not running ownCloud anymore:
 
     docker ps
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f45d9f79-347f-42aa-9ea2-5abf7af56067)
 
 Remove any residual OpenNMS files:
 
@@ -44,9 +54,9 @@ Create a new directory for the ownCloud server, and navigate inside of the direc
     mkdir owncloud-docker-server
     cd owncloud-docker-server
 
-Create and open a new docker-compose.yml file with vi:
+Create and open a new docker-compose.yml file with nano:
 
-    sudo vi docker-compose.yml
+    sudo nano docker-compose.yml
 
 Paste in the following settings, adjusting commented parts accordingly:
 
@@ -123,9 +133,9 @@ Paste in the following settings, adjusting commented parts accordingly:
         volumes:
           - redis:/data
 
-Save and quit out of  vi. Create a .env file within the folder using the command:
+Save and quit out of nano. Create a .env file within the folder using the command:
 
-    sudo vi .env
+    sudo nano .env
 
 Inside the file, paste the following content adjusting commented section appropriately:
 
@@ -138,9 +148,9 @@ Inside the file, paste the following content adjusting commented section appropr
     HTTP_PORT=8080
     EOF
 
-Save and quit out of vi. Compose the actual Docker instance of ownCloud with the following command:
+Save and quit out of nano. Compose the actual Docker instance of ownCloud with the following command:
 
-    docker-compose up -d
+    sudo docker-compose up -d
 
 ## Part 03 - Configuring and connecting to Dockerized ownCloud
 
