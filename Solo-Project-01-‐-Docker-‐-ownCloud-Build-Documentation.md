@@ -37,6 +37,8 @@ Remove any residual OpenNMS files:
     sudo docker system prune -all
     sudo docker volume prune -all
 
+## Part 02 - Building a customized ownCloud Docker image
+
 Create a new directory for the ownCloud server, and navigate inside of the directory:
 
     mkdir owncloud-docker-server
@@ -136,6 +138,10 @@ Inside the file, paste the following content adjusting commented section appropr
     HTTP_PORT=8080
     EOF
 
+Save and quit out of vi. Compose the actual Docker instance of ownCloud with the following command:
 
-## Part 02 - Building a customized ownCloud Docker image
-## Part 03 - Configuring and connecting to ownCloud
+    docker-compose up -d
+
+## Part 03 - Configuring and connecting to Dockerized ownCloud
+
+
