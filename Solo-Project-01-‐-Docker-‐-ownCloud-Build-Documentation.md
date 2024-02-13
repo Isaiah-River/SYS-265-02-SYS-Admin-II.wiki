@@ -41,8 +41,6 @@ If all is well, you should be presented with a ownCloud page stating "You are ac
 Navigate back to the remote session into `DOCKER01-isaiah`. Remove this temporary ownCloud instance with:
 
     docker kill oc-eval
-    
-## Part 01 - Test ownCloud connectivity
 
 Ensure that Docker is not running ownCloud anymore:
 
@@ -55,7 +53,7 @@ Remove any residual OpenNMS files:
     sudo docker system prune -all
     sudo docker volume prune -all
 
-## Part 02 - Building a customized ownCloud Docker image
+## Part 01 - Building a customized ownCloud Docker image
 
 Create a new directory for the ownCloud server, and navigate inside of the directory:
 
@@ -160,7 +158,7 @@ Save and quit out of nano. Compose the actual Docker instance of ownCloud with t
 
     sudo docker-compose up -d
 
-## Part 03 - Connecting to Dockerized ownCloud
+## Part 02 - Connecting to Dockerized ownCloud
 
 Ensure that the server is up and running:
 
