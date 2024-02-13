@@ -1,7 +1,5 @@
 ## Part 00 - Prerequisites 
 
-[Here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/blob/main/Solo%20Project%2001%20-%20Docker%20-%20ownCloud%20Configuration%20Files/docker-compose.yml)
-
 ### Ensure DOCKER01-isaiah is connected to the isaiah.local domain
 
 Launch PUTTY on MGMT01-isaiah, and start a remote session into DOCKER01-isaiah:
@@ -60,7 +58,7 @@ Create and open a new docker-compose.yml file with nano:
 
     sudo nano docker-compose.yml
 
-Paste in the following settings (which can be found ![here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/blob/main/Solo%20Project%2001%20-%20Docker%20-%20ownCloud%20Configuration%20Files/docker-compose.yml)), adjusting the commented parts accordingly:
+Paste in the following settings (which can be found [here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/blob/main/Solo%20Project%2001%20-%20Docker%20-%20ownCloud%20Configuration%20Files/docker-compose.yml) ), adjusting the commented parts accordingly:
 
     version: "3"
     
