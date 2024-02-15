@@ -180,3 +180,14 @@ Congratulations! You're now successfully connected to a Dockerized version of ow
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0f135c4f-6ccf-4fe4-b7e1-a3e43752d849)
 
+## Part 03 - Deliverables
+
+My submission for this project can be viewed at this link [here](https://docs.google.com/document/d/12T1KBOmvXRZBSTLT4qr4v-JXWKTGuVSAH5PYnfnaDkc/edit?usp=sharing)
+
+### Deliverable 01 - Build Documentation
+
+For my first deliverable I had to submit my build documentation, which can be found at this link [here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Solo-Project-01-%E2%80%90-Docker-%E2%80%90-ownCloud-Build-Documentation).
+
+### Deliverable 02 - Demonstration Video
+
+For my second deliverable I had to submit a demonstration video, which can be found at this link [here](https://drive.google.com/file/d/1stmCU-OI10WakhzDk2wr8hbxHScV8pBS/view?usp=sharing).
