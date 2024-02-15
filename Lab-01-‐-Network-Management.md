@@ -257,9 +257,9 @@ After successfully finishing capturing my deliverables, I ensured to capture sna
 > Source - https://www.paessler.com/whatisansnmpcommunitystring
 
 ### SNMP Traps
-> Description
+> An SNMP trap is a "trap" that is triggered when certain conditions are met. This then sends a message to the SNMP management system containing information about the event. These traps might include variables such as whether or not the device is still up and running, or if certain storage or network thresholds have been passed.
 > 
-> Source -
+> Source - https://www.netreo.com/blog/snmp-traps-definition-types-examples-best-practices/
 
 ### Object Identifiers (OID)
 > Description
