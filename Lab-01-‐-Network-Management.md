@@ -252,9 +252,9 @@ After successfully finishing capturing my deliverables, I ensured to capture sna
 
 # Further Research
 ### Community String
-> Description
+> A community string is used by SNMP in order to identify device statistics. Community strings are only used by ICMP v1 and v2 devices. ICMP v3 makes use of a username and password for authentication
 > 
-> Source -
+> Source - https://www.paessler.com/whatisansnmpcommunitystring
 
 ### SNMP Traps
 > Description
