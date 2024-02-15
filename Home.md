@@ -84,7 +84,7 @@ This course focuses on the tasks and issues involved in the administration of di
 
 ## Group Projects
 
-### • [Group Project 01 - OpenNMS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/)
+### [• Group Project 01 - OpenNMS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-01-%E2%80%90-OpenNMS/)
 > In this project, we introduced OpenNMS into our VM environment, and configured several network management traps.
 > 
 > Objectives included in this project:
