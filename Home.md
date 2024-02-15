@@ -78,8 +78,9 @@ This course focuses on the tasks and issues involved in the administration of di
 ### [• Solo Project 01 - OwnCloud Docker Project](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Solo-Project-01-%E2%80%90-OwnCloud-Docker-Project)
 > For my project I decided to install a Dockerized version of ownCloud, a free and open-source software for sharing and syncing files. In my project I needed to customize the trusted domains to allow for computers other than `DOCKER01-isaiah` to be able to access ownCloud. I also adjusted the ownCloud administrator username and password.
 >
-> Objectives included in this lab:
-> * Install and configure ownCloud through Docker on `DOCKER01-isaiah`
+> Objectives included in this project:
+> * Install  ownCloud through Docker on `DOCKER01-isaiah`
+> * Configure ownCloud to adjust default credentials, and trust other domains
 
 ## Group Projects
 
