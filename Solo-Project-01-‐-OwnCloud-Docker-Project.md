@@ -1,14 +1,10 @@
-# Navigation
-
-# Main Lab
-
-## Overview
+# Brief Overview
 
 For my project I decided to install a Dockerized version of ownCloud, a free and open-source software for sharing and syncing files. In my project I needed to customize the trusted domains to allow for computers other than `DOCKER01-isaiah` to be able to access ownCloud. I also adjusted the ownCloud administrator username and password.
 
-## Objectives
+My demonstration video for this project can be viewed at this link [here](https://drive.google.com/file/d/1stmCU-OI10WakhzDk2wr8hbxHScV8pBS/view?usp=sharing).
 
-## Completing the Project
+# Build Documentation
 
 For my build, I followed the installation guide provided by the ownCloud docs, which can be found [here](https://doc.owncloud.com/server/next/admin_manual/installation/docker/).
 
@@ -184,11 +180,3 @@ Congratulations! You're now successfully connected to a Dockerized version of ow
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0f135c4f-6ccf-4fe4-b7e1-a3e43752d849)
 
-
-# Further Research
-
-### Object 1
-> Description
-> 
-> Source -
- 
