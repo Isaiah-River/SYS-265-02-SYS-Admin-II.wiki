@@ -1,6 +1,6 @@
 ##  [Home](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki)
 ###  [Course Progression](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#course-progression)
-*[Labs](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#labs)
+##[Labs](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#labs)
 
 * [Lab 00 - Setting up a VM environment](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment)
     * [Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-00-%E2%80%90-Setting-up-a-VM-environment#part-09---capturing-deliverables-for-submission)
