@@ -63,19 +63,23 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Set up and configure `NMON01-isaiah`.
 > * Familiarize myself with SNMP services.
 
-### • Lab 02 - Docker
-> (Overview)
+### [• Lab 02 - Docker](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker)
+> The goal of this lab was to set up and configure our newly created DOCKER01-isaiah VM, and to install and familiarize ourselves with Docker.
 >
 > Objectives included in this lab:
-> * Object 1
+> * Set up and configure the newly created DOCKER01-isaiah VM
+> * Install and configure Docker
+> * Familiarize myself with Docker with the hello-world Docker application
+> * Set up a simple networking Python Docker application
+> * Set up Dockerized Wordpress
 
 ## Solo Projects
 
-### • Solo Project 01 - OwnCloud Docker Project
-> (Overview)
+### [• Solo Project 01 - OwnCloud Docker Project](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Solo-Project-01-%E2%80%90-OwnCloud-Docker-Project)
+> For my project I decided to install a Dockerized version of ownCloud, a free and open-source software for sharing and syncing files. In my project I needed to customize the trusted domains to allow for computers other than `DOCKER01-isaiah` to be able to access ownCloud. I also adjusted the ownCloud administrator username and password.
 >
 > Objectives included in this lab:
-> * Object 1
+> * Install and configure ownCloud through Docker on `DOCKER01-isaiah`
 
 ## Group Projects
 
