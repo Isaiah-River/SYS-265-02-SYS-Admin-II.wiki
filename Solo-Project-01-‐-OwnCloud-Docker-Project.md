@@ -9,28 +9,67 @@
 ## Completing the Project
 
 ### Part 01 - Installing OwnCloud on `DOCKER01-isaiah`
+For my build, I followed the installation guide provided by the ownCloud docs, which can be found [here](https://doc.owncloud.com/server/next/admin_manual/installation/docker/).
 
-I started by ensuring docker has command privileges to my `isaiah-adm` account. I did this by booting up `MGMT01-isaiah`, SSHing into `DOCKER01-isaiah`, and running the command `sudo usermod -aG docker isaiah-adm`.
+## Part 00 - Prerequisites 
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0f905a22-08c8-4396-a249-94a9858c2221)
+### Ensure `DOCKER01-isaiah` is connected to the `isaiah.local` domain
 
-After this I ran the command `docker run --rm --name oc-eval -d -p8080:8080 owncloud/server` to start a docker container with the name "oc-eval" in the background (option -d). `owncloud/server` is the docker image downloaded from Docker Hub. 
+Launch PUTTY on `MGMT01-isaiah`, and start a remote session into `DOCKER01-isaiah`:
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9a51c55c-d3d0-4cfe-9369-35b9db108ea9)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4eab8bc1-ddfd-462c-a9a5-423d2e0a6d66)
 
-I then launched a web browser on Chrome and connected to `http://docker01-isaiah:8080` to connect to my Dockerized OwnCloud, which told me I needed to configure the trusted domains in the config.php.
+Ping `MGMT01-isaiah` to ensure that `DOCKER01-isaiah` is able to resolve by name:
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/20d460b9-cb1d-4148-a640-7000e01f30af)
+    ping -c1 mgmt01-isaiah
 
-I then killed my containerized OwnCloud so that I could configure it with Docker Compose. I did this by going back into my SSH session, and running the command `docker kill oc-eval`.
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/47c493be-8a2e-4712-a362-5266f7fdb6f3)
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f9c3de49-d09e-41ba-8877-0deee5233644)
+### Test ownCloud connectivity:
 
-I then created a new directory for my OwnCloud Docker server. I did this by running the command `mkdir owncloud-docker-server`.
+Ensure that `isaiah-adm` has Docker permissions:
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2ad6b2b7-63d3-4b81-b5f5-ccf08b1f9150)
+    sudo usermod -aG docker isaiah-adm
 
-Within this new folder I ran the command `sudo nano docker-compose.yml` to create a .yml file that will be a base in which I can edit. I then pasted the following information into the .yml:
+Run a temporary owncloud Docker server for testing purposes:
+
+    docker run --rm --name oc-eval -d -p8080:8080 owncloud/server
+
+Navigate out of the remote session and open a web browser. Navigate to:
+
+    http://docker01-isaiah:8080
+
+If all is well, you should be presented with a ownCloud page stating "You are accessing the server through an untrusted domain.":
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f94176d4-63c7-4015-abed-4ffde5b545af)
+
+Navigate back to the remote session into `DOCKER01-isaiah`. Remove this temporary ownCloud instance with:
+
+    docker kill oc-eval
+
+Ensure that Docker is not running ownCloud anymore:
+
+    docker ps
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f45d9f79-347f-42aa-9ea2-5abf7af56067)
+
+Remove any residual OpenNMS files:
+
+    sudo docker system prune -all
+    sudo docker volume prune -all
+
+## Part 01 - Building a customized ownCloud Docker image
+
+Create a new directory for the ownCloud server, and navigate inside of the directory:
+
+    mkdir owncloud-docker-server
+    cd owncloud-docker-server
+
+Create and open a new `docker-compose.yml` file with nano:
+
+    sudo nano docker-compose.yml
+
+Paste in the following settings (docker-compose.yml can be found [here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/blob/main/Solo%20Project%2001%20-%20Docker%20-%20ownCloud%20Configuration%20Files/docker-compose.yml)), adjusting the commented parts accordingly:
 
     version: "3"
     
@@ -40,7 +79,7 @@ Within this new folder I ran the command `sudo nano docker-compose.yml` to creat
       mysql:
         driver: local
       redis:
-    driver: local
+        driver: local
     
     services:
       owncloud:
@@ -60,8 +99,8 @@ Within this new folder I ran the command `sudo nano docker-compose.yml` to creat
           - OWNCLOUD_DB_USERNAME=owncloud
           - OWNCLOUD_DB_PASSWORD=owncloud
           - OWNCLOUD_DB_HOST=mariadb
-          - OWNCLOUD_ADMIN_USERNAME=${ADMIN_USERNAME}
-          - OWNCLOUD_ADMIN_PASSWORD=${ADMIN_PASSWORD}
+          - OWNCLOUD_ADMIN_USERNAME=Isaiah-adm # Adjust the owncloud admin name
+          - OWNCLOUD_ADMIN_PASSWORD=AdminPassword # Adjust the owncloud admin password
           - OWNCLOUD_MYSQL_UTF8MB4=true
           - OWNCLOUD_REDIS_ENABLED=true
           - OWNCLOUD_REDIS_HOST=redis
@@ -74,7 +113,7 @@ Within this new folder I ran the command `sudo nano docker-compose.yml` to creat
           - files:/mnt/data
     
       mariadb:
-        image: mariadb:10.11 # minimum required ownCloud version is 10.9
+        image: mariadb:10.11 # Ensure mariadb is not below the minimum required version of 10.9
         container_name: owncloud_mariadb
         restart: always
         environment:
@@ -93,7 +132,7 @@ Within this new folder I ran the command `sudo nano docker-compose.yml` to creat
           - mysql:/var/lib/mysql
     
       redis:
-        image: redis:6
+        image: redis:latest # Update from 'redis:6' to 'redis:latest' to resolve issues during installation
         container_name: owncloud_redis
         restart: always
         command: ["--databases", "1"]
@@ -105,16 +144,45 @@ Within this new folder I ran the command `sudo nano docker-compose.yml` to creat
         volumes:
           - redis:/data
 
-I then went under environment, and set `OWNCLOUD_TRUSTED_DOMAIN` equal to `isaiah.local`, and set both `OWNCLOUD_ADMIN_USERNAME` and `OWNCLOUD_ADMIN_PASSWORD` to my selected values.
+Save and quit out of nano. Create a `.env` file within the folder using the command:
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5a5f03f4-5196-4d19-ba21-b6be31aedee7)
+    sudo nano .env
 
+Inside the file, paste the following content (.env can be found [here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/blob/main/Solo%20Project%2001%20-%20Docker%20-%20ownCloud%20Configuration%20Files/.env)), adjusting commented section appropriately:
 
-### Part 02 - Dockerizing OwnCloud
+    cat << EOF > .env
+    OWNCLOUD_VERSION=10.13
+    OWNCLOUD_DOMAIN=localhost:8080
+    OWNCLOUD_TRUSTED_DOMAINS=localhost, 10.0.5.5, ad01-isaiah, 10.0.5.12, docker02-isaiah, 10.0.5.10, mgmt01-isaiah  # Adjust the trusted domain to allow for connection outside of just the localhost
+    ADMIN_USERNAME=admin
+    ADMIN_PASSWORD=admin
+    HTTP_PORT=8080
+    EOF
 
-### Part 03 - Configuring OwnCloud
+Save and quit out of nano. Compose the actual Docker instance of ownCloud with the following command:
 
-### Part 0X - Deliverables
+    sudo docker-compose up -d
+
+## Part 02 - Connecting to Dockerized ownCloud
+
+Ensure that the server is up and running:
+
+    docker ps
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/896f365b-2144-4f5d-8bae-054aa315b311)
+
+Launch a web browser on `MGMT01-isaiah`, and navigate once again to:
+
+    http://docker01-isaiah:8080
+
+This time you will be presented with a login screen. Log in with the recently customized credentials:
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5af991f5-8246-49e4-a7bb-121747cde04d)
+
+Congratulations! You're now successfully connected to a Dockerized version of ownCloud from `MGMT01-isaiah`:
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0f135c4f-6ccf-4fe4-b7e1-a3e43752d849)
+
 
 # Further Research
 
