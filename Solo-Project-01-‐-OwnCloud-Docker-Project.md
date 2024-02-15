@@ -4,6 +4,8 @@
 
 ## Overview
 
+For my project I decided to install a Dockerized version of ownCloud, a free and open-source software for sharing and syncing files. In my project I needed to customize the trusted domains to allow for computers other than `DOCKER01-isaiah` to be able to access ownCloud. I also adjusted the ownCloud administrator username and password.
+
 ## Objectives
 
 ## Completing the Project
