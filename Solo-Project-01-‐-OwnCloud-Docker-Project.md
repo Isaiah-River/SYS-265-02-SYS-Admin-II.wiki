@@ -8,7 +8,6 @@
 
 ## Completing the Project
 
-### Part 01 - Installing OwnCloud on `DOCKER01-isaiah`
 For my build, I followed the installation guide provided by the ownCloud docs, which can be found [here](https://doc.owncloud.com/server/next/admin_manual/installation/docker/).
 
 ## Part 00 - Prerequisites 
