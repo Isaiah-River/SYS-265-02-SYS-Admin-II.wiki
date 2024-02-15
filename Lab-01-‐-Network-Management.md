@@ -262,6 +262,6 @@ After successfully finishing capturing my deliverables, I ensured to capture sna
 > Source - https://www.netreo.com/blog/snmp-traps-definition-types-examples-best-practices/
 
 ### Object Identifiers (OID)
-> Description
+> An object identifier is essentially a tag for a certain object. For example if you are trying to measure if a storage space on a remote device passes a threshold by using SNMP, you would need to set up a trap making use of the OID that refers to the storage space on that device.
 > 
-> Source -
+> Source - https://www.dpstele.com/snmp/what-does-oid-network-elements.php
