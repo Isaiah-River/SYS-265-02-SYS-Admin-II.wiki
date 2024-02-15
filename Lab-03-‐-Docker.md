@@ -216,7 +216,7 @@ At this point I was ready to start capturing screenshots for my deliverables. [M
 
 > This screenshot shows me remote connecting into the isaiah-account on DOCKER01-isaiah, after setting up, configuring, and joining it to the domain. I then run the command `sudo -i` to elevate to root. I then run a ping command on champlain.edu, showing that I am in fact connected to the internet and able to receive packets.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/fbc6d5e7-2b28-4894-a410-061c45efa508)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7b01ff46-b94b-4e00-b249-b11ec0b18c1b)
 
 **Deliverable 02 - Confirm the Docker Service is running and provide a screenshot.**
 
