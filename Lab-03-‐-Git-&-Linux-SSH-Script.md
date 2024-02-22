@@ -23,9 +23,12 @@ In order to clone my GitHub repository, I first ensured that I was in my home di
 
 ### Part 03 - Adding, committing and pushing to GitHub.
 
-I started by creating a directory for holding all my SYS265 configuration files. I did this by using the command `mkdir SYS265`. Within this directory I moved my files for my dockerized WordPress, as well as my dockerized ownCloud from my docker project.
+I started by creating a directory for holding all my SYS265 configuration files. I did this by first going into my newly cloned repo, and using the command `mkdir SYS265`. Within this directory I made another directory called `DOCKER01`. I then moved my files for my dockerized WordPress, as well as my dockerized ownCloud from my docker project into this newly created directory.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/baff33f4-89c3-4c1d-8a68-22d10245b8c8)
+
+After this I made sure I was in the `/SYS265/DOCKER01` directory, where I ran the command `echo "DOCKER01 Configuration" >> README.md` to create a readme file within the `/DOCKER01` directory. I then ran the command `git add .` to ready my changes to the GitHub, and then the command `git status` to view these changes.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/559366d4-f11e-4461-984a-4e5d7414e390)
 
 ### Part 0X - Deliverables
 
