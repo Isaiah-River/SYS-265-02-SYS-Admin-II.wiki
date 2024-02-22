@@ -25,7 +25,7 @@ In order to clone my GitHub repository, I first ensured that I was in my home di
 
 I started by creating a directory for holding all my SYS265 configuration files. I did this by using the command `mkdir SYS265`. Within this directory I moved my files for my dockerized WordPress, as well as my dockerized ownCloud from my docker project.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a1d0a6e7-437d-4f9a-984c-3512cf89cbe3)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/baff33f4-89c3-4c1d-8a68-22d10245b8c8)
 
 ### Part 0X - Deliverables
 
