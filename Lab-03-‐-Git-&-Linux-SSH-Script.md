@@ -27,9 +27,15 @@ I started by creating a directory for holding all my SYS265 configuration files.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6fa964c6-1724-442d-b4c9-da154b294f96)
 
-After this I made sure I was in the `/SYS265/DOCKER01` directory, where I ran the command `echo "DOCKER01 Configuration" >> README.md` to create a readme file within the `/DOCKER01` directory. I then ran the command `git add .` to ready my changes to the GitHub, and then the command `git status` to view these changes. However I ran into an issue,
+After this I made sure I was in the `/SYS265/DOCKER01` directory, where I ran the command `echo "DOCKER01 Configuration" >> README.md` to create a readme file within the `/DOCKER01` directory. I then ran the command `git add .` to ready my changes to the GitHub, and then the command `git status` to view these changes. It was then I ran into an issue, I found that password authentication on GitHub has been removed since 2021. In order to resolve this, I went on to set up SSH keys and tokens to be able to access my repository.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/559366d4-f11e-4461-984a-4e5d7414e390)
+### Part 04 - Setting up SSH Keys and Tokens for SYS265 GitHub Repo
+
+I started by accessing my SYS265 GitHub repo. Here I found my SSH key, which I copied to my clipboard.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d32a23ab-ba15-4bb6-9a4d-07504b64aa45)
+
+I then went back to my remote `DOCKER01-isaiah` terminal, where I ran the command 
 
 ### Part 0X - Deliverables
 
