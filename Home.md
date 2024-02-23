@@ -58,7 +58,7 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Set up and configure `NMON01-isaiah`.
 > * Familiarize myself with SNMP services.
 
-### [• Lab 02 - Docker](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Docker)
+### [• Lab 02 - Docker](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-02-%E2%80%90-Docker)
 > The goal of this lab was to set up and configure our newly created DOCKER01-isaiah VM, and to install and familiarize ourselves with Docker.
 >
 > Objectives included in this lab:
