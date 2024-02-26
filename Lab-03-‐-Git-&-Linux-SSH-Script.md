@@ -55,14 +55,17 @@ I then ran the commands `git add .` to add README.md to the files to be pushed, 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c7ab4f97-3abe-496b-b973-f87ee083d2ab)
 
-The README.md file simply had text saying "hostname" instead of reading "mgmt01-isaiah" as intended. In order to correct this I removed the README.md file with the command `rm README.md`, and then ran the command `echo $(hostname) >> README.md` to actually put the hostname into the file as intended. I once again added, committed, and pushed the file, this time giving it a message reading "oops.".
+The README.md file simply had text saying "hostname" instead of reading "mgmt01-isaiah" as intended. In order to correct this I removed the README.md file with the command `rm README.md`, and then ran the command `echo $(hostname) >> README.md` to actually put the hostname into the file as intended. I once again added, committed, and pushed the file, this time giving it a message reading "oops.". I screenshot the upload for my fourth deliverable.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/b42da472-9261-4e78-bc59-305a0f9b89ef)
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/baeac2a9-a461-4ffd-95b0-3d34f7366f1a)
 
+### Pulling from `DOCKER01-isaiah`
 
-### 
+Now that I pushed on `MGMT01-isaiah`, `DOCKER01-isaiah` was out of sync. In order to resolve this I went back to my connection into `DOCKER01-isaiah`, and ran the command `git pull` to pull the latest version of the repo. I took a screenshot of `DOCKER01-isaiah` pulling the new README.md file for my fifth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e3d2914a-edc0-44a5-8dfa-fa13d387a4b6)
 
 ### Part 0X - Deliverables
 
