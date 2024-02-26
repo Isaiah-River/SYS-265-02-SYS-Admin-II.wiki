@@ -67,6 +67,18 @@ Now that I pushed on `MGMT01-isaiah`, `DOCKER01-isaiah` was out of sync. In orde
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e3d2914a-edc0-44a5-8dfa-fa13d387a4b6)
 
+With this done, I moved on to installing Git on WEB01-isaiah.
+
+### Part 07 - Installing Git on `WEB01-isaiah`
+
+I started by opening up a remote connection to `WEB01-isaiah`. Here I ran the command `sudo yum install git-all` to install Git. After a brief install, I then cloned my repository to `WEB01-isaiah` with the command `git clone https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6780bf6b-144d-4110-9085-44f4b723e9c7)
+
+After this I navigated into the cloned directory, and ran the command `mkdir -p linux/{public-keys,centos7}` to make the directory "linux" and two sub directories: "public-keys", and "centos7". 
+
+### Part 0X - Hardening SSH 
+
 ### Part 0X - Deliverables
 
 # Further Research
