@@ -43,6 +43,25 @@ I then moved onto working with Git on Windows.
 
 ### Part 06 - Git on Windows
 
+Opening a web browser on `MGMT01-isaiah`, I went and downloaded the latest 64-bit version of Git. After an installation, I made a directory on my desktop called "GitHub", and then navigated within the folder through Git. I then ran the command `git clone https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II` to make copy of my repo on `MGMT01-isaiah`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/037fd037-1a4f-4b11-9e08-1c3c25270d88)
+
+I then navigated inside my "SYS265" folder, and made a new directory called "MGMT01". I then ran the command `echo hostname >> README.md` to create the README.md file with the content "hostname".
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/1018b16a-9b64-411a-94cf-6bc5ac182ca1)
+
+I then ran the commands `git add .` to add README.md to the files to be pushed, `git commit -m "Added a readme from MGMT."` to add a commit message, and then finally `git push`, providing my token when prompted. This pushed my file to my GitHub, which I screenshotted for my third deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c7ab4f97-3abe-496b-b973-f87ee083d2ab)
+
+The README.md file simply had text saying "hostname" instead of reading "mgmt01-isaiah" as intended. In order to correct this I removed the README.md file with the command `rm README.md`, and then ran the command `echo $(hostname) >> README.md` to actually put the hostname into the file as intended. I once again added, committed, and pushed the file, this time giving it a message reading "oops.".
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/b42da472-9261-4e78-bc59-305a0f9b89ef)
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/baeac2a9-a461-4ffd-95b0-3d34f7366f1a)
+
+
 ### 
 
 ### Part 0X - Deliverables
