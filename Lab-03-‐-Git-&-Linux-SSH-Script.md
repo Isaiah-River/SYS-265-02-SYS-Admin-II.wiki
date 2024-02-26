@@ -35,6 +35,12 @@ I had to set up a GitHub token so that I would be able to push to my repo. I did
 
 ### Part 05 - Git Clone
 
+In this next part, I familiarized myself with recovering locally deleted file. I started by deleting the README.md file from my `DOCKER01` configuration directory with the command `rm README.md`. I then recovered the file with the command `git checkout .`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9f69452f-b195-4a5c-a103-44594a348564)
+
+I then moved onto working with Git on Windows.
+
 ### Part 06 - Git on Windows
 
 ### 
