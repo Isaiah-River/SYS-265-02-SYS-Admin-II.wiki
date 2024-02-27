@@ -79,7 +79,13 @@ After this I navigated into the cloned directory, and ran the command `mkdir -p 
 
 ### Part 08 - Creating SSH key pair
 
+I started by navigating to my "public-keys" directory, and running the command `ssh-keygen -t rsa -C "SYS265"` to generate a public and private SSH key with the comment "SYS265", leaving the default location, and skipping past the passphrase. 
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/b50cb092-68be-402e-9f2c-50a56a432239)
+
+I then made a copy of my public key within the "public-keys" directory with the command `cp ~/.ssh/id_rsa.pub .`
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/046b6168-dfc6-44ba-abd9-ee4ddc19634e)
 
 ### Part 0X - Hardening SSH 
 
