@@ -77,6 +77,10 @@ I started by opening up a remote connection to `WEB01-isaiah`. Here I ran the co
 
 After this I navigated into the cloned directory, and ran the command `mkdir -p linux/{public-keys,centos7}` to make the directory "linux" and two sub directories: "public-keys", and "centos7". I then made a file within the centos7 directory called "secure-ssh.ss". This file is going to be used to automatically create a new SSH user, copy a public SSH key into the accounts .ssh directory, and disables the ability to remote connect into root. I then moved on to create my private and public SSH keys that I will use in order to finish my script.
 
+### Part 08 - Creating SSH key pair
+
+
+
 ### Part 0X - Hardening SSH 
 
 ### Part 0X - Deliverables
