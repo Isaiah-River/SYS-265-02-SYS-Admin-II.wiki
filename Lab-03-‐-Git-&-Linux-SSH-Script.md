@@ -17,6 +17,7 @@
         * [Part 11 - Hardening Script](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-11---hardening-script)
         * [Part 12 - Testing secure-ssh.sh on DOCKER01-isaiah](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-12---testing-secure-sshsh-on-docker01-isaiah)
         * [Part 13 - Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-13---deliverables)
+* [Further Research](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#further-research)
 
 # Main Lab
 
