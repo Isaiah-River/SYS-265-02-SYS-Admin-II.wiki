@@ -127,8 +127,7 @@ Going into my "centos7" directory, I opened my secure-ssh.sh script. Here I fill
     echo "  2. Adds a public key from a local repo."
     echo "  3. Removes the ability to SSH into root."
     echo " "
-    echo "What is the name of the user you would like to add:"
-    read 1
+    echo "Creating a user with the name $1"
     
     # Create a new SSH user using the parameter $1
     sudo useradd -m -d /home/$1 -s /bin/bash $1
@@ -166,7 +165,11 @@ I started by opening a remote SSH into `DOCKER01-isaiah`, I then went into my Gi
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6ea07a16-bd33-4fc7-82c5-8f3993d22125)
 
+I then navigated to my "centos7" directory, and ran the command `chmod +x secure-ssh.sh` to allow the file to be executed.
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4ff17f6d-2ead-4e0f-a206-f8af53666331)
+
+I then 
 
 ### Part 0X - Deliverables
 
