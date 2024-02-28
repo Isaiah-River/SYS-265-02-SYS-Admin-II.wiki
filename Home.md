@@ -59,14 +59,27 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Familiarize myself with SNMP services.
 
 ### [• Lab 02 - Docker](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-02-%E2%80%90-Docker)
-> The goal of this lab was to set up and configure our newly created DOCKER01-isaiah VM, and to install and familiarize ourselves with Docker.
+> The goal of this lab was to set up and configure our newly created `DOCKER01-isaiah` VM, and to install and familiarize ourselves with Docker.
 >
 > Objectives included in this lab:
-> * Set up and configure the newly created DOCKER01-isaiah VM
+> * Set up and configure the newly created `DOCKER01-isaiah` VM
 > * Install and configure Docker
 > * Familiarize myself with Docker with the hello-world Docker application
 > * Set up a simple networking Python Docker application
 > * Set up Dockerized Wordpress
+
+### [• Lab 03 ‐ Git & Linux SSH Script](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script)
+> The goal of this lab was to familiarize ourselves with working with Git, and pushing and pulling from a GitHub repository. Towards the end of the lab, I set up a .sh script that was an introduction into streamlining automation across various systems.
+>
+> Objectives included in this lab:
+> * Install and configure Git on `DOCKER01-isaiah`, `WEB01-isaiah`, and `MGMT01-isaiah`.
+> * Familiarize ourselves with using Git.
+> * Creating and implementing SSH keys.
+> * Create a script that:
+>     * Creates a user with a provided parameter.
+>     * Creates a home directory, and copying a public SSH key into the home directories .ssh folder,
+>     * Changes the permissions of the .ssh folder and public key.
+>     * Disables the ability to login through the root account.
 
 ## Solo Projects
 
