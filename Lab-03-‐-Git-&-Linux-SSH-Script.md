@@ -112,7 +112,7 @@ I then made a copy of my public key within the "public-keys" directory with the 
 
 Before I could push my key to my GitHub, I had to once again configure my account.
 
-### Configuring Git on `WEB01-isaiah`
+### Part 10 - Configuring Git on `WEB01-isaiah`
 
 I started by configuring Git by running the following commands:
 
@@ -133,7 +133,7 @@ I then took a screenshot of the uploaded public key for my seventh deliverable:
 
 With my public key uploaded, it was time to go back and update my SSH script from earlier.
 
-### Part 10 - Hardening Script
+### Part 11 - Hardening Script
 
 Going into my "centos7" directory, I opened my secure-ssh.sh script. Here I filled it out with the following code:
 
@@ -196,7 +196,7 @@ I then ran the command with `./secure-ssh.sh SYS265` to run the script with the 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/452210e7-53d4-451d-9402-d69ef89e4bd8)
 
-### Part 11 - Deliverables
+### Part 12 - Deliverables
 
 At this point I was ready to start capturing screenshots for my deliverables. [My submission can be viewed at this link.](https://docs.google.com/document/d/1_xv_px0HiNbKIip2_3IEtzis_Xh0Wht5nOoPTiLFWXQ/edit?usp=sharing)
 
