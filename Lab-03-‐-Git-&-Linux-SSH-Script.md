@@ -87,7 +87,30 @@ I then made a copy of my public key within the "public-keys" directory with the 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/046b6168-dfc6-44ba-abd9-ee4ddc19634e)
 
-### Part 0X - Hardening SSH 
+Before I could push my key to my GitHub, I had to once again configure my account.
+
+### Configuring Git on `WEB01-isaiah`
+
+I started by configuring Git by running the following commands:
+
+    git config --global user.name "Isaiah-River"
+    git config --global user.email "isaiah.river@mymail.champlain.edu"
+
+I then ran the following commands to push my public key to my GitHub repo, making sure to sign in with my username, and token from before:
+
+    git add .
+    git commit -m "Adding a public key to GitHub Repo"
+    git push
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2767eb8a-8288-4b1b-9c4f-2ddf340f2f74)
+
+I then took a screenshot of the uploaded public key for my seventh deliverable:
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/21d7599e-ed2e-43c9-b2f1-bddd94f6f184)
+
+With my public key uploaded, it was time to go back and update my SSH script from earlier.
+
+### Part 0X - Hardening Script
 
 ### Part 0X - Deliverables
 
