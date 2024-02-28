@@ -153,7 +153,9 @@ Going into my "centos7" directory, I opened my secure-ssh.sh script. Here I fill
     echo " "
     echo "Script has finished!"
 
-I then added, committed, and pushed it to my GitHub repo.
+I then added, committed, and pushed it to my GitHub repo. With my script uploaded, I took a screenshot of it on my GitHub for my sixth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6a395fbc-27b6-423a-a586-2032fcd3c9a9)
 
 ### Part 0X - Deliverables
 
