@@ -136,15 +136,16 @@ Going into my "centos7" directory, I opened my secure-ssh.sh script. Here I fill
     # Create .ssh directory for the new user:
     sudo mkdir /home/$1/.ssh
     
-    # Copy the public key out of the /home/isaiah-adm/.ssh/ directory.
-    sudo cp /home/isaiah-adm/.ssh/id_rsa.pub /home/$1/.ssh/
+    # Copy the public key out of the /home/isaiah-adm/.ssh/ directory to the new users .ssh directory.
+    sudo cp /home/isaiah-adm/.ssh/id_rsa.pub /home/$1/.ssh/authorized_keys
     
     # Adjust the permissions of the .ssh key so that the its owner read/write/execute only
     sudo chmod 700 /home/$1/.shh
+    sudo chmod 600 /home/$1/.ssh/authorized_keys
     
     # Adjust the owner to the newly created user.
     sudo chown -R $1:$1 /home/$1/.ssh
-    
+
     # Disable PermitRootLogin within the sshd_conf file
     sudo sed -i.bak -re 's/^(\#)(PermitRootLogin)([[:space:]]+)(.*)/\2\3\4/' /etc/ssh/sshd_config
     sudo sed -i.bak -re 's/^(PermitRootLogin)([[:space:]]+)yes/\1\2no/' /etc/ssh/sshd_config
@@ -156,6 +157,16 @@ Going into my "centos7" directory, I opened my secure-ssh.sh script. Here I fill
 I then added, committed, and pushed it to my GitHub repo. With my script uploaded, I took a screenshot of it on my GitHub for my sixth deliverable.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6a395fbc-27b6-423a-a586-2032fcd3c9a9)
+
+With this done, I went on to test the script on `DOCKER01-isaiah`.
+
+### Testing secure-ssh.sh on `DOCKER01-isaiah`
+
+I started by opening a remote SSH into `DOCKER01-isaiah`, I then went into my Git repo directory, and used the command `git pull` to update my repo.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6ea07a16-bd33-4fc7-82c5-8f3993d22125)
+
+
 
 ### Part 0X - Deliverables
 
