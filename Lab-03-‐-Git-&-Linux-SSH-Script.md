@@ -198,43 +198,43 @@ At this point I was ready to start capturing screenshots for my deliverables. [M
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/98c7ffd1-eb66-4529-9459-5eaaefa82425)
 
-**Deliverable 03 - .**
+**Deliverable 03 - A screenshot that shows README.md pushed to your GitHub repo.**
 
 > This screenshot shows the README.md file that I pushed from MGMT01-isaiah, showing the text “hostname” rather than the actual hostname.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d96d6347-96c7-4195-baba-8862e2627617)
 
-**Deliverable 04 - .**
+**Deliverable 04 - A screenshot that shows a re-commit of README.md with a corrected hostname and the comment “oops”.**
 
 > This screenshot shows my README.md file reuploaded after changing my `echo hostname `command to `echo $(hostname)` so that it actually adds MGMT01’s hostname instead of some text reading “hostname”.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/76297602-e729-48ba-9a53-9d7949bb7372)
 
-**Deliverable 05 - .**
+**Deliverable 05 -  Provide a screenshot that shows README.md being pulled.**
 
 > This screenshot shows DOCKER01-isaiah pulling the newly created README.md file by running the command `git pull`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d8eabc15-09b6-4cea-af61-d70b497e228c)
 
-**Deliverable 06 - .**
+**Deliverable 06 - Provide a screenshot that shows your submitted secure-ssh.sh file**
 
 > This screenshot shows my secure-ssh.sh script pushed to my GitHub repo.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c52ab3af-7f7a-4c68-bc53-91052aec9a30)
 
-**Deliverable 07 - .**
+**Deliverable 07 - Provide a screenshot that shows your public key on GitHub.**
 
 > This screenshot shows my SSH public key pushed to my GitHub repo.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/91d52940-e0cf-4a50-a68c-494cae72d87f)
 
-**Deliverable 08 - .**
+**Deliverable 08 - Provide a screenshot showing the password-less login.**
 
 > This screenshot shows a successful password-less SSH into the newly created SYS265 account after running my secure-ssh.sh script.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5cf9da86-d982-4984-8740-9c62aaf9deef)
 
-**Deliverable 09 - .**
+**Deliverable 09 - Cat the script syntax, show a test running of your script on `DOCKER01-isaiah`, and the password-less SSH login from `WEB01-isaiah`.**
 
 > These screenshots show me using the command cat secure-ssh.sh to show the syntax for my script.
 
