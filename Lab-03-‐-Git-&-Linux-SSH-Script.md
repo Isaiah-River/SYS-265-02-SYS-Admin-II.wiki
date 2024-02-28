@@ -181,9 +181,48 @@ I then ran the command with `./secure-ssh.sh SYS265` to run the script with the 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/452210e7-53d4-451d-9402-d69ef89e4bd8)
 
-After this I moved onto finishing capturing my deliverables.
-
 ### Part 10 - Deliverables
+
+At this point I was ready to start capturing screenshots for my deliverables. [My submission can be viewed at this link.](https://docs.google.com/document/d/1_xv_px0HiNbKIip2_3IEtzis_Xh0Wht5nOoPTiLFWXQ/edit?usp=sharing)
+
+
+**Deliverable 01 - A screenshot that shows the configuration files added to your GitHub site.  Note how the README.md is displayed.**
+
+> This screenshot shows my README.md file within my DOCKER01 Configuration directory after pushing it to my GitHub repo.
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c4119244-af14-4547-b47b-8c2220d65c00)
+
+
+**Deliverable 02 - .**
+
+> .
+
+**Deliverable 03 - .**
+
+> .
+
+**Deliverable 04 - .**
+
+> .
+
+**Deliverable 05 - .**
+
+> .
+
+**Deliverable 06 - .**
+
+> .
+
+**Deliverable 07 - .**
+
+> .
+
+**Deliverable 08 - .**
+
+> .
+
+**Deliverable 09 - .**
+
+> .
 
 
 # Further Research
