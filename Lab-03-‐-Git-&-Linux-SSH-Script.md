@@ -144,10 +144,10 @@ Going into my "centos7" directory, I opened my secure-ssh.sh script. Here I fill
     sudo mkdir /home/$1/.ssh
     
     # Copy the public key out of the /home/isaiah-adm/.ssh/ directory to the new users .ssh directory.
-    sudo cp /home/isaiah-adm/.ssh/id_rsa.pub /home/$1/.ssh/authorized_keys
+    sudo cp /home/isaiah-adm/SYS-265-02-SYS-Admin-II/SYS265/linux/public-keys/id_rsa.pub /home/$1/.ssh/authorized_keys
     
     # Adjust the permissions of the .ssh key so that the its owner read/write/execute only
-    sudo chmod 700 /home/$1/.shh
+    sudo chmod 700 /home/$1/.ssh
     sudo chmod 600 /home/$1/.ssh/authorized_keys
     
     # Adjust the owner to the newly created user.
