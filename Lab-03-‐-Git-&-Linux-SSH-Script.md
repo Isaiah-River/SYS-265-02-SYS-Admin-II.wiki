@@ -10,9 +10,10 @@
         * [Part 04 - Setting up GitHub Token for my SYS265 GitHub Repo](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-04---setting-up-github-token-for-my-sys265-github-repo)
         * [Part 05 - Git Clone](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-05---git-clone)
         * [Part 06 - Git on Windows](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-06---git-on-windows)
-        * 
-        * 
-        * 
+        * [Part 07 - Pulling from DOCKER01-isaiah](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-07---pulling-from-docker01-isaiah)
+        * [Part 08 - Installing Git on WEB01-isaiah](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-08---installing-git-on-web01-isaiah)
+        * [Part 09 - Creating SSH key pair](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-09---creating-ssh-key-pair)
+        * [Part 10 - Configuring Git on WEB01-isaiah](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-10---configuring-git-on-web01-isaiah)
         * 
 
 # Main Lab
@@ -182,7 +183,7 @@ I then added, committed, and pushed it to my GitHub repo. With my script uploade
 
 With this done, I went on to test the script on `DOCKER01-isaiah`.
 
-### Testing secure-ssh.sh on `DOCKER01-isaiah`
+### Part 12 - Testing secure-ssh.sh on `DOCKER01-isaiah`
 
 I started by opening a remote SSH into `DOCKER01-isaiah`, I then went into my Git repo directory, and used the command `git pull` to update my repo.
 
@@ -196,7 +197,7 @@ I then ran the command with `./secure-ssh.sh SYS265` to run the script with the 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/452210e7-53d4-451d-9402-d69ef89e4bd8)
 
-### Part 12 - Deliverables
+### Part 13 - Deliverables
 
 At this point I was ready to start capturing screenshots for my deliverables. [My submission can be viewed at this link.](https://docs.google.com/document/d/1_xv_px0HiNbKIip2_3IEtzis_Xh0Wht5nOoPTiLFWXQ/edit?usp=sharing)
 
