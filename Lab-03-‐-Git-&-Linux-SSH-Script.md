@@ -2,13 +2,21 @@
 
 # Main Lab
 
-The goal of this lab 
+The goal of this lab was to familiarize ourselves with working with Git, and pushing and pulling from a GitHub repository. Towards the end of the lab, I set up a .sh script that was an introduction into streamlining automation across various systems.
 
 ## Overview
 
 ## Objectives
 
-* 
+* Install and configure Git on `DOCKER01-isaiah`, `WEB01-isaiah`, and `MGMT01-isaiah`.
+* Familiarize ourselves with using Git.
+* Creating and implementing SSH keys.
+* Create a script that:
+    * Creates a user with a provided parameter.
+    * Creates a home directory, and copying a public SSH key into the home directories .ssh folder,
+    * Changes the permissions of the .ssh folder and public key.
+    * Disables the ability to login through the root account.
+
 ## Completing the Lab
 
 ### Part 01 - Installing Git on `DOCKER01-isaiah`
@@ -110,7 +118,7 @@ I then took a screenshot of the uploaded public key for my seventh deliverable:
 
 With my public key uploaded, it was time to go back and update my SSH script from earlier.
 
-### Part 0X - Hardening Script
+### Part 09 - Hardening Script
 
 Going into my "centos7" directory, I opened my secure-ssh.sh script. Here I filled it out with the following code:
 
@@ -173,7 +181,10 @@ I then ran the command with `./secure-ssh.sh SYS265` to run the script with the 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/452210e7-53d4-451d-9402-d69ef89e4bd8)
 
-### Part 0X - Deliverables
+After this I moved onto finishing capturing my deliverables.
+
+### Part 10 - Deliverables
+
 
 # Further Research
 
