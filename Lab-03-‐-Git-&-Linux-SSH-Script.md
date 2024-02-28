@@ -1,5 +1,20 @@
 # Navigation
 
+* [Main Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#main-lab)
+    * [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#overview)
+    * [Objectives](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#objectives)
+    * [Completing the Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#completing-the-lab)
+        * [Part 01 - Installing Git on DOCKER01-isaiah](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-01---installing-git-on-docker01-isaiah)
+        * [Part 02 - Cloning SYS265-Github repository to DOCKER01-isaiah](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-02---cloning-sys265-github-repository-to-docker01-isaiah)
+        * [Part 03 - An attempt at adding, committing and pushing to GitHub](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-03---an-attempt-at-adding-committing-and-pushing-to-github)
+        * [Part 04 - Setting up GitHub Token for my SYS265 GitHub Repo](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-04---setting-up-github-token-for-my-sys265-github-repo)
+        * [Part 05 - Git Clone](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-05---git-clone)
+        * [Part 06 - Git on Windows](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-06---git-on-windows)
+        * 
+        * 
+        * 
+        * 
+
 # Main Lab
 
 ## Overview
@@ -69,7 +84,7 @@ The README.md file simply had text saying "hostname" instead of reading "mgmt01-
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/baeac2a9-a461-4ffd-95b0-3d34f7366f1a)
 
-### Pulling from `DOCKER01-isaiah`
+### Part 07 - Pulling from `DOCKER01-isaiah`
 
 Now that I pushed on `MGMT01-isaiah`, `DOCKER01-isaiah` was out of sync. In order to resolve this I went back to my connection into `DOCKER01-isaiah`, and ran the command `git pull` to pull the latest version of the repo. I took a screenshot of `DOCKER01-isaiah` pulling the new README.md file for my fifth deliverable.
 
@@ -77,7 +92,7 @@ Now that I pushed on `MGMT01-isaiah`, `DOCKER01-isaiah` was out of sync. In orde
 
 With this done, I moved on to installing Git on WEB01-isaiah.
 
-### Part 07 - Installing Git on `WEB01-isaiah`
+### Part 08 - Installing Git on `WEB01-isaiah`
 
 I started by opening up a remote connection to `WEB01-isaiah`. Here I ran the command `sudo yum install git-all` to install Git. After a brief install, I then cloned my repository to `WEB01-isaiah` with the command `git clone https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II`.
 
@@ -85,7 +100,7 @@ I started by opening up a remote connection to `WEB01-isaiah`. Here I ran the co
 
 After this I navigated into the cloned directory, and ran the command `mkdir -p linux/{public-keys,centos7}` to make the directory "linux" and two sub directories: "public-keys", and "centos7". I then made a file within the centos7 directory called "secure-ssh.ss". This file is going to be used to automatically create a new SSH user, copy a public SSH key into the accounts .ssh directory, and disables the ability to remote connect into root. I then moved on to create my private and public SSH keys that I will use in order to finish my script.
 
-### Part 08 - Creating SSH key pair
+### Part 09 - Creating SSH key pair
 
 I started by navigating to my "public-keys" directory, and running the command `ssh-keygen -t rsa -C "SYS265"` to generate a public and private SSH key with the comment "SYS265", leaving the default location, and skipping past the passphrase. 
 
@@ -118,7 +133,7 @@ I then took a screenshot of the uploaded public key for my seventh deliverable:
 
 With my public key uploaded, it was time to go back and update my SSH script from earlier.
 
-### Part 09 - Hardening Script
+### Part 10 - Hardening Script
 
 Going into my "centos7" directory, I opened my secure-ssh.sh script. Here I filled it out with the following code:
 
@@ -181,7 +196,7 @@ I then ran the command with `./secure-ssh.sh SYS265` to run the script with the 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/452210e7-53d4-451d-9402-d69ef89e4bd8)
 
-### Part 10 - Deliverables
+### Part 11 - Deliverables
 
 At this point I was ready to start capturing screenshots for my deliverables. [My submission can be viewed at this link.](https://docs.google.com/document/d/1_xv_px0HiNbKIip2_3IEtzis_Xh0Wht5nOoPTiLFWXQ/edit?usp=sharing)
 
