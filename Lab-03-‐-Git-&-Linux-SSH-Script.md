@@ -169,7 +169,9 @@ I then navigated to my "centos7" directory, and ran the command `chmod +x secure
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4ff17f6d-2ead-4e0f-a206-f8af53666331)
 
-I then 
+I then ran the command with `./secure-ssh.sh SYS265` to run the script with the input "SYS265" to create a user with the same name. After running the command, I navigated to a remote connection into `WEB01-isaiah`, and I ran the command `ssh SYS265@docker01-isaiah`, which did not require a password to login. I took a screenshot of this for my eighth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/452210e7-53d4-451d-9402-d69ef89e4bd8)
 
 ### Part 0X - Deliverables
 
