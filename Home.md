@@ -102,5 +102,6 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Configure OpenNMS through the web GUI
 > * Set up alarms for when two hosts go down, and for when disk space usage is beyond a certain threshold
 
-
-[Back to top](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#)
+<p align="center";>
+<a href="https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#"> Back to top </a>
+</p>
