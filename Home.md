@@ -101,3 +101,6 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Set up and configure OpenNMS
 > * Configure OpenNMS through the web GUI
 > * Set up alarms for when two hosts go down, and for when disk space usage is beyond a certain threshold
+
+
+Back to top
