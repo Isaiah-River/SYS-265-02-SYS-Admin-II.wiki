@@ -265,3 +265,8 @@ After successfully finishing capturing my deliverables, I ensured to capture sna
 > An object identifier is essentially a tag for a certain object. For example if you are trying to measure if a storage space on a remote device passes a threshold by using SNMP, you would need to set up a trap making use of the OID that refers to the storage space on that device.
 > 
 > Source - https://www.dpstele.com/snmp/what-does-oid-network-elements.php
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
