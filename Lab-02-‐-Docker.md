@@ -278,4 +278,9 @@ At this point I was ready to start capturing screenshots for my deliverables. [M
 > The `127.0.1.1` address is used for systems without a permanent IP address as a workaround for some software. This is because some software expect the system hostname to be resolvable to an IP address with a canonical fully qualified domain name. This does not always work as system hostnames and domain names are two different things, and therefore a loopback address of `127.0.1.1` stored in the `/etc/hosts `file is used to resolve the issue.
 > 
 > Source - https://unix.stackexchange.com/questions/731630/what-is-the-purpose-of-the-127-0-1-1-entry-in-etc-hosts
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
  
