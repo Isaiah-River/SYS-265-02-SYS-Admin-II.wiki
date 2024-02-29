@@ -1,7 +1,5 @@
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ddb5d0fe-b414-4d80-953e-dfcb0c3d08f7)
 
-
-
 # Navigation
 * [Course Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#course-overview)
     * [Course Description](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#course-description)
