@@ -202,3 +202,8 @@ https://drive.google.com/file/d/1lv6BveABlx99nJcQVp8EQCnetB6m3qya/view?usp=drive
 > A GPG key is essentially the software equivalent to a digital certificate. It provides authentication that the software you are downloading is in fact the untampered, actual product in which you are attempting to download. GPG keys make use of a system of both "public" and "private" keys for the encryption and signing of messages or data.
 > 
 > Source - https://www.privex.io/articles/what-is-gpg
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
