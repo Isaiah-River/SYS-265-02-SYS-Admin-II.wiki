@@ -103,6 +103,6 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Set up alarms for when two hosts go down, and for when disk space usage is beyond a certain threshold
 
 <p align="center";>
-<a href="#"><img alt="Back to top" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=for-the-badge&color=%23f22">
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555">
 </a>
 </p>
