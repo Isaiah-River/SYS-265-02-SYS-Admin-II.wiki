@@ -1,5 +1,5 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e9ee4ecc-8704-4b85-9266-a33a43ed8d02">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f51491-c12b-4164-89fb-c6a1ff4aa91f">
   <source media="(prefers-color-scheme: light)" srcset="
 https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f51491-c12b-4164-89fb-c6a1ff4aa91f">
   <img alt="Dark Theme." src="
