@@ -5,10 +5,14 @@
 * 
 ***
 
-# Part 01 - Configuring my new VMs
+### Part 01 - Wiring my new VMs
 
-In this weeks lab, `WEB01-isaiah`, `NMON01-isaiah`, and `DOCKER01-isaiah` have been removed. In their place are three new VMs, `CONTROLLER-isaiah`, `ANSIBLE01-isaiah`, and `ANSIBLE02-isaiah`. As per usual, my first step was to configure each of these VMs. I started by cabling them to the SYS265 vLAN.
+In this weeks lab, `WEB01-isaiah`, `NMON01-isaiah`, and `DOCKER01-isaiah` have been removed. In their place are three new VMs, `CONTROLLER-isaiah`, `ANSIBLE01-isaiah`, and `ANSIBLE02-isaiah`. As per usual, my first step was to configure each of these VMs. I started by cabling them to the SYS265 LAN. 
+I decided to step through the configuration for each computer one at a time. 
 
+### Part 02 - Configuring `CONTROLLER-isaiah`
+
+I started by configuring `CONTROLLER-isaiah`. My first move was to add a new user with the command `sudo useradd isaiah-adm`, and changed the password with `passwd isaiah-adm`. I then ran the command `usermod -aG sudo isaiah-adm` to add my newly created `isaiah-adm` account to the list of sudo users. I then exited and swapped to my new account. I then ran the command `sudo apt install network-manager` to install network manager.
 ***
 
 # Further Research
