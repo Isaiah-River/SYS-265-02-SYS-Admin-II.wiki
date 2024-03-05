@@ -12,8 +12,7 @@ After this I logged into each, and created a new local account, with a password.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/bfefab6d-af99-491a-89d1-3f37063b5588)
 
-
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/03341631-f13b-4d1c-879c-86a866a23dcc)
+After this I created three 
 
 <!-- Temporary
 ### Part 02 - Configuring `CONTROLLER-isaiah`
@@ -36,4 +35,6 @@ I then ran the command `sudo apt update` to update the apt installer, and then `
 
 # Further Research
 
-### Object 1
+### Fixing $SHELL issues.
+
+> I ran into an issue where my newly created accounts did not have their username, nor working directory listed in the terminal. In order to resolve this I copied the .bashrc file from `champuser`, and put it in `isaiah-adm`'s home directory. I did this by running the command `sudo cp /home/champuser/.bashrc /home/isaiah-adm/`. Logging into my `isaiah-adm` account I ran the command `echo $SHELL`. This showed that my shell was defaulted to "sh" instead of "bash". In order to fix this I ran the command `sudo vi /etc/passwd` and found my `isaiah-adm` account at the bottom of the file. Here I changed `/home/isaiah-adm:/bin/sh` to `/home/isaiah-adm:/bin/bash`. I saved and quit out of vi, and logged out and back into my account. This resolved my issue.
