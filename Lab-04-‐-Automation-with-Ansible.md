@@ -50,6 +50,21 @@ After this I remote connected into `ANSIBLE01-isaiah` and `ANSIBLE02-isaiah`, an
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/694e97f9-0c6f-4917-8d0c-553f5a7a65c6)
 
+### Part 05 - First Run
+
+With my SSH keys set up, I went on to set up my file structure to prepare for my first Ansible run. I started by navigating to my user's home directory as `deployer` on `CONTROLLER01-isaiah`. I then ran the following commands:
+
+    mkdir -p ansible/roles
+    cd ansible/
+    echo ansible01-isaiah >> inventory.txt
+    echo ansible02-isaiah >> inventory.txt
+    ansible all -m ping -i inventory.txt
+
+This creates a the directory _ansible_, and roles. I then move into the _ansible_ directory, and echoed _ansible01-isaiah_ and _ansible02-isaiah_ into a new file called _inventory.txt_. After this I use ansible to ping the hosts found in _inventory.txt_.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e0efe460-97dc-4611-bb6a-c04305c2cfb2)
+
+
 ### Part 0X - Deliverables
 
 Deliverable 01 -
