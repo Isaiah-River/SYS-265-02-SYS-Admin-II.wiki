@@ -12,7 +12,9 @@ After this I logged into each, and created a new local account, with a password.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d48d368d-66f2-43e3-a4e5-a8bd4ca222fb)
 
-After this I created three 
+After this I created an account on each of my VMs called `deployer`, setting the password to the same for each. 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/124b8807-b484-4cc9-9bf8-daa4dc40e0a4)
 
 <!-- Temporary
 ### Part 02 - Configuring `CONTROLLER-isaiah`
