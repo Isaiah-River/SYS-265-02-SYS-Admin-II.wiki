@@ -20,8 +20,11 @@ Navigating back to `CONTROLLER-isaiah`, I then ran the command `sudo su - deploy
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/b5b763c6-813a-4566-8af3-2f385bff377c)
 
-### 
+### Part 02 - Installing Ansible
 
+Now that I had my basic structure set up, I moved on to install Ansible. I started by running the command `sudo apt install ansible sshpass python3-paramiko` on `CONTROLLER-isaiah`. I then ran the command `ansible --version` to show a successful install, and then screenshotting it for my third deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9b954d46-b20b-469c-87bd-7a6b67c86ad9)
 
 ### Part 0X - Deliverables
 
@@ -30,6 +33,10 @@ Deliverable 01 -
 
 Deliverable 02 - 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5c8f558b-91b3-40f7-b780-a626d48ab5db)
+
+Deliverable 03 - 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5cb1a93d-074f-4ce8-9e8c-16c010d95d54)
+
 
 
 ***
