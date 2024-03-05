@@ -42,9 +42,13 @@ I then moved onto creating RSA keypairs. I started on `deployer` on `CONTROLLER-
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/dc7ae988-1544-4fd4-bc57-d3bc24a7ae99)
 
-I then copied my public key using the command `ssh-copy-id deployer@ANSIBLE01-isaiah`, repeating this for `ANSIBLE02`.
+I then copied my public key using the command `ssh-copy-id deployer@ANSIBLE01-isaiah`, repeating this for `ANSIBLE02-isaiah`.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e6a2ec1f-ee9b-4f91-abfe-7a8d41b197f0)
+
+After this I remote connected into `ANSIBLE01-isaiah` and `ANSIBLE02-isaiah`, and elevated myself to root in each. I took a screenshot of this for my fourth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/694e97f9-0c6f-4917-8d0c-553f5a7a65c6)
 
 ### Part 0X - Deliverables
 
@@ -57,7 +61,8 @@ Deliverable 02 -
 Deliverable 03 - 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5cb1a93d-074f-4ce8-9e8c-16c010d95d54)
 
-
+Deliverable 04 -
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/eaffc2a5-5a11-40fa-ae4c-e94beee3ab88)
 
 ***
 
