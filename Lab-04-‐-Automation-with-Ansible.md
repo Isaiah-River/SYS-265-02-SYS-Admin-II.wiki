@@ -64,6 +64,15 @@ This creates a the directory _ansible_, and roles. I then move into the _ansible
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e0efe460-97dc-4611-bb6a-c04305c2cfb2)
 
+### Part 06 - Creating a custom Ansible command
+
+For this next part I messed around with creating my own Ansible command. After some messing around I came up with the following command:
+
+    ansible all -m shell -a "echo 'I am'; whoami; echo 'curently on'; hostname; echo 'the time is'; date; echo ' '" -i inventory.txt
+
+This prints some text before running the `whoami`, `hostname`, and `date` commands. I took a screenshot of this and uploaded it for my fifth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a57e2ddb-257b-42f3-8d15-63e3003e7551)
 
 ### Part 0X - Deliverables
 
@@ -78,6 +87,8 @@ Deliverable 03 -
 
 Deliverable 04 -
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/eaffc2a5-5a11-40fa-ae4c-e94beee3ab88)
+
+Deliverable 05 -
 
 ***
 
