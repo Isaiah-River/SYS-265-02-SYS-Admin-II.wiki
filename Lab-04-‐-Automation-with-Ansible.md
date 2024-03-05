@@ -26,6 +26,14 @@ Now that I had my basic structure set up, I moved on to install Ansible. I start
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9b954d46-b20b-469c-87bd-7a6b67c86ad9)
 
+### Part 03 - Adjusting Sudoers to allow password-less sudo on `deployer`
+
+With Ansible installed, I adjusted the settings to allow `deployer` to elevate to super user status without a password. I did this by running the command `sudo vi /etc/sudoers.d/sys265`. Here I put in the following information:
+
+    deployer        ALL=(ALL)        NOPASSWD: ALL
+
+I saved and quit out of vi, and secure copied the file to `ANSIBLE01-isaiah` by running the command `scp /etc/sudoers.d/sys265 root@ansible01-isaiah:/etc/sudoers.d/sys265`. I repeated this for `ANSIBLE02-isaiah`
+
 ### Part 0X - Deliverables
 
 Deliverable 01 -
