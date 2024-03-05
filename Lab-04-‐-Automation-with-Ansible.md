@@ -10,7 +10,7 @@
 In this weeks lab, `WEB01-isaiah`, `NMON01-isaiah`, and `DOCKER01-isaiah` have been removed. In their place are three new VMs, `CONTROLLER-isaiah`, `ANSIBLE01-isaiah`, and `ANSIBLE02-isaiah`. As per usual, my first step was to configure each of these VMs. I started by cabling them to the SYS265 LAN. 
 After this I logged into each, and created a new local account, with a password. I then adjusted the network settings and joined each of them to the network. After configuring each, I ensured I was able to ping each of my Ansible VMs from controller, as well as champlain.edu. I screenshot this for my first deliverable. 
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/bfefab6d-af99-491a-89d1-3f37063b5588)
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/d48d368d-66f2-43e3-a4e5-a8bd4ca222fb)
 
 After this I created three 
 
@@ -38,3 +38,5 @@ I then ran the command `sudo apt update` to update the apt installer, and then `
 ### Fixing $SHELL issues.
 
 > I ran into an issue where my newly created accounts did not have their username, nor working directory listed in the terminal. In order to resolve this I copied the .bashrc file from `champuser`, and put it in `isaiah-adm`'s home directory. I did this by running the command `sudo cp /home/champuser/.bashrc /home/isaiah-adm/`. Logging into my `isaiah-adm` account I ran the command `echo $SHELL`. This showed that my shell was defaulted to "sh" instead of "bash". In order to fix this I ran the command `sudo vi /etc/passwd` and found my `isaiah-adm` account at the bottom of the file. Here I changed `/home/isaiah-adm:/bin/sh` to `/home/isaiah-adm:/bin/bash`. I saved and quit out of vi, and logged out and back into my account. This resolved my issue.
+
+
