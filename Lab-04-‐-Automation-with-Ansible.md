@@ -74,6 +74,16 @@ This prints some text before running the `whoami`, `hostname`, and `date` comman
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a57e2ddb-257b-42f3-8d15-63e3003e7551)
 
+### Part 07 - Updating inventory.txt
+
+I moved onto to familiarize myself with tags inside Ansible. I did this by editing _inventory.txt_ to include a tag as seen below:
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/a9cc0590-e4cf-4463-8a15-bdd8648b8c42)
+
+I then tried using an Ansible command to only run it against hosts with the matching tag by running the command `ansible webmin -m ping -i inventory.txt`:
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0e76deef-5c5c-4633-b4c7-468d38d52a5e)
+
 ### Part 0X - Deliverables
 
 Deliverable 01 -
