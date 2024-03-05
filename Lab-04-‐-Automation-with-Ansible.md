@@ -38,6 +38,13 @@ I saved and quit out of vi, and secure copied the file to `ANSIBLE01-isaiah` by 
 
 ### Part 04 - Creating RSA keypairs
 
+I then moved onto creating RSA keypairs. I started on `deployer` on `CONTROLLER-isaiah` where I then ran the command `ssh key-gen -t rsa -b 4096` to generate a key pair, ensuring to include a passphrase. I then ran the command `ssh-add -t 14400` to set my authentication time to 4 hours.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/dc7ae988-1544-4fd4-bc57-d3bc24a7ae99)
+
+I then copied my public key using the command `ssh-copy-id deployer@ANSIBLE01-isaiah`, repeating this for `ANSIBLE02`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e6a2ec1f-ee9b-4f91-abfe-7a8d41b197f0)
 
 ### Part 0X - Deliverables
 
