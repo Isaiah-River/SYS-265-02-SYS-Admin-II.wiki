@@ -34,6 +34,11 @@ With Ansible installed, I adjusted the settings to allow `deployer` to elevate t
 
 I saved and quit out of vi, and secure copied the file to `ANSIBLE01-isaiah` by running the command `scp /etc/sudoers.d/sys265 root@ansible01-isaiah:/etc/sudoers.d/sys265`. I repeated this for `ANSIBLE02-isaiah`
 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ca7e29e3-dcef-47ba-b033-a7e40a73739f)
+
+### Part 04 - Creating RSA keypairs
+
+
 ### Part 0X - Deliverables
 
 Deliverable 01 -
