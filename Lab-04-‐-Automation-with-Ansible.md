@@ -117,6 +117,20 @@ Deliverable 06 -
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/22dcc5d0-a558-43ba-ae0d-f3c7750e4bd0)
 
+Deliverable 07 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/43185f0b-0fc6-4a01-8aac-0a2b87291c23)
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/48f93fb1-c678-4249-bdfd-5f4bac9b7e49)
+
+Deliverable 08 - 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cdde57f7-059e-41e4-ba0b-52afe058d0a8)
+
+Deliverable 09 - 
+
+
+
 ***
 
 # Further Research
