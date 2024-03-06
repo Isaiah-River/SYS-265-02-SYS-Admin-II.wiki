@@ -84,7 +84,15 @@ I then tried using an Ansible command to only run it against hosts with the matc
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/0e76deef-5c5c-4633-b4c7-468d38d52a5e)
 
-### Part 08 - 
+### Part 08 - WebMin playbook installation
+
+I moved onto installing an Ansible Playbook. I installed Webmin with the command ansible-galaxy install semuadmin.webmin -p roles/
+
+### Part 09 Connecting to WebMin -
+
+### Part 10 - Installing my own playbook
+
+### Part 11 
 
 ### Part 0X - Deliverables
 
@@ -101,6 +109,13 @@ Deliverable 04 -
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/eaffc2a5-5a11-40fa-ae4c-e94beee3ab88)
 
 Deliverable 05 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/bff0c53d-2179-4fa6-b52d-b4f9e19c8ff6)
+
+
+Deliverable 06 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/22dcc5d0-a558-43ba-ae0d-f3c7750e4bd0)
 
 ***
 
