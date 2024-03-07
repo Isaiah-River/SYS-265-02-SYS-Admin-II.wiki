@@ -86,6 +86,18 @@ This course focuses on the tasks and issues involved in the administration of di
 >     * Changes the permissions of the .ssh folder and public key.
 >     * Disables the ability to login through the root account.
 
+### [• Lab 04 ‐ Automation with Ansible](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible)
+> In this lab I worked with Ansible to automate several tasks within my VM environment. Three new VMs were introduced to my VM environment, CONTROLLER-isaiah, ANSIBLE01-isaiah, and ANSIBLE02-isaiah. This lab involved setting these up, as well as working with Ansible, Ansible Galaxy, and Chocolatey to conduct various tasks within the VM enivronment.
+>
+> Objectives included in this lab:
+> * Configure CONTROLLER-isaiah, ANSIBLE01-isaiah, and ANSIBLE02-isaiah
+> * Set up RSA key-pairs among CONTROLLER-isaiah and the two Ansible VMs
+> * Familiarize myself with working with Ansible
+> * Creating an Ansible script
+> * Installing and connecting to Webmin
+> * Automating an Apache installation
+> * Automating with Ansible in a Windows environment
+
 ## Solo Projects
 
 ### [• Solo Project 01 - OwnCloud Docker Project](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Solo-Project-01-%E2%80%90-OwnCloud-Docker-Project)
