@@ -88,11 +88,13 @@ I then tried using an Ansible command to only run it against hosts with the matc
 
 I moved onto installing an Ansible Playbook. I installed Webmin with the command ansible-galaxy install semuadmin.webmin -p roles/
 
-### Part 09 Connecting to WebMin -
+### Part 09 - Installing my own playbook
 
-### Part 10 - Installing my own playbook
+### Part 10 - Windows Automation
 
-### Part 11 
+### Part 11 - SSH into `MGMT01-isaiah`
+
+### Part 12 - Software deployment using win_chocolatey
 
 ### Part 0X - Deliverables
 
@@ -128,6 +130,23 @@ Deliverable 08 -
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cdde57f7-059e-41e4-ba0b-52afe058d0a8)
 
 Deliverable 09 - 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/dbc7fa9b-43e3-489a-b99a-87c694af1c61)
+
+Deliverable 10 - 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c9dc05a9-c6fd-4bb5-8539-9ab1ee4d8b56)
+
+Deliverable 11 - 
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5f4c1f70-813c-41d1-aa23-28ccf8301bb0)
+
+Deliverable 12 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4d6dfead-d523-4ddb-b865-ba198d1d9179)
+
+Deliverable 13 - 
+
 
 
 
