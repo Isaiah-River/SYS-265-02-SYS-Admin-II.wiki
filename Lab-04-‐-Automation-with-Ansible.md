@@ -147,8 +147,7 @@ Deliverable 12 -
 
 Deliverable 13 - 
 
-
-
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e2f52d87-ab5e-452b-a76b-4c70b2fbd445)
 
 ***
 
