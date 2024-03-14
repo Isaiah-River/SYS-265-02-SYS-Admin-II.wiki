@@ -32,6 +32,8 @@ After this I took a screenshot of each command and their output for my first del
 
 ### Part 02 - Deploying Software via GPO
 
+I moved onto deploying software through Group Policy Objects. I started by downloading the installer for Putty via MGMT01-isaiah. After this I opened up Server Manager, and navigated to "Add roles and features". I then ensured that under server roles I had enabled File Server and File Server Resource Manager under File and Storage Services > File and iSCSI Services. After an install, I opened up PowerShell and ran the command `netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes` to allow file shares through the firewall. File and Storage Services, and then to Shares. Here I created a new share named "Software" for MGMT01-isaiah, and after creating the share I moved the .msi file for Putty inside of the share.
+
 ### Part 0X - Deliverables
 
 Deliverable 01 -
@@ -42,5 +44,10 @@ Deliverable 01 -
 ***
 
 # Further Research
+
+
+Unable to create a share on MGMT01-isaiah.
+
+Run the command Install-WindowsFeature File-Services to install the service.
 
 ### Object 1
