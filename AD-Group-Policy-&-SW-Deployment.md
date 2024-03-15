@@ -30,12 +30,23 @@ After this I took a screenshot of each command and their output for my first del
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8930cc5d-5a73-4774-bc2d-1bc38966960a)
 
 
-### Part 02 - Deploying Software via GPO
+### Part 02 - Preparing to deploy software via GPO
 
-I moved onto deploying software through Group Policy Objects. I started by downloading the installer for Putty via `MGMT01-isaiah`. After this I opened up Server Manager, and navigated to "Add roles and features". I then ensured that under server roles I had enabled File Server and File Server Resource Manager under File and Storage Services > File and iSCSI Services. After an install, I opened up PowerShell and ran the command `netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes` to allow file shares through the firewall. Going back into Server Manager, I navigated to File and Storage Services, and then to Shares. Here I created a new share named "Software" for `MGMT01-isaiah`, and after creating the share I moved the .msi file for Putty inside of the share. I then logged into my `isaiah.river` account on `WKS01-isaiah`. I then navigated to my file share, booted up up command prompt, and ran the commands `hostname` and `whoami`. I took a screenshot for my second deliverable.
+I moved onto deploying software through Group Policy Objects, but before I had to set up a share for doing so. I started by downloading the installer for Putty via `MGMT01-isaiah`. After this I opened up Server Manager, and navigated to "Add roles and features". I then ensured that under server roles I had enabled File Server and File Server Resource Manager under File and Storage Services > File and iSCSI Services. After an install, I opened up PowerShell and ran the command `netsh advfirewall firewall set rule group=”Remote File Server Resource Manager Management” new enable=yes` to allow file shares through the firewall. Going back into Server Manager, I navigated to File and Storage Services, and then to Shares. Here I created a new share named "Software" for `MGMT01-isaiah`, and after creating the share I moved the .msi file for Putty inside of the share. I then logged into my `isaiah.river` account on `WKS01-isaiah`. I then navigated to my file share, booted up up command prompt, and ran the commands `hostname` and `whoami`. I took a screenshot for my second deliverable.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/3dd2e196-2fb3-4d31-a375-e897a6c99890)
 
+### Part 03 - Deploying Software via GPO
+
+I began this part by first starting up  Group Policy Management on MGMT01-isaiah. I then navigated under Forest _isaiah.local > Domains > isaiah.local > Software Deploy_, and right clicking Software Deploy, I selected "Create a GPO in this domain and link it here", naming it "Deploy SW".
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/45eeb1c5-af87-481c-ad94-356bfb71cb58)
+
+After this I edited the newly created GPO by right clicking it, and selecting "Edit". I navigated to _Computer Configuration > Policies > Software Settings > Software Installation_, and created a new package linked to the Putty .msi file located within my share.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7bdaf799-6aef-4261-affb-7bba01f0bfe5)
+
+I then went to `WKS01-isaiah`, and opened up command prompt. Here I ran the command `gpupdate /force` to force an update of the GPOs on the system. After selecting "Yes" to a restart, I had Putty installed on `WKS01-isaiah`.
 
 ### Part 0X - Deliverables
 
