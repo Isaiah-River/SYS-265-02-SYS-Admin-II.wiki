@@ -8,7 +8,17 @@
 ░░░███████░░░░░░░██░░░░░░███████░░░░░░░░░░░░████████░░░░██████░░░░████████░░░░
 ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
 
-
+# Navigation
+* [Main Lab]()
+    * [Overview]()
+    * [Objectives]()
+    * [Completing the Lab]()
+        * [Part 01 - ]()
+        * [Part 02 - ]()
+        * [Part 03 - ]()
+        * [Part 0X - Deliverables]()
+* [Further Research]()
+    *[Object one]()
 
 * [Main Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-01-%E2%80%90-Network-Management#main-lab)
     * [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-01-%E2%80%90-Network-Management#overview)
