@@ -103,7 +103,7 @@ I moved onto installing an Ansible Playbook. I installed Webmin with the command
 
 ### Part 12 - Software deployment using win_chocolatey
 
-### Part 0X - Deliverables
+### Part 03 - Deliverables
 
 Deliverable 01 -
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea289853-df4b-4f51-a3c2-dcdffdd12bc1)
