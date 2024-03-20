@@ -56,7 +56,7 @@ I then went to `WKS01-isaiah`, and opened up command prompt. Here I ran the comm
 
 ### Part 0X - Deliverables
 
-Deliverable 01 -
+**Deliverable 01 - Screenshot showing only your Powershell commands & output on AD01 via MGMT01.**
 > This screenshot shows me first running the command:
 > 
 > `New-ADOrganizationalUnit -Name "Software Deploy" -Path "DC=isaiah,DC=local"`
