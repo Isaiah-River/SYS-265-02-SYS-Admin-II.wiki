@@ -1,8 +1,14 @@
 # Main Lab
 ### Overview
 
+In this lab I worked to familiarize myself with how to deploy software through group policies. 
+
 **Objectives**
-* 
+* Set up a share on `MGMT01-isaiah` to deploy software
+* Editing OUs through PowerShell
+* Set up a group policy for deploying software
+* Use PowerShell to filter through event logs
+
 ***
 
 ### Part 01 - Prepare an OU, user & workstation
@@ -51,17 +57,26 @@ I then went to `WKS01-isaiah`, and opened up command prompt. Here I ran the comm
 ### Part 0X - Deliverables
 
 Deliverable 01 -
-
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/964793e5-da17-4e42-9cd1-7fa3e307c0ab)
+> This screenshot shows me first running the command:
+> 
+> `New-ADOrganizationalUnit -Name "Software Deploy" -Path "DC=isaiah,DC=local"`
+> 
+> to create a new OU named Software Deploy within isaiah.local. I then move the computer object WKS01-isaiah, and the user object Isaiah River out of Test OU and  into the new Software Deploy OU with the commands:
+> 
+> `Move-ADObject -Identity "CN=WKS01-isaiah,OU=Test OU,DC=isaiah,DC=local" -TargetPath "OU=Software Deploy,DC=isaiah,DC=local"`
+> 
+> `Move-ADObject -Identity "CN=Isaiah River,OU=Test OU,DC=isaiah,DC=local" -TargetPath "OU=Software Deploy,DC=isaiah,DC=local"`
+> 
+> At the end I delete Test OU by first getting the OU with a Get-ADOrganizationalUnit command. I then pipe on a Set-ADObject command that disables the protection from deletion, and finally piping on a Remove-ADOrganizationalUnit which actually deletes the OU itself:
+> 
+> `Get-ADOrganizationalUnit -identity "OU=Test OU,DC=isaiah,DC=local" | Set-ADObject -ProtectedFromAccidentalDeletion:$false -PassThru | Remove-ADOrganizationalUnit -Confirm:$false`
+> 
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/964793e5-da17-4e42-9cd1-7fa3e307c0ab)
 
 
 ***
 
 # Further Research
-
-
-Unable to create a share on MGMT01-isaiah.
-
-Run the command Install-WindowsFeature File-Services to install the service.
 
 ### Object 1
