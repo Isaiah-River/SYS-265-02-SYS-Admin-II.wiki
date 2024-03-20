@@ -1,7 +1,7 @@
 # Navigation
 * [Main Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#main-lab)
     * [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#overview)
-    * [Objectives]()
+    * [Objectives](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#objectives)
     * [Completing the Lab]()
         * [Part 01 - ]()
         * [Part 02 - ]()
@@ -23,6 +23,10 @@ In this lab I worked with Ansible to automate several tasks within my VM environ
 * Installing and connecting to Webmin 
 * Automating an Apache installation
 * Automating with Ansible in a Windows environment
+
+***
+
+## Completing the Lab
 
 ### Part 01 - Wiring and configuring my new VMs
 
