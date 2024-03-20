@@ -17,7 +17,7 @@
         * [Part 12 - Software deployment using win_chocolatey](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#part-12---software-deployment-using-win_chocolatey)
         * [Part 13 - Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#part-13---deliverables)
 * [Further Research](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#further-research)
-    *[Fixing $SHELL issues](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#fixing-shell-issues)
+    * [Fixing $SHELL issues](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#fixing-shell-issues)
 
 # Main Lab
 ## Overview
