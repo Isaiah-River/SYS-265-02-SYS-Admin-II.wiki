@@ -11,11 +11,11 @@
     *[Object one]()
 
 # Main Lab
-### Overview
+## Overview
 
 In this lab I worked with Ansible to automate several tasks within my VM environment. Three new VMs were introduced to my VM environment, `CONTROLLER-isaiah`, `ANSIBLE01-isaiah`, and `ANSIBLE02-isaiah`. This lab involved setting these up, as well as working with Ansible, Ansible Galaxy, and Chocolatey to conduct various tasks within the VM enivronment. 
 
-**Objectives**
+## Objectives
 * Configure `CONTROLLER-isaiah`, `ANSIBLE01-isaiah`, and `ANSIBLE02-isaiah`
 * Set up RSA key-pairs among `CONTROLLER-isaiah` and the two Ansible VMs
 * Familiarize  myself with working with Ansible
