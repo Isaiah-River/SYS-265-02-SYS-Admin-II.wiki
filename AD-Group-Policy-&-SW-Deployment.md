@@ -54,7 +54,7 @@ After this I edited the newly created GPO by right clicking it, and selecting "E
 
 I then went to `WKS01-isaiah`, and opened up command prompt. Here I ran the command `gpupdate /force` to force an update of the GPOs on the system. After selecting "Yes" to a restart, I had Putty installed on `WKS01-isaiah`.
 
-### Part 0X - Deliverables
+### Part 04 - Deliverables
 
 **Deliverable 01 - Screenshot showing only your Powershell commands & output on AD01 via MGMT01.**
 > This screenshot shows me first running the command:
@@ -74,6 +74,18 @@ I then went to `WKS01-isaiah`, and opened up command prompt. Here I ran the comm
 > 
 > ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/964793e5-da17-4e42-9cd1-7fa3e307c0ab)
 
+**Deliverable 02 - Screenshot showing WKS01 under regular named account, doing a quick test of the new Share on MGMT under your regular named account on WKS01 displaying regular account, hostname & share with Putty’s .msi in it.**
+
+> This screenshot shows me logged into my isaiah.river domain account on WKS01-isaiah, where I am accessing the share I set up on MGMT01-isaiah, which includes the .msi installer for PuTTY.
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c370bee5-c854-4399-823d-f1cbb78d2776)
+
+**Deliverable 03 - One screenshot of Event Viewer using the GUI displaying the only single System information event log from the source Application Management Group Policy which validates the successful install of PuTTY from the policy Deploy on WKS01, and another similar screenshot pulling the log through PowerShell.**
+
+> The first screenshot shows me accessing the event log showing the successful installation of PuTTY from the Deploy Software policy on WKS01-isaiah. The second screenshot shows me running a PowerShell script which pulls the system event logs, and pulls the ones that include “The install of application PuTTY release 0.80”, I then sorted and selected the first one as I had several of the same install logs as I thought the event were not being generated (I actually was just looking in the wrong place for them).
+
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/2dafd1b4-1148-4a31-b135-8cd5ac2af7b5)
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5dae6b4d-0358-4fc6-bdd7-250648f59341)
 
 ***
 
