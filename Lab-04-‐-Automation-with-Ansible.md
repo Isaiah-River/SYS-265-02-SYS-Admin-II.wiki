@@ -105,56 +105,85 @@ I moved onto installing an Ansible Playbook. I installed Webmin with the command
 
 ### Part 13 - Deliverables
 
-Deliverable 01 -
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea289853-df4b-4f51-a3c2-dcdffdd12bc1)
+**Deliverable 01 - A screenshot showing an SSH session from mgmt01 to controller and within that session a DNS lookup for controller against ad01, pinging ansible1, ansible2 and champlain.edu**
 
-Deliverable 02 - 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5c8f558b-91b3-40f7-b780-a626d48ab5db)
+> This screenshot shows my successfully set up infrastructure, where I am remotely connected into my new account on controller-isaiah, and I am able to use nslookup to retrieve the DNS records for controller-isaiah and ad01-isaiah. I then successfully ping ansible01-isaiah, ansible02-isaiah, and champlain.edu.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea289853-df4b-4f51-a3c2-dcdffdd12bc1)
 
-Deliverable 03 - 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5cb1a93d-074f-4ce8-9e8c-16c010d95d54)
+**Deliverable 02 - Within your ssh login as a named sudo user, use sudo su - deployer to switch to the deployer user. **
 
-Deliverable 04 -
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/eaffc2a5-5a11-40fa-ae4c-e94beee3ab88)
+> This screenshot shows me within my sudoer account isaiah-adm, where I swap to my newly created deployer account. 
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5c8f558b-91b3-40f7-b780-a626d48ab5db)
 
-Deliverable 05 -
+**Deliverable 03 -  Provide a screenshot indicating a successful Ansible installation.**
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/bff0c53d-2179-4fa6-b52d-b4f9e19c8ff6)
+> This screenshot shows me running the command ansible --version after installing ansible on controller-isaiah.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5cb1a93d-074f-4ce8-9e8c-16c010d95d54)
 
+**Deliverable 04 - Demonstrate passwordless ssh with rsa authentication to both ansible1 and ansible2 from the controller.  Provide a screenshot that shows passwordless authentication and then passwordless elevation to root on each system.**
 
-Deliverable 06 -
+> This screenshot shows my ability to remotely connect into ansible01-isaiah and ansible02-isaiah and elevate to a super user without a password.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/eaffc2a5-5a11-40fa-ae4c-e94beee3ab88)
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/22dcc5d0-a558-43ba-ae0d-f3c7750e4bd0)
+**Deliverable 05 - Provide a screenshot of one of your executed commands (not id).**
 
-Deliverable 07 -
+> This screenshot shows me running my custom Ansible script running on all the hosts. My script runs some basic echo commands before the commands whoami, hostname, and date.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/bff0c53d-2179-4fa6-b52d-b4f9e19c8ff6)
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/43185f0b-0fc6-4a01-8aac-0a2b87291c23)
+**Deliverable 06 - Provide a screenshot that shows some aspect of Webmin's logged-in interface.**
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/48f93fb1-c678-4249-bdfd-5f4bac9b7e49)
+> This screenshot shows me connecting through port 10000 to my dashboard for Webmin from MGMT01-isaiah, which is being hosted on ansible02-isaiah.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/22dcc5d0-a558-43ba-ae0d-f3c7750e4bd0)
 
-Deliverable 08 - 
+**Deliverable 07 - Deploy a different role to ansible1.  Provide a screenshot of your successful playbook execution.**
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cdde57f7-059e-41e4-ba0b-52afe058d0a8)
+> These screenshots show a successful run of my custom playbook which installs Apache on ansible01. It installs and configures the various requirements to get it running. After this I had to open up port 8080 on my firewall so I could connect through MGMT01-isaiah.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/43185f0b-0fc6-4a01-8aac-0a2b87291c23)
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/48f93fb1-c678-4249-bdfd-5f4bac9b7e49)
 
-Deliverable 09 - 
+**Deliverable 08 - Provide a screenshot of your new service functionality from a remote client perspective.**
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/dbc7fa9b-43e3-489a-b99a-87c694af1c61)
+> This screenshot shows me connecting to my Apache server on Ansible01-isaiah after installing it through my Ansible playbook. I launched a web browser from mgmt01-isaiah and connected to ansible01-isaiah:8080, which shows the default Apache webpage. 
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cdde57f7-059e-41e4-ba0b-52afe058d0a8)
 
-Deliverable 10 - 
+**Deliverable 09 - Provide a screenshot that shows a successful ssh login to a powershell prompt from controller to mgmt01.**
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c9dc05a9-c6fd-4bb5-8539-9ab1ee4d8b56)
+> These screenshots show a successful ssh into my domain account on mgmt01-isaiah from controller-isaiah. I then am brought into a Powershell window after adjusting the ssh shell default.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/dbc7fa9b-43e3-489a-b99a-87c694af1c61)
 
-Deliverable 11 - 
+**Deliverable 10 - Provide a screenshot that shows a successful win_ping from controller to mgmt01.**
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5f4c1f70-813c-41d1-aa23-28ccf8301bb0)
+> This screenshot shows me running a successful Ansible ping command to my Windows hosts (mgmt01-isaiah), providing the flags to provide a username and password.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/c9dc05a9-c6fd-4bb5-8539-9ab1ee4d8b56)
 
-Deliverable 12 -
+**Deliverable 11 - Rerun the playbook with successful pings on wks1 and mgmt1.**
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4d6dfead-d523-4ddb-b865-ba198d1d9179)
+> This screenshot shows me running a similar command as the one above, but this time adjusting my hosts to include wks01-isaiah. I had to create a config file that disables the check for host keys in order to be able to ping wks01-isaiah.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5f4c1f70-813c-41d1-aa23-28ccf8301bb0)
 
-Deliverable 13 - 
+**Deliverable 12 - Provide a screenshot showing the successful playbook run and software Installation**
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e2f52d87-ab5e-452b-a76b-4c70b2fbd445)
+> This screenshot shows me running my windows_software.yml playbook which installs Firefox and 7zip through win_chocolatey. 
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/4d6dfead-d523-4ddb-b865-ba198d1d9179)
+
+**Deliverable 13 - Provide a screenshot from an ssh session to mgmt01 that displays installed packages similar to the one below, notepad++ should be there.**
+
+> This screenshot shows notepad++ installed after updating and re-running my windows_software.yml playbook to install it. I run the command C:\ProgramData\chocolatey\bin\choco.exe list to list all the programs installed through Chocolatey.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/e2f52d87-ab5e-452b-a76b-4c70b2fbd445)
 
 ***
 
