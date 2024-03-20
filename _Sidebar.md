@@ -15,8 +15,8 @@
     * [Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#part-13---deliverables)
     * [Further Research](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-03-%E2%80%90-Git-&-Linux-SSH-Script#further-research)
 * [Lab 04 - Automation with Ansible](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible)
-    * Deliverables
-    * Further Research
+    * [Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#part-13---deliverables)
+    * [Further Research](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-04-%E2%80%90-Automation-with-Ansible#further-research)
 * [Lab 05 - AD Group Policy & Software Deployment](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-05-%E2%80%90-AD-Group-Policy-&-Software-Deployment)
     * [Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-05-%E2%80%90-AD-Group-Policy-&-Software-Deployment#part-04---deliverables)
     * [Further Research](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-05-%E2%80%90-AD-Group-Policy-&-Software-Deployment#further-research)
