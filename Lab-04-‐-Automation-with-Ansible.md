@@ -111,7 +111,7 @@ I moved onto installing an Ansible Playbook. I installed Webmin with the command
 > 
 > ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/ea289853-df4b-4f51-a3c2-dcdffdd12bc1)
 
-**Deliverable 02 - Within your ssh login as a named sudo user, use sudo su - deployer to switch to the deployer user. **
+**Deliverable 02 - Within your ssh login as a named sudo user, use sudo su - deployer to switch to the deployer user.**
 
 > This screenshot shows me within my sudoer account isaiah-adm, where I swap to my newly created deployer account. 
 > 
