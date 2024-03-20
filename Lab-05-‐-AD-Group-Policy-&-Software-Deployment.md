@@ -1,7 +1,7 @@
 # Main Lab
 ### Overview
 
-In this lab I worked to familiarize myself with how to deploy software through group policies. 
+In this short lab I worked to familiarize myself with how to deploy software through group policies. 
 
 **Objectives**
 * Set up a share on `MGMT01-isaiah` to deploy software
