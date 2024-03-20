@@ -99,6 +99,15 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Automating an Apache installation
 > * Automating with Ansible in a Windows environment
 
+### [• Lab 05 ‐ AD Group Policy & Software Deployment](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-05-%E2%80%90-AD-Group-Policy-&-Software-Deployment)
+> In this short lab I worked to familiarize myself with how to deploy software through group policies.
+> 
+> Objectives included in this lab:
+> * Set up a share on MGMT01-isaiah to deploy software
+> * Editing OUs through PowerShell
+> * Set up a group policy for deploying software
+> * Use PowerShell to filter through event logs
+
 ## Solo Projects
 
 ### [• Solo Project 01 - OwnCloud Docker Project](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Solo-Project-01-%E2%80%90-OwnCloud-Docker-Project)
