@@ -1,15 +1,16 @@
 # Main Lab
-### Overview
+## Overview
 
 In this short lab I worked to familiarize myself with how to deploy software through group policies. 
 
-### Objectives
+## Objectives
 * Set up a share on `MGMT01-isaiah` to deploy software
 * Editing OUs through PowerShell
 * Set up a group policy for deploying software
 * Use PowerShell to filter through event logs
 
 ***
+## Completing the Lab
 
 ### Part 01 - Prepare an OU, user & workstation
 
