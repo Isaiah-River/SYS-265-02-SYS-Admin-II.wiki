@@ -26,7 +26,10 @@
 ***
 
 ## Completing the lab
-### Part 01 - 
+### Part 01 - Configuring `DFS01-isaiah` & `DFS02-isaiah`
+
+To start the lab, we had two new computers introduced into our environment. As per usual I had to configure them for use. I began by cabling each of them. After booting up each of them, I was prompted to change the password for the default local administrator account.
+
 ### Part 02 - 
 ### Part 03 - 
 ### Part 04 - 
