@@ -56,12 +56,17 @@ The _dir_ commands ensure that the shares are reachable, the _echo_ commands cre
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f154bba2-1e4a-449e-a0a5-9eb7d8a1ac40)
 
+### Part 02 - Install DFS
 
-### Part 02 - 
+With my prerequisites completed, I went on to install DFS Management Tools feature as a Remote Server Admin tool for file services on `MGMT01-isaiah`. 
 
-### Part 03 - 
+### Part 03 - Configure DFS Namespace
 
-### Part 04 - 
+### Part 04 - Creating a folder in the DFS Namespace
+
+### Part 05 -
+
+### Part 06  -
 
 ### Part XX - Deliverables
 
