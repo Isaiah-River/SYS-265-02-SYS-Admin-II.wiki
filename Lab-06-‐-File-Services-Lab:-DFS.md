@@ -40,6 +40,23 @@ After an installation, I went back to _Server Manager_ and navigated to _Server 
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/9858f09c-d6ff-4e6f-ad12-d59a73014d3c)
 
+With my new shares created I logged into _isaiah.river-adm_ on `WKS01-isaiah`, and I tested access to my shares through the following commands:
+
+    dir \\dfs01-isaiah\dfs01\
+    echo "TestFile DFS01" > \\dfs01-isaiah\dfs01\dfs01.txt
+    dir \\dfs02-isaiah\dfs02\
+    echo "TestFile DFS02" > \\dfs02-isaiah\dfs02\dfs02.txt
+    cat \\dfs01-isaiah\dfs01\dfs01.txt
+    cat \\dfs02-isaiah\dfs02\dfs02.txt
+    hostname
+    pwd
+    whoami
+
+The _dir_ commands ensure that the shares are reachable, the _echo_ commands create a new file within each of the shares, the _cat_ commands reads the file that I created, and the _hostname_, _pwd_, and _whoami_ commands are used to validate that I am on the right VM, and the right account. I took a screenshot of this for my first deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f154bba2-1e4a-449e-a0a5-9eb7d8a1ac40)
+
+
 ### Part 02 - 
 
 ### Part 03 - 
@@ -47,3 +64,7 @@ After an installation, I went back to _Server Manager_ and navigated to _Server 
 ### Part 04 - 
 
 ### Part XX - Deliverables
+
+Deliverable 01 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f154bba2-1e4a-449e-a0a5-9eb7d8a1ac40)
