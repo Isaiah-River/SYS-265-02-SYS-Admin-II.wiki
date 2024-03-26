@@ -90,7 +90,18 @@ When prompted, I picked _yes_ to create a replication group to sync the folder t
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/b1249f06-c95f-4ba6-ab64-6657559fa5f9)
 
-    
+I then created the file dfs-share1.txt on \\isaiah.local\dfs share\SYS265, and listed the share locations with the commands:
+
+    echo "DFSSHARE FILE" >> \\isaiah.local\dfsshare\SYS265\dfs-share01.txt
+    ls \\isaiah.local\dfsshare\SYS265
+    ls \\dfs01-isaiah\dfs01
+    ls \\dfs02-isaiah\dfs02
+
+I took a screenshot of this and submitted for my third deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cd8ef740-3611-49b5-a0a1-cff50c088b6f)
+
+
 
 ### Part 05 -
 
@@ -101,3 +112,12 @@ When prompted, I picked _yes_ to create a replication group to sync the folder t
 Deliverable 01 -
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f154bba2-1e4a-449e-a0a5-9eb7d8a1ac40)
+
+Deliverable 02 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/810840bd-0016-4e78-8210-d9cd2738bc52)
+
+Deliverable 03 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/516b5660-6cd4-437a-93bf-06ced48f3626)
+
