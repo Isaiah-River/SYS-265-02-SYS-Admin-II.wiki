@@ -10,7 +10,7 @@
         * [Part 04 - Creating a folder in the DFS Namespace](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-04---creating-a-folder-in-the-dfs-namespace)
         * [Part 05 - Breaking stuff](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-05---breaking-stuff)
         * [Part 06 - Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-06----deliverables)
-* Further research
+* [Further research](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#further-research)
     * Object 1
     * Object 2
 
