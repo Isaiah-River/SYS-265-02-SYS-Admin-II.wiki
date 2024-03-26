@@ -58,11 +58,39 @@ The _dir_ commands ensure that the shares are reachable, the _echo_ commands cre
 
 ### Part 02 - Install DFS
 
-With my prerequisites completed, I went on to install DFS Management Tools feature as a Remote Server Admin tool for file services on `MGMT01-isaiah`. 
+With my prerequisites completed, I went on to install DFS Management Tools feature as a Remote Server Admin tool for file services on `MGMT01-isaiah`. I did this by running an elevated PowerShell window, and running the command `Install-WindowsFeature "RSAT-DFS-Mgmt-Con"`. I then ran added the DFS Namespace and DFS Replication roles for file and storage services on `MGMT01-isaiah` through server manager.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cdf83c1c-6f3d-4409-91aa-1f574258e935)
+
+I then added added the DFS replication role on `DFS01-isaiah` & `DFS02-isaiah`. After this I opened the DFS Management Console under file & storage services on `MGMT01-isaiah`. I then opened the DFS Management Console under file & storage services on `MGMT01-isaiah`.
 
 ### Part 03 - Configure DFS Namespace
 
+Within DFS Management Console I created a new DFS Namespace on `MGMT01-isaiah`. Here I set the namespace server to `MGMT01-isaiah`, a name of _dfsshare_, and adjusting the share permissions to allow all users to read and write.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/222f9c7a-1364-4514-9782-292e7248a515)
+
+After this I took a screenshot of my DFS namespace for my second deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/810840bd-0016-4e78-8210-d9cd2738bc52)
+
 ### Part 04 - Creating a folder in the DFS Namespace
+
+I then went on and created a new folder within my newly created DFS namespace. Here I set the name to _SYS265_, and addded Folder Targets from `DFS01-isaiah` & `DFS02-isaiah`.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/17ec52eb-12b6-46d0-9d87-26752d2eb444)
+
+When prompted, I picked _yes_ to create a replication group to sync the folder targets. I ensured that `DFS01-isaiah` & `DFS02-isaiah` were in the DFS Replication Group. I then set the primary member to `DFS01-isaiah`, and ensured the topology was a full mesh. After confirming I tested access and my setup using the the following commands:
+
+    whoami
+    hostname
+    ls \\isaiah.local\dfsshare\SYS265
+    ls \\dfs01-isaiah\dfs01
+    ls \\dfs02-isaiah\dfs02
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/b1249f06-c95f-4ba6-ab64-6657559fa5f9)
+
+    
 
 ### Part 05 -
 
