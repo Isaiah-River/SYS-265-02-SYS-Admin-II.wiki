@@ -113,9 +113,19 @@ This showed that while I could access _\\isaiah.local\dfsshare\SYS265_ and _\\df
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/38ebc2d8-dd9c-419f-9392-cbd131c5c4c6)
 
-### Part 06  -
+After this I ran another test to create a file on `DFS02-isaiah` while `DFS01-isaiah` is still down, list it from both _\\isaiah.local\dfsshare\SYS265_ and _\\dfs02-isaiah\dfs02_, and then reconnect `DFS01-isaiah`, and list it to show it replicating the new file. I did this with the following commands:
 
-### Part XX - Deliverables
+    echo "DFS test 02 on DFS02" >> \\dfs02-isaiah\dfs02\dfs02-test02.txt
+    ls \\dfs02-isaiah\dfs02
+    ls \\isaiah.local\dfsshare\sys265
+    echo "Reconnect DFS01-isaiah and hangout for a minute...
+    ls \\dfs01-isaiah\dfs01
+
+I took a screenshot and submitted it for my sixth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/863b980a-aba8-4180-8a49-5b1f59d8c7b9)
+
+### Part 06  - Deliverables
 
 Deliverable 01 -
 
@@ -128,4 +138,14 @@ Deliverable 02 -
 Deliverable 03 -
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/516b5660-6cd4-437a-93bf-06ced48f3626)
+
+Deliverable 04 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/38ebc2d8-dd9c-419f-9392-cbd131c5c4c6)
+
+Deliverable 05 -
+
+Deliverable 06 -
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/38ebc2d8-dd9c-419f-9392-cbd131c5c4c6)
 
