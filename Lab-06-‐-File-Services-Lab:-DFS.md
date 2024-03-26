@@ -1,14 +1,15 @@
 # Navigation
 
-* Main Lab
-    * Overview
-    * Objectives
-    * Completing the lab
-        * Part 01 -
-        * Part 02 -
-        * Part 03 -
-        * Part 04 -
-        * Part XX - Deliverables
+* [Main Lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#main-lab)
+    * [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#overview)
+    * [Objectives](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#objectives)
+    * [Completing the lab](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#completing-the-lab)
+        * [Part 01 - Configuring DFS01-isaiah & DFS02-isaiah](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-01---configuring-dfs01-isaiah--dfs02-isaiah)
+        * [Part 02 - Install DFS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-02---install-dfs)
+        * [Part 03 - Configure DFS Namespace](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-03---configure-dfs-namespace)
+        * [Part 04 - Creating a folder in the DFS Namespace](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-04---creating-a-folder-in-the-dfs-namespace)
+        * [Part 05 - Breaking stuff](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-05---breaking-stuff)
+        * [Part 06 - Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-06----deliverables)
 * Further research
     * Object 1
     * Object 2
@@ -148,4 +149,8 @@ Deliverable 05 -
 Deliverable 06 -
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/38ebc2d8-dd9c-419f-9392-cbd131c5c4c6)
+
+***
+
+# Further Research
 
