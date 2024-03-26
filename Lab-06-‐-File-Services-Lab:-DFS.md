@@ -1,6 +1,6 @@
 # Navigation
 
-* Main Project
+* Main Lab
     * Overview
     * Objectives
     * Completing the lab
