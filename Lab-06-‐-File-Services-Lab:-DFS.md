@@ -101,9 +101,17 @@ I took a screenshot of this and submitted for my third deliverable.
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/cd8ef740-3611-49b5-a0a1-cff50c088b6f)
 
+### Part 05 - Breaking stuff
 
+After this I went and disabled my network adapter on `DFS01-isaiah`. I then tried to access each of my shares with the following commands again:
 
-### Part 05 -
+    ls \\isaiah.local\dfsshare\SYS265
+    ls \\dfs02-isaiah\dfs02
+    ls \\dfs01-isaiah\dfs01
+
+This showed that while I could access _\\isaiah.local\dfsshare\SYS265_ and _\\dfs02-isaiah\dfs02_, but _\\dfs01-isaiah\dfs01_ was down. I took a screenshot and submitted it for my fourth deliverable.
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/38ebc2d8-dd9c-419f-9392-cbd131c5c4c6)
 
 ### Part 06  -
 
