@@ -11,7 +11,7 @@
         * [Part 05 - Breaking stuff](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-05---breaking-stuff)
         * [Part 06 - Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#part-06----deliverables)
 * [Further research](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#further-research)
-    * What are DFS Namespaces and Nameservers?
+    * [What are DFS Namespaces and Nameservers?](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS#what-are-dfs-namespaces-and-nameservers)
 
 # Main Lab
 ## Overview
