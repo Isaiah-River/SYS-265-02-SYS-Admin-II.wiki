@@ -131,7 +131,7 @@ I took a screenshot and submitted it for my sixth deliverable.
 
 At this point I was ready to start filling out my deliverables. My submission can be viewed at [this link](https://docs.google.com/document/d/1218RTNBQUL_-UPJsn019PgOW3taJRloHckSn2Gaiyyk/edit?usp=sharing).
 
-**Deliverable 01 -  Screenshot showing WKS01 accessing two new shares and files. **
+**Deliverable 01 -  Screenshot showing WKS01 accessing two new shares and files.**
 > This screenshot shows my ability to access both of my Distributed File System folders from WKS01-isaiah using the dir, then creating a file within each of them using the echo command. I also use the cat command to prove I am able to both read and write to these directories. After this I run the commands hostname, pwd, and whoami to verify that I am doing this from my domain isaiah.river-adm account on WKS01-isaiah.
 > 
 > ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f154bba2-1e4a-449e-a0a5-9eb7d8a1ac40)
