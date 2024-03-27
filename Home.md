@@ -109,6 +109,15 @@ This course focuses on the tasks and issues involved in the administration of di
 > * Set up a group policy for deploying software
 > * Use PowerShell to filter through event logs
 
+### [• Lab 06 - File Services Lab: DFS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Lab-06-%E2%80%90-File-Services-Lab:-DFS)
+> This lab served as an introduction into Distributed File Systems, building off the some of the foundations of last weeks lab. Essentially we set up a share that is replicated between several computers. If one of the systems is down, the DFS share will still be up as another computer is still hosting the files.
+> 
+> * Setting up and configuring DFS01-isaiah & DFS02-isaiah
+> * Creating shares on each of these VMs
+> * Installing DFS management tools on MGMT01-isaiah
+> * Installing DFS replication on DFS01-isaiah & DFS02-isaiah
+> * Setting up and configuring DFS namespaces
+
 ## Solo Projects
 
 ### [• Solo Project 01 - OwnCloud Docker Project](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Solo-Project-01-%E2%80%90-OwnCloud-Docker-Project)
