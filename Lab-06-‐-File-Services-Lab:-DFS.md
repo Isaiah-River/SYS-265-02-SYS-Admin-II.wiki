@@ -16,12 +16,14 @@
 # Main Lab
 ## Overview
 
-[Description]
+This lab served as an introduction into Distributed File Systems, sorta building off the some of the foundations of last weeks lab. Essentially we set up a share that is replicated between several computers. If one of the systems is down, the DFS share will still be up as another computer is still hosting the files.
 
 ## Objectives
-* Objective 1
-* Objective 2
-* Objective 3
+* Setting up and configuring `DFS01-isaiah` & `DFS02-isaiah`
+* Creating shares on each of these VMs
+* Installing DFS management tools on `MGMT01-isaiah`
+* Installing DFS replication on `DFS01-isaiah` & `DFS02-isaiah`
+* Setting up and configuring DFS namespaces
 
 ***
 
