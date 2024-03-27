@@ -128,27 +128,37 @@ I took a screenshot and submitted it for my sixth deliverable.
 
 ### Part 06  - Deliverables
 
-Deliverable 01 -
+**Deliverable 01 -  Screenshot showing WKS01 accessing two new shares and files. **
+> This screenshot shows my ability to access both of my Distributed File System folders from WKS01-isaiah using the dir, then creating a file within each of them using the echo command. I also use the cat command to prove I am able to both read and write to these directories. After this I run the commands hostname, pwd, and whoami to verify that I am doing this from my domain isaiah.river-adm account on WKS01-isaiah.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f154bba2-1e4a-449e-a0a5-9eb7d8a1ac40)
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f154bba2-1e4a-449e-a0a5-9eb7d8a1ac40)
+**Deliverable 02 - Screenshot showing your domain-based DFS namespace with MGMT01-isaiah as a nameserver.**
+> This screenshot shows my created DFS Namespace which designates MGMT01-isaiah as a nameserver.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/810840bd-0016-4e78-8210-d9cd2738bc52)
 
-Deliverable 02 -
+**Deliverable 03 - Screenshot of WKS01-isaiah showing creation and access to dfs-share1.txt using three shared paths: DFS1’s share, DFS2’s share, and via the new DFS share.**
+> This screenshot shows me creating a new file within my \\isaiah.local\dfsshare\SYS265 DFS folder, I then show that the file has been replicated to both \\dfs01-isaiah\dfs01 as well as \\dfs02-isaiah\dfs02.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/516b5660-6cd4-437a-93bf-06ced48f3626)
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/810840bd-0016-4e78-8210-d9cd2738bc52)
+**Deliverable 04 - Screenshot showing DFS01-isaiah down while DFS2’s share and the DFS share available.**
+> In this screenshot I first disabled the network adapter on DFS01-isaiah. After this I run some ls commands showing me successfully accessing and listing the contents of \\isaiah.local\dfsshare\SYS265 and \\dfs02-isaiah\dfs02, but my inability to access  \\dfs01-isaiah\dfs01.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/38ebc2d8-dd9c-419f-9392-cbd131c5c4c6)
 
-Deliverable 03 -
+**Deliverable 05 - a) Explain briefly why DFS1’s local share is down and DFS2’s share & the DFS share are online? b) Also briefly explain why when the dfs share is initially assessed that only one of your test files appears?**
+> a.) Explain briefly why DFS1’s local share is down and DFS2’s share & the DFS share are online?
+DFS01-isaiah’s share is down as it no longer has any sort of connection to the other computers when the adapter is turned off. Despite DFS01-isaiah being the primary member, I am still able to access the shares located at isaiah.local and DFS02-isaiah as they still contain the replicated files from the DFS01 share before the network adapter was turned off.
+> 
+> b.) Also briefly explain why when the dfs share is initially assessed that only one of your test files appears?   
+I presume that the reason is that when initializing the DFS share, and setting DFS01-isaiah as the primary member, it replicated the contents of that share over DFS02-isaiah, essentially wiping and replacing the contents of DFS02-isaiah.
 
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/516b5660-6cd4-437a-93bf-06ced48f3626)
-
-Deliverable 04 -
-
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/38ebc2d8-dd9c-419f-9392-cbd131c5c4c6)
-
-Deliverable 05 -
-
-Deliverable 06 -
-
-![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/38ebc2d8-dd9c-419f-9392-cbd131c5c4c6)
+**Deliverable 06 - Provide a screenshot that illustrates this test**
+> This screenshot shows a test where I started with DFS01-isaiah’s network adapter still disabled. I then run an echo command to create a new file at \\dfs02-isaiah\dfs02\dfs02-test02.txt. I then list the contents at \\dfs02-isaiah\dfs02\dfs02-test02.txt and \\isaiah.local\dfsshare\sys265. I then reconnect my network adapter, and wait some time and list the contents of \\dfs01-isaiah\dfs01, which shows my dfs02-test02.txt file has been replicated.
+> 
+> ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/38ebc2d8-dd9c-419f-9392-cbd131c5c4c6)
 
 ***
 
