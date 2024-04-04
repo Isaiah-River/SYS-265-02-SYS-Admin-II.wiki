@@ -217,3 +217,7 @@ Finally make use of your service to access the file’s hosted via SeaweedFS. In
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8c59b485-b716-4013-b98d-137466d967dd)
 
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
