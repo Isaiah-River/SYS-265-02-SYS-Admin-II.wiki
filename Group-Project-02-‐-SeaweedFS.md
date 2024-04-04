@@ -25,6 +25,10 @@ SeaweedFS is an open-source distributed storage system designed to store and ser
 * Set up a share that is replicated between both CONTROLLER & DOCKER01-isaiah
 * Execute test scripts to indicate a working environment
 
+## Architecture
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/5c00ec60-50f8-4897-9f41-8378f4d6e9b5)
+
 ***
 
 # Deliverables
@@ -36,6 +40,8 @@ Our team's Build Documentation can be found at this link here.
 ### Tech Demo
 
 Our team's Tech Demo can be viewed at this link here.
+
+### Slide Deck
 
 ### Reflection
 
