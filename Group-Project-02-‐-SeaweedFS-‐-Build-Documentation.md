@@ -210,8 +210,8 @@ Reload after the TTL has expired:
 
 Finally make use of your service to access the file’s hosted via SeaweedFS. In this case, open your favorite browser or curl and visit the Apache server on CONTROLLER: 
 
-# Navigate to the Apache Server showcasing the file hosted by SeaweedFS
-http://CONTROLLER:100
+    # Navigate to the Apache Server showcasing the file hosted by SeaweedFS
+    http://CONTROLLER:100
 
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8c59b485-b716-4013-b98d-137466d967dd)
 
