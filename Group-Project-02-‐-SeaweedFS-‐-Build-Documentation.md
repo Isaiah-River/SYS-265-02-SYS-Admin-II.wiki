@@ -125,3 +125,31 @@ Fill in the following content, or download the configuration file at this link h
     [Install]
     WantedBy=multi-user.target
 
+### Part 04 - Installing and setting up Apache on CONTROLLER
+
+With SeaweedFS configured, move onto installing a service such as Apache to use it:
+
+    # Install apache2 on CONTROLLER
+    sudo apt install apache2
+
+Configure /var/www/html/index.html to acquire the image hosted by SeaweedFS, a sample file can be viewed at this link here:
+
+    <html>
+        <head>
+            <title>Team IMP</title>
+        </head>
+        <body style="margin: 0px;">
+            <div style="width: 100%; height: 200px; background-color: #19085b; display:inline-block; margin:  0px; outline: none;">
+                <h1 style="font-family: Georgia; font-size: 50px; color:white; text-align: center;">Team IMP</h1>
+                <p style="font-family: Georgia; font-size: 20px; color:white; text-align: center;">Isaiah River, Morgan Connors, Peyton Pajak-Leavy</p>
+            </div>
+            <h1 style="font-family: Georgia; font-size: 50px; color:#19085b; margin-left:5%; margin-top: 5%; text-align: left;">Hosted Files:</h1>
+            <div style="margin-left: 5%; margin-right: 5%; margin-bottom: 10%; float: center; width: inherit; height: 400px; background-color: #ddd" >
+		<embed src="http://docker01-isaiah:8081/FID"
+           </div>
+        </body>
+    </html>
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7479dfc0-1048-4630-8e65-1f0d7e6fa640)
+
+
