@@ -41,3 +41,8 @@ Our team's Tech Demo can be viewed at this link here.
 
 Overall, SeaweedFS seems like a flexible, efficient, and scalable file storage system. It is relatively quick and simple to deploy with very few dependencies. There are plenty of other features of SeaweedFS that our lab did not touch, including filer servers and FUSE integration. These allow for users to integrate SeaweedFS well within a larger environment in a way that synergizes with a plethora of other applications. If our team had not lost time swapping topics, I believe we would have more time to delve into some of these other features. 
 
+***
+
+# Further Research
+
+
