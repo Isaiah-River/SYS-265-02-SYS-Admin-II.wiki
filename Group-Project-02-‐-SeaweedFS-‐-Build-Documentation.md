@@ -153,3 +153,11 @@ Configure /var/www/html/index.html to acquire the image hosted by SeaweedFS, a s
 ![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/7479dfc0-1048-4630-8e65-1f0d7e6fa640)
 
 
+Open up CONTROLLER’s firewall (Note: used port 100 because 80 is occupied, can use whatever port you want):
+
+    # Open up port 100/tcp permanently
+    sudo firewall-cmd --add-port=100/tcp --permanent
+    # Reload the firewall
+    sudo firewall-cmd --reload
+
+
