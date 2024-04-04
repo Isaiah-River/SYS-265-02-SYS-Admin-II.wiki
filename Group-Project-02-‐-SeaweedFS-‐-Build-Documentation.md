@@ -94,3 +94,34 @@ Check the status of seaweedmaster.service to ensure that it is up and running:
 
 ### Part 03 - Setting up SeaweedFS volume server on DOCKER01 & CONTROLLER
 
+On both DOCKER01 & CONTROLLER, create a share for setting up volume servers:
+
+    # Navigate to the home directory
+    cd ~
+    
+    # Create a new directory with the name “seaweedshare”
+    mkdir seaweedshare
+
+On both DOCKER01 & CONTROLLER, run the following command to create a new service configuration file for the volume servers:
+
+    # Create a new seaweed systemd service configuration file for the volume server
+    sudo vi /etc/systemd/system/seaweedvolume1.service
+
+Fill in the following content, or download the configuration file at this link here.
+
+    [Unit]
+    Description=SeaweedFS Volume
+    After=network.target
+    
+    [Service]
+    Type=simple
+    User=root
+    Group=root
+    
+    ExecStart=/usr/local/bin/weed volume -dir="/home/isaiah-adm/seaweedshare" -max=10 -mserver="10.0.5.12:9333" -port=8081 -dataCenter=DOCKER01 -rack=rack1
+    WorkingDirectory=/usr/local/bin/
+    SyslogIdentifier=seaweedfs-volume
+    
+    [Install]
+    WantedBy=multi-user.target
+
