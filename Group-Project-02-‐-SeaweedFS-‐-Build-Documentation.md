@@ -57,7 +57,7 @@ With the build made, copy it into the default installation directory, and check 
 
 With the build assembled and installed, it is time to start setting up the master server. On DOCKER01 run the following command to create a new configuration file:
 
-# Create a new seaweed systemd service configuration file for the master server
+    # Create a new seaweed systemd service configuration file for the master server
     sudo vi /etc/systemd/system/seaweedmaster.service
 
 Fill in the following content, or download the configuration file at this link here.
