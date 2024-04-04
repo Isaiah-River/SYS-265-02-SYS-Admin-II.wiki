@@ -39,7 +39,7 @@ Our team's Document Submission covering all aspects of this project can be found
 
 ### Build Documentation
 
-Our team's Build Documentation covering the configuration and build of our project can be found at this link here.
+Our team's Build Documentation covering the configuration and build of our project can be found at [this link here](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation).
 
 ### Tech Demo
 
