@@ -1,14 +1,17 @@
 # Navigation
 
-* Main Project
-    * Overview
-    * Objectives
+* [Main Project](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#main-project)
+    * [Overview](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#overview)
+    * [Objectives](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#objectives)
+    * [Architecture](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#architecture)
     * Completing the project
-        * Part 01 -
-        * Part 02 -
-        * Part 03 -
-        * Part 04 -
-        * Part XX - Deliverables
+
+* [Deliverables](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#deliverables)
+    * [Document Submission](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#document-submission)
+    * [Build Documentation](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#build-documentation)
+    * [Tech Demo](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#tech-demo)
+    * [Slide Deck](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#slide-deck)
+    * [Reflection](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS#reflection)
 * Further Research
 
 # Main project
