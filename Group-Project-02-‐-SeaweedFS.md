@@ -35,19 +35,19 @@ SeaweedFS is an open-source distributed storage system designed to store and ser
 
 ### Document Submission
 
-Our team's Document Submission covering all aspects of this project can be found at this link here.
+Our team's Document Submission covering all aspects of this project can be found at [this link here](https://docs.google.com/document/d/1kmuy35IoVszZ5pD48RishO75o8cgS5nM59KPMakHQ0g/edit?usp=sharing).
 
 ### Build Documentation
 
-Our team's Build Documentation covering the confan be found at this link here.
+Our team's Build Documentation covering the configuration and build of our project can be found at this link here.
 
 ### Tech Demo
 
-Our team's Tech Demo can be viewed at this link here.
+Our team's Tech Demo where we showcase our test script, as well as cover our project, can be viewed at [this link here](https://drive.google.com/file/d/1cgfLg9Zq5oSHVVxV8E_GiLMr89xWJApc/view?pli=1).
 
 ### Slide Deck
 
-Our team's Slide Deck can be viewed at this link here.
+Our team's Slide Deck which covers some of the general areas of the project can be viewed at [this link here](https://docs.google.com/presentation/d/15Zo6d-1td3-cCOxNZcuDcPPvT9tHhqLjzd9wkZB8_FI/edit).
 
 ### Reflection
 
