@@ -55,8 +55,42 @@ With the build made, copy it into the default installation directory, and check 
 
 ### Part 02 - Setting up Seaweed Master Server on DOCKER01
 
+With the build assembled and installed, it is time to start setting up the master server. On DOCKER01 run the following command to create a new configuration file:
 
+# Create a new seaweed systemd service configuration file for the master server
+    sudo vi /etc/systemd/system/seaweedmaster.service
 
+Fill in the following content, or download the configuration file at this link here.
 
+    [Unit]
+    Description=SeaweedFS Master
+    After=network.target
+    
+    [Service]
+    Type=simple
+    User=root
+    Group=root
+    
+    ExecStart=/usr/local/bin/weed master
+    WorkingDirectory=/usr/local/bin/
+    SyslogIdentifier=seaweedfs-master
+    
+    [Install]
+    WantedBy=multi-user.target
 
+Reload the systemd manager configuration, and start and enable seaweedmaster:
+
+    # Reload the systemd manager configuration
+    sudo systemctl daemon-reload
+    
+    # Start and enable seaweedmaster
+    sudo systemctl start seaweedmaster
+    sudo systemctl enable seaweedmaster
+
+Check the status of seaweedmaster.service to ensure that it is up and running:
+
+    # Check the status of seaweedmaster.service to ensure it is up and running
+    sudo systemctl status seaweedmaster.service
+
+### Part 03 - Setting up SeaweedFS volume server on DOCKER01 & CONTROLLER
 
