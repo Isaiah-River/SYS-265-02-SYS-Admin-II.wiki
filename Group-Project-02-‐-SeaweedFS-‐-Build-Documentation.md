@@ -1,15 +1,14 @@
 # Navigation
 
-* Main Project
-    * Overview
-    * Objectives
-    * Completing the project
-        * Part 01 -
-        * Part 02 -
-        * Part 03 -
-        * Part 04 -
-        * Part XX - Deliverables
-* Further Research
+* Build Documentation
+    * Part 01 - Installing and Configuring SeaweedFS on DOCKER01 & CONTROLLER
+    * Part 02 - Setting up Seaweed Master Server on DOCKER01
+    * Part 03 - Setting up SeaweedFS volume server on DOCKER01 & CONTROLLER
+    * Part 04 - Installing and setting up Apache on CONTROLLER
+* Test Script
+    *
+    *
+    *
 
 # Build Documentation
 ### Part 01 - Installing and Configuring SeaweedFS on DOCKER01 & CONTROLLER
@@ -160,4 +159,59 @@ Open up CONTROLLER’s firewall (Note: used port 100 because 80 is occupied, can
     # Reload the firewall
     sudo firewall-cmd --reload
 
+***
+
+# Test Script
+
+### Part 01 - Uploading a file to a volume server
+
+First test uploading a file to the volume server: 
+
+    # Retrieve FID with the curl command from the master server
+    curl http://DOCKER01:9333/dir/assign
+    
+    # Upload the file making use of the FID, and address 
+    curl -F file=@FileName http://DOCKER01:8081/FID
+
+### Part 02 - Accessing the file through MGMT01
+
+After uploading the file, try accessing the file through a web browser on MGMT01:
+
+    # Launch a browser and connect to the file using the following format:
+    http://DOCKER01/FID
+    
+    # Determine if the file has been replicated by checking CONTROLLER’s address
+    http://CONTROLLER/FID
+
+### Part 03 - Removing a file from the file server
+
+Next attempt to delete the file using the following command:
+
+    curl -X DELETE http://DOCKER01/FID
+    
+Reload a web page to ensure that it has been removed:
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/6e5e6cd6-ca2f-4361-b0be-20a5c8632ff1)
+
+### Part 04 - Creating a file with a TTL
+
+    # Upload a file with a time to live. 
+    
+    curl -F file=@/FileName http://DOCKER01/FID?ttl=Xm
+    
+    # Verify the file is accessible before it expires
+    http://DOCKER01/FID
+
+Reload after the TTL has expired:
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/f5111cec-aa80-4cce-9f35-927c28121583)
+
+### Part 05 - Acquiring a webpage from Apache
+
+Finally make use of your service to access the file’s hosted via SeaweedFS. In this case, open your favorite browser or curl and visit the Apache server on CONTROLLER: 
+
+# Navigate to the Apache Server showcasing the file hosted by SeaweedFS
+http://CONTROLLER:100
+
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/8c59b485-b716-4013-b98d-137466d967dd)
 
