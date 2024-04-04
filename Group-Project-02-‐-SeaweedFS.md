@@ -43,9 +43,13 @@ Our team's Tech Demo can be viewed at this link here.
 
 ### Slide Deck
 
+Our team's Slide Deck can be viewed at this link here.
+
 ### Reflection
 
-Overall, SeaweedFS seems like a flexible, efficient, and scalable file storage system. It is relatively quick and simple to deploy with very few dependencies. There are plenty of other features of SeaweedFS that our lab did not touch, including filer servers and FUSE integration. These allow for users to integrate SeaweedFS well within a larger environment in a way that synergizes with a plethora of other applications. If our team had not lost time swapping topics, I believe we would have more time to delve into some of these other features. 
+![image](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/22ffe96a-3b29-48a4-8b66-101257b45f4e)
+
+Overall, SeaweedFS seems like a flexible, efficient, and scalable file storage system. While it might be overwhelming for someone who is not familiar with File Systems or comfortable within a Linux environment, it is relatively quick and simple to deploy with very few dependencies. There are plenty of other features of SeaweedFS that our lab did not touch, including filer servers and FUSE integration. These allow for users to integrate SeaweedFS well within a larger environment in a way that synergizes with a plethora of other applications. Perhaps the biggest con of SeaweedFS is the limited documentation and support that is found online. This made it difficult to cipher the internet for the resources we needed to find. As a project I feel overall it went well, with the biggest issue being in our limited time. If our team had not lost time swapping topics, I believe we would have more time to delve into some of these other features, as well as build a better integration between Apache and SeaweedFS. 
 
 ***
 
