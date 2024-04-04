@@ -1,14 +1,16 @@
 # Navigation
 
-* Build Documentation
-    * Part 01 - Installing and Configuring SeaweedFS on DOCKER01 & CONTROLLER
-    * Part 02 - Setting up Seaweed Master Server on DOCKER01
-    * Part 03 - Setting up SeaweedFS volume server on DOCKER01 & CONTROLLER
-    * Part 04 - Installing and setting up Apache on CONTROLLER
-* Test Script
-    *
-    *
-    *
+* [Build Documentation](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#build-documentation)
+    * [Part 01 - Installing and Configuring SeaweedFS on DOCKER01 & CONTROLLER](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#part-01---installing-and-configuring-seaweedfs-on-docker01--controller)
+    * [Part 02 - Setting up Seaweed Master Server on DOCKER01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#part-02---setting-up-seaweed-master-server-on-docker01)
+    * [Part 03 - Setting up SeaweedFS volume server on DOCKER01 & CONTROLLER](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#part-03---setting-up-seaweedfs-volume-server-on-docker01--controller)
+    * [Part 04 - Installing and setting up Apache on CONTROLLER](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#part-04---installing-and-setting-up-apache-on-controller)
+* [Test Script](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#test-script)
+    * [Part 01 - Uploading a file to a volume server](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#part-01---uploading-a-file-to-a-volume-server)
+    * [Part 02 - Accessing the file through MGMT01](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#part-02---accessing-the-file-through-mgmt01)
+    * [Part 03 - Removing a file from the file server](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#part-03---removing-a-file-from-the-file-server)
+    * [Part 04 - Creating a file with a TTL](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#part-04---creating-a-file-with-a-ttl)
+    * [Part 05 - Acquiring a webpage from Apache](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki/Group-Project-02-%E2%80%90-SeaweedFS-%E2%80%90-Build-Documentation#part-05---acquiring-a-webpage-from-apache)
 
 # Build Documentation
 ### Part 01 - Installing and Configuring SeaweedFS on DOCKER01 & CONTROLLER
