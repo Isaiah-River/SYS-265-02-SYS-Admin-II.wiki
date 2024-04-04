@@ -33,9 +33,13 @@ SeaweedFS is an open-source distributed storage system designed to store and ser
 
 # Deliverables
 
+### Document Submission
+
+Our team's Document Submission covering all aspects of this project can be found at this link here.
+
 ### Build Documentation
 
-Our team's Build Documentation can be found at this link here.
+Our team's Build Documentation covering the confan be found at this link here.
 
 ### Tech Demo
 
