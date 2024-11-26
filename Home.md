@@ -23,7 +23,8 @@ https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/assets/122812369/86f5149
         * [Solo Project 01 - Docker](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#-solo-project-01---owncloud-docker-project)
     * [Group Projects](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#group-projects)
         * [Group Project 01 - OpenNMS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#-group-project-01---opennms)
-
+        * [Group Project 02 - SeaweedFS](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#-group-project-02---seaweedfs)
+        * [Group Project 03 - Final Project](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#--group-project-03---final-project)
 # Course Overview
 ### Course Description
 
